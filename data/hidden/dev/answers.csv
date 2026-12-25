@@ -1,0 +1,151 @@
+question_id,pair_id,family_id,pair_kind,hardest_link,expected_value,expected_doc_id
+q0001,dev-04-same-1,dev-04,same,vague,Rs 8 per km,harbour-transport-office-6-2022
+q0002,dev-04-same-2,dev-04,same,vague,Rs 12 per km,harbour-transport-office-1-2023
+q0003,dev-09-changed-3,dev-09,changed,vague,Rs 4000 per month,lakeview-institute-6-2021
+q0004,dev-06-changed-3,dev-06,changed,clear,55 days,lakeview-institute-1-2022
+q0005,dev-13-changed-3,dev-13,changed,vague,Rs 14 per day,lakeview-institute-2-2023
+q0006,dev-09-same-2,dev-09,same,none,Rs 6500 per month,lakeview-institute-2-2021
+q0007,dev-13-changed-3,dev-13,changed,vague,Rs 16 per day,lakeview-institute-9-2022
+q0008,dev-14-changed-3,dev-14,changed,clear,Rs 800,northfield-college-3-2021
+q0009,dev-15-same-1,dev-15,same,missing,Rs 300 per day,harbour-transport-office-2-2020
+q0010,dev-04-same-1,dev-04,same,clear,Rs 8 per km,harbour-transport-office-6-2022
+q0011,dev-12-changed-1,dev-12,changed,clear,70%,northfield-college-12-2022
+q0012,dev-09-changed-1,dev-09,changed,clear,Rs 6500 per month,lakeview-institute-2-2021
+q0013,dev-14-same-2,dev-14,same,missing,Rs 600,northfield-college-4-2020
+q0014,dev-11-same-2,dev-11,same,none,95 days,northfield-college-4-2021
+q0015,dev-07-same-2,dev-07,same,none,55%,lakeview-institute-2-2020
+q0016,dev-11-changed-2,dev-11,changed,vague,65 days,northfield-college-8-2022
+q0017,dev-08-same-2,dev-08,same,vague,Rs 3500 per month,harbour-transport-office-1-2022
+q0018,dev-11-same-2,dev-11,same,vague,95 days,northfield-college-4-2021
+q0019,dev-09-changed-1,dev-09,changed,vague,Rs 4000 per month,lakeview-institute-6-2021
+q0020,dev-09-same-1,dev-09,same,none,Rs 6500 per month,lakeview-institute-2-2021
+q0021,dev-05-changed-3,dev-05,changed,vague,Rs 500 per day,lakeview-institute-2-2022
+q0022,dev-09-changed-3,dev-09,changed,clear,Rs 3000 per month,lakeview-institute-5-2021
+q0023,dev-06-same-2,dev-06,same,none,55 days,lakeview-institute-1-2022
+q0024,dev-13-changed-2,dev-13,changed,none,Rs 10 per day,lakeview-institute-6-2022
+q0025,dev-04-changed-2,dev-04,changed,vague,Rs 8 per km,harbour-transport-office-6-2022
+q0026,dev-03-changed-1,dev-03,changed,none,Rs 8 per km,northfield-college-1-2020
+q0027,dev-06-changed-3,dev-06,changed,vague,65 days,lakeview-institute-5-2022
+q0028,dev-13-changed-1,dev-13,changed,none,Rs 10 per day,lakeview-institute-6-2022
+q0029,dev-05-changed-1,dev-05,changed,none,Rs 700 per day,lakeview-institute-4-2021
+q0030,dev-14-changed-3,dev-14,changed,missing,Rs 700,northfield-college-6-2021
+q0031,dev-04-same-2,dev-04,same,clear,Rs 12 per km,harbour-transport-office-1-2023
+q0032,dev-02-same-2,dev-02,same,vague,Rs 12 per day,harbour-transport-office-1-2019
+q0033,dev-06-changed-2,dev-06,changed,clear,95 days,lakeview-institute-3-2022
+q0034,dev-13-same-1,dev-13,same,clear,Rs 10 per day,lakeview-institute-6-2022
+q0035,dev-14-same-2,dev-14,same,clear,Rs 600,northfield-college-4-2020
+q0036,dev-11-changed-3,dev-11,changed,clear,55 days,northfield-college-8-2021
+q0037,dev-02-changed-3,dev-02,changed,vague,Rs 2 per day,harbour-transport-office-3-2020
+q0038,dev-04-changed-3,dev-04,changed,clear,Rs 12 per km,harbour-transport-office-1-2023
+q0039,dev-01-same-1,dev-01,same,none,Rs 500 per month,northfield-college-2-2021
+q0040,dev-01-changed-3,dev-01,changed,clear,Rs 200 per month,northfield-college-5-2021
+q0041,dev-05-changed-2,dev-05,changed,none,Rs 700 per day,lakeview-institute-4-2021
+q0042,dev-03-same-1,dev-03,same,clear,Rs 8 per km,northfield-college-1-2020
+q0043,dev-15-changed-2,dev-15,changed,missing,Rs 700 per day,harbour-transport-office-6-2020
+q0044,dev-15-same-1,dev-15,same,missing,Rs 300 per day,harbour-transport-office-2-2020
+q0045,dev-01-changed-1,dev-01,changed,none,Rs 500 per month,northfield-college-2-2021
+q0046,dev-13-same-1,dev-13,same,vague,Rs 10 per day,lakeview-institute-6-2022
+q0047,dev-07-changed-2,dev-07,changed,missing,50%,lakeview-institute-6-2020
+q0048,dev-14-same-1,dev-14,same,clear,Rs 600,northfield-college-4-2020
+q0049,dev-03-same-1,dev-03,same,none,Rs 8 per km,northfield-college-1-2020
+q0050,dev-06-changed-1,dev-06,changed,vague,25 days,lakeview-institute-7-2022
+q0051,dev-09-changed-2,dev-09,changed,missing,Rs 4000 per month,lakeview-institute-6-2021
+q0052,dev-14-changed-2,dev-14,changed,clear,Rs 800,northfield-college-3-2021
+q0053,dev-11-changed-1,dev-11,changed,vague,55 days,northfield-college-6-2022
+q0054,dev-03-same-2,dev-03,same,vague,Rs 22 per km,northfield-college-2-2020
+q0055,dev-02-changed-2,dev-02,changed,vague,Rs 2 per day,harbour-transport-office-3-2020
+q0056,dev-01-changed-2,dev-01,changed,none,Rs 500 per month,northfield-college-2-2021
+q0057,dev-05-changed-3,dev-05,changed,clear,Rs 550 per day,lakeview-institute-7-2021
+q0058,dev-05-same-2,dev-05,same,none,Rs 700 per day,lakeview-institute-4-2021
+q0059,dev-01-same-2,dev-01,same,clear,Rs 200 per month,northfield-college-5-2021
+q0060,dev-03-changed-2,dev-03,changed,none,Rs 8 per km,northfield-college-1-2020
+q0061,dev-12-changed-3,dev-12,changed,clear,70%,northfield-college-12-2022
+q0062,dev-10-same-1,dev-10,same,vague,Rs 500 per month,lakeview-institute-2-2019
+q0063,dev-12-changed-2,dev-12,changed,missing,70%,northfield-college-12-2022
+q0064,dev-07-same-1,dev-07,same,missing,55%,lakeview-institute-2-2020
+q0065,dev-02-changed-1,dev-02,changed,vague,Rs 2 per day,harbour-transport-office-3-2020
+q0066,dev-04-changed-1,dev-04,changed,none,Rs 22 per km,harbour-transport-office-4-2022
+q0067,dev-11-same-1,dev-11,same,clear,95 days,northfield-college-4-2021
+q0068,dev-06-changed-1,dev-06,changed,clear,65 days,lakeview-institute-5-2022
+q0069,dev-02-changed-1,dev-02,changed,vague,Rs 4 per day,harbour-transport-office-1-2020
+q0070,dev-01-changed-1,dev-01,changed,clear,Rs 200 per month,northfield-college-5-2021
+q0071,dev-15-changed-3,dev-15,changed,missing,Rs 700 per day,harbour-transport-office-3-2021
+q0072,dev-02-changed-2,dev-02,changed,vague,Rs 4 per day,harbour-transport-office-1-2020
+q0073,dev-06-changed-2,dev-06,changed,vague,65 days,lakeview-institute-5-2022
+q0074,dev-15-same-2,dev-15,same,clear,Rs 300 per day,harbour-transport-office-2-2020
+q0075,dev-12-changed-1,dev-12,changed,clear,85%,northfield-college-13-2022
+q0076,dev-04-changed-2,dev-04,changed,none,Rs 22 per km,harbour-transport-office-4-2022
+q0077,dev-07-changed-2,dev-07,changed,missing,65%,lakeview-institute-4-2020
+q0078,dev-12-same-1,dev-12,same,clear,50%,northfield-college-5-2022
+q0079,dev-09-changed-2,dev-09,changed,clear,Rs 6500 per month,lakeview-institute-2-2021
+q0080,dev-10-same-1,dev-10,same,vague,Rs 500 per month,lakeview-institute-2-2019
+q0081,dev-10-changed-1,dev-10,changed,vague,Rs 150 per month,lakeview-institute-5-2020
+q0082,dev-07-changed-3,dev-07,changed,missing,65%,lakeview-institute-4-2020
+q0083,dev-08-changed-2,dev-08,changed,clear,Rs 7000 per month,harbour-transport-office-3-2022
+q0084,dev-01-changed-3,dev-01,changed,clear,Rs 250 per month,northfield-college-7-2021
+q0085,dev-04-changed-1,dev-04,changed,clear,Rs 8 per km,harbour-transport-office-6-2022
+q0086,dev-10-changed-3,dev-10,changed,vague,Rs 450 per month,lakeview-institute-3-2019
+q0087,dev-14-changed-1,dev-14,changed,clear,Rs 700,northfield-college-6-2021
+q0088,dev-08-same-1,dev-08,same,none,Rs 3500 per month,harbour-transport-office-1-2022
+q0089,dev-12-changed-2,dev-12,changed,clear,50%,northfield-college-5-2022
+q0090,dev-01-same-2,dev-01,same,clear,Rs 200 per month,northfield-college-5-2021
+q0091,dev-01-changed-2,dev-01,changed,missing,Rs 200 per month,northfield-college-5-2021
+q0092,dev-05-same-1,dev-05,same,clear,Rs 700 per day,lakeview-institute-4-2021
+q0093,dev-06-same-2,dev-06,same,vague,55 days,lakeview-institute-1-2022
+q0094,dev-13-same-2,dev-13,same,vague,Rs 14 per day,lakeview-institute-3-2023
+q0095,dev-07-changed-1,dev-07,changed,missing,50%,lakeview-institute-6-2020
+q0096,dev-03-changed-2,dev-03,changed,clear,Rs 22 per km,northfield-college-2-2020
+q0097,dev-15-changed-1,dev-15,changed,missing,Rs 700 per day,harbour-transport-office-6-2020
+q0098,dev-03-changed-3,dev-03,changed,clear,Rs 22 per km,northfield-college-2-2020
+q0099,dev-03-changed-1,dev-03,changed,vague,Rs 22 per km,northfield-college-2-2020
+q0100,dev-10-changed-3,dev-10,changed,vague,Rs 500 per month,lakeview-institute-2-2019
+q0101,dev-04-changed-3,dev-04,changed,clear,Rs 8 per km,harbour-transport-office-6-2022
+q0102,dev-05-changed-2,dev-05,changed,clear,Rs 550 per day,lakeview-institute-7-2021
+q0103,dev-13-changed-1,dev-13,changed,vague,Rs 16 per day,lakeview-institute-9-2022
+q0104,dev-09-same-2,dev-09,same,vague,Rs 6500 per month,lakeview-institute-2-2021
+q0105,dev-08-same-2,dev-08,same,none,Rs 3500 per month,harbour-transport-office-1-2022
+q0106,dev-08-changed-1,dev-08,changed,clear,Rs 4000 per month,harbour-transport-office-2-2022
+q0107,dev-03-same-2,dev-03,same,clear,Rs 22 per km,northfield-college-2-2020
+q0108,dev-06-same-1,dev-06,same,vague,25 days,lakeview-institute-7-2022
+q0109,dev-02-same-2,dev-02,same,none,Rs 12 per day,harbour-transport-office-1-2019
+q0110,dev-13-changed-2,dev-13,changed,clear,Rs 16 per day,lakeview-institute-9-2022
+q0111,dev-11-same-1,dev-11,same,none,95 days,northfield-college-4-2021
+q0112,dev-11-changed-3,dev-11,changed,vague,15 days,northfield-college-3-2022
+q0113,dev-02-changed-3,dev-02,changed,vague,Rs 4 per day,harbour-transport-office-1-2020
+q0114,dev-08-changed-1,dev-08,changed,none,Rs 3500 per month,harbour-transport-office-1-2022
+q0115,dev-10-same-2,dev-10,same,vague,Rs 500 per month,lakeview-institute-2-2019
+q0116,dev-02-same-1,dev-02,same,vague,Rs 12 per day,harbour-transport-office-1-2019
+q0117,dev-08-changed-2,dev-08,changed,vague,Rs 4500 per month,harbour-transport-office-5-2022
+q0118,dev-07-same-1,dev-07,same,missing,55%,lakeview-institute-2-2020
+q0119,dev-10-changed-2,dev-10,changed,vague,Rs 150 per month,lakeview-institute-5-2020
+q0120,dev-11-changed-2,dev-11,changed,vague,15 days,northfield-college-3-2022
+q0121,dev-05-same-2,dev-05,same,clear,Rs 700 per day,lakeview-institute-4-2021
+q0122,dev-15-changed-1,dev-15,changed,clear,Rs 650 per day,harbour-transport-office-5-2020
+q0123,dev-07-changed-3,dev-07,changed,missing,50%,lakeview-institute-6-2020
+q0124,dev-12-same-2,dev-12,same,clear,50%,northfield-college-5-2022
+q0125,dev-03-changed-3,dev-03,changed,none,Rs 8 per km,northfield-college-1-2020
+q0126,dev-01-same-1,dev-01,same,clear,Rs 500 per month,northfield-college-2-2021
+q0127,dev-10-changed-2,dev-10,changed,vague,Rs 500 per month,lakeview-institute-2-2019
+q0128,dev-15-same-2,dev-15,same,missing,Rs 300 per day,harbour-transport-office-2-2020
+q0129,dev-10-same-2,dev-10,same,vague,Rs 500 per month,lakeview-institute-2-2019
+q0130,dev-13-same-2,dev-13,same,vague,Rs 14 per day,lakeview-institute-3-2023
+q0131,dev-07-same-2,dev-07,same,missing,55%,lakeview-institute-2-2020
+q0132,dev-08-changed-3,dev-08,changed,none,Rs 3500 per month,harbour-transport-office-1-2022
+q0133,dev-09-same-1,dev-09,same,clear,Rs 6500 per month,lakeview-institute-2-2021
+q0134,dev-12-changed-3,dev-12,changed,clear,55%,northfield-college-7-2022
+q0135,dev-12-same-2,dev-12,same,none,50%,northfield-college-5-2022
+q0136,dev-05-changed-1,dev-05,changed,vague,Rs 550 per day,lakeview-institute-7-2021
+q0137,dev-08-same-1,dev-08,same,clear,Rs 3500 per month,harbour-transport-office-1-2022
+q0138,dev-14-changed-2,dev-14,changed,missing,Rs 700,northfield-college-6-2021
+q0139,dev-07-changed-1,dev-07,changed,missing,65%,lakeview-institute-4-2020
+q0140,dev-02-same-1,dev-02,same,none,Rs 12 per day,harbour-transport-office-1-2019
+q0141,dev-11-changed-1,dev-11,changed,clear,95 days,northfield-college-4-2021
+q0142,dev-12-same-1,dev-12,same,none,50%,northfield-college-5-2022
+q0143,dev-14-same-1,dev-14,same,missing,Rs 600,northfield-college-4-2020
+q0144,dev-06-same-1,dev-06,same,vague,25 days,lakeview-institute-7-2022
+q0145,dev-08-changed-3,dev-08,changed,clear,Rs 4000 per month,harbour-transport-office-2-2022
+q0146,dev-15-changed-3,dev-15,changed,clear,Rs 650 per day,harbour-transport-office-5-2020
+q0147,dev-15-changed-2,dev-15,changed,clear,Rs 650 per day,harbour-transport-office-5-2020
+q0148,dev-10-changed-1,dev-10,changed,vague,Rs 500 per month,lakeview-institute-2-2019
+q0149,dev-14-changed-1,dev-14,changed,clear,Rs 800,northfield-college-3-2021
+q0150,dev-05-same-1,dev-05,same,none,Rs 700 per day,lakeview-institute-4-2021

@@ -1,0 +1,142 @@
+import ast
+import random
+from datetime import date, timedelta
+from pathlib import Path
+
+import pytest
+
+from timerag.config import load_config
+from timerag.evaluate.true_rows import true_rows
+from timerag.generate.run import build
+from timerag.generate.timeline import EVERYONE_ELSE, Event, Family, make_families, true_answer
+from timerag.resolve.date_rule import resolve
+
+SETTINGS = load_config()["generate"]
+SOURCE = Path(__file__).parents[1] / "src" / "timerag"
+
+
+@pytest.fixture(scope="module")
+def dev():
+    return build("dev", SETTINGS)
+
+
+def test_answer_key_on_a_history_worked_out_by_hand():
+    """The attendance example again, this time for the generator's own answer code."""
+    jan, feb, mar, apr, may = (date(2026, month, 1) for month in range(1, 6))
+    events = [
+        Event(kind="first", published_on=jan, starts_on=jan, value="75%", doc_id="D1"),
+        Event(kind="change", published_on=mar, starts_on=mar, value="80%", acts_on=0, doc_id="D2"),
+        Event(kind="correction", published_on=apr, starts_on=feb, acts_on=1, doc_id="D3"),
+        Event(kind="exception", published_on=may, starts_on=may, group="research scholar",
+              acts_on=1, doc_id="D4"),
+    ]  # fmt: skip
+    family = Family(family_id="f", organisation="College", topic="attendance", events=events)
+    for valid_at, known_at, who, value, doc_id in [
+        ("2026-01-15", "2026-06-01", "undergraduate", "75%", "D1"),
+        ("2026-02-15", "2026-02-15", "undergraduate", "75%", "D1"),
+        ("2026-02-15", "2026-03-15", "undergraduate", "75%", "D1"),
+        ("2026-02-15", "2026-04-15", "undergraduate", "80%", "D3"),
+        ("2026-05-15", "2026-05-15", "undergraduate", "80%", "D3"),
+        ("2026-04-15", "2026-04-15", "research scholar", "80%", "D3"),
+        ("2026-05-15", "2026-05-15", "research scholar", "exempt", "D4"),
+    ]:
+        days = date.fromisoformat(valid_at), date.fromisoformat(known_at)
+        truth = true_answer(family, *days, who)
+        assert (truth.value, truth.doc_id) == (value, doc_id)
+
+
+def test_same_seed_gives_the_same_data_and_another_seed_does_not(dev):
+    assert build("dev", SETTINGS) == dev
+    assert build("dev", SETTINGS | {"seed": 1}) != dev
+
+
+def test_date_rule_with_true_links_agrees_with_the_answer_key(dev):
+    """Two separate pieces of code must agree on random days, for many random histories."""
+    rng = random.Random(0)
+    families = list(dev[0])
+    for seed in range(20):  # extra histories, made only for this test
+        families += make_families("dev", SETTINGS | {"seed": f"check-{seed}"})
+    for family in families:
+        rows, links = true_rows(family)
+        first = family.events[0].published_on
+        groups = [EVERYONE_ELSE, *(e.group for e in family.events if e.group)]
+        for _ in range(60):
+            valid_at = first + timedelta(days=rng.randint(0, 900))
+            known_at = first + timedelta(days=rng.randint(0, 900))
+            who = rng.choice(groups)
+            truth = true_answer(family, valid_at, known_at, who)
+            result = resolve(rows, links, valid_at, known_at, who)
+            assert (result.value, result.amendment_id) == (truth.value, truth.doc_id), (
+                family.family_id, valid_at, known_at, who, result.reason,
+            )  # fmt: skip
+
+
+def test_pairs_share_valid_at_and_differ_in_known_at(dev):
+    _, _, _, questions, answers = dev
+    by_id = {question.question_id: question for question in questions}
+    pairs = {}
+    for answer in answers:
+        pairs.setdefault(answer.pair_id, []).append(answer)
+    assert len(pairs) == 15 * 5
+    for pair in pairs.values():
+        a, b = (by_id[answer.question_id] for answer in pair)
+        assert (a.valid_at, a.who) == (b.valid_at, b.who)
+        assert a.known_at != b.known_at
+        same = pair[0].expected_value == pair[1].expected_value
+        assert same == (pair[0].pair_kind == "same")
+
+
+def test_expected_notice_was_already_published(dev):
+    _, _, documents, questions, answers = dev
+    published = {document.doc_id: document.published_on for document in documents}
+    for question, answer in zip(questions, answers, strict=True):
+        assert published[answer.expected_doc_id] <= question.known_at
+
+
+def test_link_wording_matches_the_link_type(dev):
+    families, texts, *_ = dev
+    seen = set()
+    for family in families:
+        for event in family.events:
+            text = texts[event.doc_id]
+            seen.add(event.link_type)
+            if event.link_type == "clear":
+                assert f"Notice No. {family.events[event.acts_on].number} dated" in text
+            else:
+                assert "Notice No." not in text
+            has_vague_words = "earlier notice" in text or "issued previously" in text
+            assert has_vague_words == (event.link_type == "vague")
+    assert seen == {"none", "clear", "vague", "missing"}
+
+
+def test_dev_and_test_share_no_organisation():
+    dev, test = make_families("dev", SETTINGS), make_families("test", SETTINGS)
+    assert not {f.organisation for f in dev} & {f.organisation for f in test}
+
+
+def _imports(path: Path) -> set[str]:
+    found = set()
+    for node in ast.walk(ast.parse(path.read_text())):
+        if isinstance(node, ast.Import):
+            found |= {alias.name for alias in node.names}
+        elif isinstance(node, ast.ImportFrom):
+            found |= {f"{node.module}.{alias.name}" for alias in node.names}
+    return found
+
+
+def test_generator_does_not_import_the_resolver():
+    for path in (SOURCE / "generate").glob("*.py"):
+        assert not any("resolve" in name for name in _imports(path)), path.name
+
+
+def test_system_code_never_touches_the_hidden_side():
+    """Only generate/ and evaluate/ may use the generator or name the hidden folder."""
+    for path in SOURCE.rglob("*.py"):
+        if path.relative_to(SOURCE).parts[0] in ("generate", "evaluate"):
+            continue
+        assert not any(
+            part in name for name in _imports(path) for part in ("generate", "evaluate")
+        ), path.name
+        strings = [n.value for n in ast.walk(ast.parse(path.read_text()))
+                   if isinstance(n, ast.Constant) and isinstance(n.value, str)]  # fmt: skip
+        assert not any("hidden" in text for text in strings), path.name

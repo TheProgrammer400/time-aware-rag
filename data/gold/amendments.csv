@@ -1,0 +1,2 @@
+amendment_id,run_id,source_clause_id,target_provision_id,relation,new_text,scope,published_on,in_force_on,applies_from,applies_until,date_note,evidence_quote,confidence
+gold:1,gold,25-2023-central-tax#1,7-2023-central-tax/proviso,substitute,"31st day of August, 2023",,2023-07-17,,2023-06-30,,in_force_on: applies_from is earlier than published_on; applies_until: no end date stated,"In the said notification, in the proviso, for the words, letter and figure ""30th day of June, 2023"" the words, letter and figure ""31st day of August, 2023"" shall be substituted.",

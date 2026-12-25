@@ -1,0 +1,1019 @@
+[
+ {
+  "family_id": "dev-01",
+  "organisation": "Northfield College",
+  "topic": "parking charge",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2021-03-18",
+    "starts_on": "2021-03-18",
+    "ends_on": null,
+    "value": "Rs 500 per month",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "2/2021",
+    "doc_id": "northfield-college-2-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-08-13",
+    "starts_on": "2021-04-30",
+    "ends_on": null,
+    "value": "Rs 200 per month",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "5/2021",
+    "doc_id": "northfield-college-5-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-11-03",
+    "starts_on": "2021-07-06",
+    "ends_on": null,
+    "value": "Rs 250 per month",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "7/2021",
+    "doc_id": "northfield-college-7-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-02-04",
+    "starts_on": "2022-02-12",
+    "ends_on": null,
+    "value": "Rs 400 per month",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "2/2022",
+    "doc_id": "northfield-college-2-2022"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2022-03-29",
+    "starts_on": "2022-03-04",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 3,
+    "link_type": "clear",
+    "number": "4/2022",
+    "doc_id": "northfield-college-4-2022"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2022-07-30",
+    "starts_on": "2022-07-30",
+    "ends_on": "2022-09-30",
+    "value": "Rs 450 per month",
+    "group": null,
+    "acts_on": 3,
+    "link_type": "missing",
+    "number": "10/2022",
+    "doc_id": "northfield-college-10-2022"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-02",
+  "organisation": "Harbour Transport Office",
+  "topic": "library fine",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2019-11-23",
+    "starts_on": "2019-11-23",
+    "ends_on": null,
+    "value": "Rs 12 per day",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "1/2019",
+    "doc_id": "harbour-transport-office-1-2019"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-03-16",
+    "starts_on": "2020-02-18",
+    "ends_on": null,
+    "value": "Rs 4 per day",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "vague",
+    "number": "1/2020",
+    "doc_id": "harbour-transport-office-1-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-06-30",
+    "starts_on": "2020-03-05",
+    "ends_on": null,
+    "value": "Rs 2 per day",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "3/2020",
+    "doc_id": "harbour-transport-office-3-2020"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2020-10-23",
+    "starts_on": "2020-11-14",
+    "ends_on": null,
+    "value": null,
+    "group": "trainees",
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "4/2020",
+    "doc_id": "harbour-transport-office-4-2020"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-03",
+  "organisation": "Northfield College",
+  "topic": "travel allowance",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2020-05-10",
+    "starts_on": "2020-05-10",
+    "ends_on": null,
+    "value": "Rs 8 per km",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "1/2020",
+    "doc_id": "northfield-college-1-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-07-26",
+    "starts_on": "2020-05-20",
+    "ends_on": null,
+    "value": "Rs 22 per km",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "2/2020",
+    "doc_id": "northfield-college-2-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-10-05",
+    "starts_on": "2020-11-19",
+    "ends_on": null,
+    "value": "Rs 14 per km",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "3/2020",
+    "doc_id": "northfield-college-3-2020"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2021-03-01",
+    "starts_on": "2021-04-01",
+    "ends_on": "2021-05-15",
+    "value": "Rs 18 per km",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "vague",
+    "number": "1/2021",
+    "doc_id": "northfield-college-1-2021"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-04",
+  "organisation": "Harbour Transport Office",
+  "topic": "travel allowance",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2022-11-05",
+    "starts_on": "2022-11-05",
+    "ends_on": null,
+    "value": "Rs 22 per km",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "4/2022",
+    "doc_id": "harbour-transport-office-4-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-12-20",
+    "starts_on": "2022-11-06",
+    "ends_on": null,
+    "value": "Rs 8 per km",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "6/2022",
+    "doc_id": "harbour-transport-office-6-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2023-03-13",
+    "starts_on": "2022-12-27",
+    "ends_on": null,
+    "value": "Rs 12 per km",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "1/2023",
+    "doc_id": "harbour-transport-office-1-2023"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2023-04-23",
+    "starts_on": "2023-05-23",
+    "ends_on": null,
+    "value": null,
+    "group": "research scholars",
+    "acts_on": 2,
+    "link_type": "vague",
+    "number": "2/2023",
+    "doc_id": "harbour-transport-office-2-2023"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-05",
+  "organisation": "Lakeview Institute",
+  "topic": "daily allowance",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2021-07-16",
+    "starts_on": "2021-07-16",
+    "ends_on": null,
+    "value": "Rs 700 per day",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "4/2021",
+    "doc_id": "lakeview-institute-4-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-12-07",
+    "starts_on": "2021-10-17",
+    "ends_on": null,
+    "value": "Rs 550 per day",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "7/2021",
+    "doc_id": "lakeview-institute-7-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-03-08",
+    "starts_on": "2022-01-06",
+    "ends_on": null,
+    "value": "Rs 500 per day",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "vague",
+    "number": "2/2022",
+    "doc_id": "lakeview-institute-2-2022"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-06",
+  "organisation": "Lakeview Institute",
+  "topic": "resignation notice period",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2022-02-03",
+    "starts_on": "2022-02-03",
+    "ends_on": null,
+    "value": "55 days",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "1/2022",
+    "doc_id": "lakeview-institute-1-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-03-29",
+    "starts_on": "2022-05-02",
+    "ends_on": null,
+    "value": "95 days",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "3/2022",
+    "doc_id": "lakeview-institute-3-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-05-28",
+    "starts_on": "2022-03-25",
+    "ends_on": null,
+    "value": "65 days",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "5/2022",
+    "doc_id": "lakeview-institute-5-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-09-05",
+    "starts_on": "2022-06-22",
+    "ends_on": null,
+    "value": "25 days",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "vague",
+    "number": "7/2022",
+    "doc_id": "lakeview-institute-7-2022"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2022-12-03",
+    "starts_on": "2022-12-24",
+    "ends_on": "2023-03-15",
+    "value": "45 days",
+    "group": null,
+    "acts_on": 3,
+    "link_type": "vague",
+    "number": "8/2022",
+    "doc_id": "lakeview-institute-8-2022"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2023-02-13",
+    "starts_on": "2022-04-12",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "1/2023",
+    "doc_id": "lakeview-institute-1-2023"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-07",
+  "organisation": "Lakeview Institute",
+  "topic": "minimum attendance",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2020-03-08",
+    "starts_on": "2020-03-08",
+    "ends_on": null,
+    "value": "55%",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "2/2020",
+    "doc_id": "lakeview-institute-2-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-07-12",
+    "starts_on": "2020-08-10",
+    "ends_on": null,
+    "value": "65%",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "missing",
+    "number": "4/2020",
+    "doc_id": "lakeview-institute-4-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-11-11",
+    "starts_on": "2020-08-05",
+    "ends_on": null,
+    "value": "50%",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "6/2020",
+    "doc_id": "lakeview-institute-6-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-02-20",
+    "starts_on": "2021-03-18",
+    "ends_on": null,
+    "value": "75%",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "1/2021",
+    "doc_id": "lakeview-institute-1-2021"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2021-05-02",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "60%",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "3/2021",
+    "doc_id": "lakeview-institute-3-2021"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-08",
+  "organisation": "Harbour Transport Office",
+  "topic": "hostel fee",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2022-03-11",
+    "starts_on": "2022-03-11",
+    "ends_on": null,
+    "value": "Rs 3500 per month",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "1/2022",
+    "doc_id": "harbour-transport-office-1-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-07-06",
+    "starts_on": "2022-04-12",
+    "ends_on": null,
+    "value": "Rs 4000 per month",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "2/2022",
+    "doc_id": "harbour-transport-office-2-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-10-16",
+    "starts_on": "2022-07-28",
+    "ends_on": null,
+    "value": "Rs 7000 per month",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "3/2022",
+    "doc_id": "harbour-transport-office-3-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-12-13",
+    "starts_on": "2022-10-02",
+    "ends_on": null,
+    "value": "Rs 4500 per month",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "vague",
+    "number": "5/2022",
+    "doc_id": "harbour-transport-office-5-2022"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-09",
+  "organisation": "Lakeview Institute",
+  "topic": "hostel fee",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2021-04-20",
+    "starts_on": "2021-04-20",
+    "ends_on": null,
+    "value": "Rs 6500 per month",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "2/2021",
+    "doc_id": "lakeview-institute-2-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-08-17",
+    "starts_on": "2021-09-19",
+    "ends_on": null,
+    "value": "Rs 3000 per month",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "5/2021",
+    "doc_id": "lakeview-institute-5-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-11-04",
+    "starts_on": "2021-08-03",
+    "ends_on": null,
+    "value": "Rs 4000 per month",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "vague",
+    "number": "6/2021",
+    "doc_id": "lakeview-institute-6-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-12-25",
+    "starts_on": "2022-01-27",
+    "ends_on": null,
+    "value": "Rs 3500 per month",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "missing",
+    "number": "8/2021",
+    "doc_id": "lakeview-institute-8-2021"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2022-04-05",
+    "starts_on": "2022-05-15",
+    "ends_on": null,
+    "value": null,
+    "group": "research scholars",
+    "acts_on": 3,
+    "link_type": "clear",
+    "number": "4/2022",
+    "doc_id": "lakeview-institute-4-2022"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-10",
+  "organisation": "Lakeview Institute",
+  "topic": "parking charge",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2019-06-09",
+    "starts_on": "2019-06-09",
+    "ends_on": null,
+    "value": "Rs 200 per month",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "1/2019",
+    "doc_id": "lakeview-institute-1-2019"
+   },
+   {
+    "kind": "change",
+    "published_on": "2019-07-24",
+    "starts_on": "2019-06-10",
+    "ends_on": null,
+    "value": "Rs 500 per month",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "vague",
+    "number": "2/2019",
+    "doc_id": "lakeview-institute-2-2019"
+   },
+   {
+    "kind": "change",
+    "published_on": "2019-11-21",
+    "starts_on": "2019-09-05",
+    "ends_on": null,
+    "value": "Rs 450 per month",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "3/2019",
+    "doc_id": "lakeview-institute-3-2019"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2020-01-02",
+    "starts_on": "2020-02-11",
+    "ends_on": "2020-03-20",
+    "value": "Rs 300 per month",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "1/2020",
+    "doc_id": "lakeview-institute-1-2020"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2020-04-11",
+    "starts_on": "2020-05-01",
+    "ends_on": null,
+    "value": null,
+    "group": "trainees",
+    "acts_on": 3,
+    "link_type": "clear",
+    "number": "3/2020",
+    "doc_id": "lakeview-institute-3-2020"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2020-07-30",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "Rs 150 per month",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "5/2020",
+    "doc_id": "lakeview-institute-5-2020"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-11",
+  "organisation": "Northfield College",
+  "topic": "resignation notice period",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2021-07-07",
+    "starts_on": "2021-07-07",
+    "ends_on": null,
+    "value": "95 days",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "4/2021",
+    "doc_id": "northfield-college-4-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-11-04",
+    "starts_on": "2021-11-22",
+    "ends_on": null,
+    "value": "55 days",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "8/2021",
+    "doc_id": "northfield-college-8-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-02-09",
+    "starts_on": "2021-12-27",
+    "ends_on": null,
+    "value": "15 days",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "vague",
+    "number": "3/2022",
+    "doc_id": "northfield-college-3-2022"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2022-04-16",
+    "starts_on": "2021-11-01",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 1,
+    "link_type": "vague",
+    "number": "6/2022",
+    "doc_id": "northfield-college-6-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-06-06",
+    "starts_on": "2022-04-19",
+    "ends_on": null,
+    "value": "65 days",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "8/2022",
+    "doc_id": "northfield-college-8-2022"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-12",
+  "organisation": "Northfield College",
+  "topic": "minimum attendance",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2022-04-13",
+    "starts_on": "2022-04-13",
+    "ends_on": null,
+    "value": "50%",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "5/2022",
+    "doc_id": "northfield-college-5-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-06-03",
+    "starts_on": "2022-06-13",
+    "ends_on": null,
+    "value": "55%",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "7/2022",
+    "doc_id": "northfield-college-7-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-08-18",
+    "starts_on": "2022-05-24",
+    "ends_on": null,
+    "value": "70%",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "12/2022",
+    "doc_id": "northfield-college-12-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-11-28",
+    "starts_on": "2022-08-06",
+    "ends_on": null,
+    "value": "85%",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "13/2022",
+    "doc_id": "northfield-college-13-2022"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2023-03-15",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "60%",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "1/2023",
+    "doc_id": "northfield-college-1-2023"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2023-06-08",
+    "starts_on": "2023-07-21",
+    "ends_on": null,
+    "value": null,
+    "group": "trainees",
+    "acts_on": 3,
+    "link_type": "missing",
+    "number": "2/2023",
+    "doc_id": "northfield-college-2-2023"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-13",
+  "organisation": "Lakeview Institute",
+  "topic": "library fine",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2022-08-01",
+    "starts_on": "2022-08-01",
+    "ends_on": null,
+    "value": "Rs 10 per day",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "6/2022",
+    "doc_id": "lakeview-institute-6-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-12-19",
+    "starts_on": "2022-10-27",
+    "ends_on": null,
+    "value": "Rs 16 per day",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "9/2022",
+    "doc_id": "lakeview-institute-9-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2023-04-05",
+    "starts_on": "2023-02-21",
+    "ends_on": null,
+    "value": "Rs 14 per day",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "vague",
+    "number": "2/2023",
+    "doc_id": "lakeview-institute-2-2023"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2023-06-10",
+    "starts_on": "2023-03-11",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "3/2023",
+    "doc_id": "lakeview-institute-3-2023"
+   },
+   {
+    "kind": "change",
+    "published_on": "2023-09-27",
+    "starts_on": "2023-09-30",
+    "ends_on": null,
+    "value": "Rs 2 per day",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "4/2023",
+    "doc_id": "lakeview-institute-4-2023"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2024-02-07",
+    "starts_on": "2024-03-01",
+    "ends_on": null,
+    "value": null,
+    "group": "research scholars",
+    "acts_on": 4,
+    "link_type": "vague",
+    "number": "1/2024",
+    "doc_id": "lakeview-institute-1-2024"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-14",
+  "organisation": "Northfield College",
+  "topic": "late registration fee",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2020-12-01",
+    "starts_on": "2020-12-01",
+    "ends_on": null,
+    "value": "Rs 600",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "4/2020",
+    "doc_id": "northfield-college-4-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-04-03",
+    "starts_on": "2021-03-07",
+    "ends_on": null,
+    "value": "Rs 800",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "3/2021",
+    "doc_id": "northfield-college-3-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-09-03",
+    "starts_on": "2021-05-08",
+    "ends_on": null,
+    "value": "Rs 700",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "6/2021",
+    "doc_id": "northfield-college-6-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-01-09",
+    "starts_on": "2021-12-10",
+    "ends_on": null,
+    "value": "Rs 900",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "missing",
+    "number": "1/2022",
+    "doc_id": "northfield-college-1-2022"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2022-06-10",
+    "starts_on": "2022-06-20",
+    "ends_on": "2022-08-31",
+    "value": "Rs 300",
+    "group": null,
+    "acts_on": 3,
+    "link_type": "clear",
+    "number": "9/2022",
+    "doc_id": "northfield-college-9-2022"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2022-08-11",
+    "starts_on": "2022-09-16",
+    "ends_on": null,
+    "value": null,
+    "group": "trainees",
+    "acts_on": 4,
+    "link_type": "missing",
+    "number": "11/2022",
+    "doc_id": "northfield-college-11-2022"
+   }
+  ]
+ },
+ {
+  "family_id": "dev-15",
+  "organisation": "Harbour Transport Office",
+  "topic": "daily allowance",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2020-05-17",
+    "starts_on": "2020-05-17",
+    "ends_on": null,
+    "value": "Rs 300 per day",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "2/2020",
+    "doc_id": "harbour-transport-office-2-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-10-24",
+    "starts_on": "2020-09-27",
+    "ends_on": null,
+    "value": "Rs 650 per day",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "5/2020",
+    "doc_id": "harbour-transport-office-5-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-12-24",
+    "starts_on": "2020-09-01",
+    "ends_on": null,
+    "value": "Rs 700 per day",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "missing",
+    "number": "6/2020",
+    "doc_id": "harbour-transport-office-6-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-02-10",
+    "starts_on": "2020-12-26",
+    "ends_on": null,
+    "value": "Rs 550 per day",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "1/2021",
+    "doc_id": "harbour-transport-office-1-2021"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2021-05-03",
+    "starts_on": "2021-06-16",
+    "ends_on": null,
+    "value": null,
+    "group": "part-time staff",
+    "acts_on": 3,
+    "link_type": "missing",
+    "number": "2/2021",
+    "doc_id": "harbour-transport-office-2-2021"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2021-08-27",
+    "starts_on": "2020-09-23",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "3/2021",
+    "doc_id": "harbour-transport-office-3-2021"
+   }
+  ]
+ }
+]

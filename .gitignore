@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# Original PDFs stay on this computer.
+data/raw/
+# Can be rebuilt by running the scripts.
+data/processed/
+# Notes stay on this computer. Only the README is shared.
+*.md
+!README.md
