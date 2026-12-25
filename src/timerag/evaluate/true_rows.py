@@ -9,7 +9,7 @@ from timerag.models import Amendment, Link
 RUN_ID = "truth"
 RELATIONS = {
     "first": "insert", "change": "substitute", "temporary": "substitute",
-    "exception": "exempt", "correction": "correct",
+    "exception": "exempt", "correction": "correct", "withdrawal": "withdraw",
 }  # fmt: skip
 
 

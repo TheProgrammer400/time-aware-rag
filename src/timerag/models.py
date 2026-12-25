@@ -7,7 +7,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, field_validator
 
-Relation = Literal["insert", "substitute", "omit", "correct", "supersede", "exempt"]
+Relation = Literal["insert", "substitute", "omit", "correct", "supersede", "exempt", "withdraw"]
 
 
 class Row(BaseModel):
@@ -69,6 +69,17 @@ class Link(Row):
     run_id: str
     source_id: str
     target_id: str
+
+
+class LinkChoice(Row):
+    """One possible target for a notice. target_id is null for "acts on no earlier notice"."""
+
+    run_id: str
+    source_id: str
+    target_id: str | None = None
+    group: str  # "change", "correction" or "withdrawal"
+    basis: str  # why this target is possible, e.g. "named" or "latest"
+    confidence: float | None = None
 
 
 def write_csv(path: Path, model: type[Row], rows: list) -> None:

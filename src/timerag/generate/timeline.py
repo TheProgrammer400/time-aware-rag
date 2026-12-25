@@ -10,7 +10,7 @@ from typing import Literal
 
 from pydantic import BaseModel
 
-Kind = Literal["first", "change", "temporary", "exception", "correction"]
+Kind = Literal["first", "change", "temporary", "exception", "correction", "withdrawal"]
 LinkType = Literal["none", "clear", "vague", "missing"]
 
 # topic: (how a value is written, possible values)
@@ -39,9 +39,9 @@ class Event(BaseModel):
 
     kind: Kind
     published_on: date
-    starts_on: date | None = None  # null in a correction that only changes the value
+    starts_on: date | None = None  # null in a withdrawal, or if only the value is corrected
     ends_on: date | None = None  # first day no longer covered
-    value: str | None = None  # null in a correction that only changes the start date
+    value: str | None = None  # null in a withdrawal, or if only the date is corrected
     group: str | None = None  # only for an exception
     acts_on: int | None = None  # position of the earlier event in the family
     link_type: LinkType = "none"
@@ -65,66 +65,95 @@ def days(rng: random.Random, low: int, high: int) -> timedelta:
     return timedelta(days=rng.randint(low, high))
 
 
+def current_rules(events: list[Event]) -> list[int]:
+    """Positions of the notices that set a value and have not been withdrawn."""
+    withdrawn = {event.acts_on for event in events if event.kind == "withdrawal"}
+    return [
+        position
+        for position, event in enumerate(events)
+        if event.kind in ("first", "change", "temporary") and position not in withdrawn
+    ]
+
+
+def possible_targets(events: list[Event]) -> list[int]:
+    """What a correction or withdrawal could mean: any current rule except the first notice."""
+    return [position for position in current_rules(events) if position != 0]
+
+
 def _event_kinds(rng: random.Random) -> list[str]:
     """The order of events. At least one change always reaches into the past."""
-    changes = ["past change"] + [rng.choice(["past change", "change"]) for _ in range(2)]
-    changes = changes[: rng.randint(2, 3)]
+    changes = ["past change"] + [
+        rng.choice(["past change", "change"]) for _ in range(rng.randint(1, 3))
+    ]
     rng.shuffle(changes)
     if rng.random() < 0.4:
         changes.append("temporary")
     if rng.random() < 0.4:
         changes.append("exception")
-    if rng.random() < 0.6:
-        # After two changes, so that a vague correction could mean either of them.
-        changes.insert(rng.randint(2, len(changes)), "correction")
+    # One to three fixes, each after at least two changes, so there is something to mix up.
+    for _ in range(rng.randint(1, 3)):
+        changes.insert(rng.randint(2, len(changes)), rng.choice(["correction", "withdrawal"]))
     return ["first", *changes]
 
 
+def _make_fix(rng: random.Random, events: list[Event], kind: str, new_value: str) -> Event:
+    """A correction or withdrawal of ANY earlier change, not only the latest one."""
+    target = rng.choice(possible_targets(events))
+    fix = Event(kind=kind, published_on=events[-1].published_on, acts_on=target)
+    if kind == "correction" and rng.random() < 0.5:
+        fix.value = new_value
+    elif kind == "correction":
+        shift = days(rng, 10, 28) * rng.choice([-1, 1])  # shorter than any temporary rule
+        earliest = events[0].starts_on + timedelta(days=1)
+        fix.starts_on = max(earliest, events[target].starts_on + shift)
+    return fix
+
+
+def _pick_link(rng: random.Random, shares: dict[str, float]) -> str:
+    return rng.choices(list(shares), weights=list(shares.values()))[0]
+
+
 def make_family(
-    rng: random.Random, family_id: str, organisation: str, topic: str, link_shares: dict
+    rng: random.Random, family_id: str, organisation: str, topic: str, settings: dict
 ) -> Family:
     pattern, numbers = TOPICS[topic]
     values = [pattern.format(n) for n in rng.sample(list(numbers), k=len(numbers))]
     published = date(rng.randint(2019, 2022), 1, 1) + days(rng, 0, 364)
-    events: list[Event] = []
+    events = [Event(kind="first", published_on=published, starts_on=published, value=values.pop())]
 
-    for kind in _event_kinds(rng):
-        if kind == "first":
-            events.append(
-                Event(kind="first", published_on=published, starts_on=published, value=values.pop())
+    for kind in _event_kinds(rng)[1:]:
+        if kind in ("correction", "withdrawal"):
+            if len(possible_targets(events)) < 2:
+                continue  # earlier withdrawals left only one target, so it would be no puzzle
+            event = _make_fix(rng, events, kind, values[-1])
+            event.link_type = _pick_link(rng, settings["fix_links"])
+            if kind == "withdrawal" and event.link_type == "missing":
+                event.link_type = "vague"  # a withdrawal always mentions some notice
+        else:
+            event = Event(
+                kind="change",
+                published_on=published,
+                acts_on=current_rules(events)[-1],
+                link_type=_pick_link(rng, settings["change_links"]),
             )
-            continue
         published += days(rng, 40, 160)
-        first_start = events[0].starts_on
-        main = [i for i, e in enumerate(events) if e.kind in ("first", "change", "temporary")]
-        event = Event(
-            kind="change",
-            published_on=published,
-            starts_on=published + days(rng, 0, 45),
-            acts_on=main[-1],
-            link_type=rng.choices(list(link_shares), weights=list(link_shares.values()))[0],
-        )
+        event.published_on = published
+
         if kind == "past change":
-            event.starts_on = max(first_start + timedelta(days=1), published - days(rng, 20, 120))
+            earliest = events[0].starts_on + timedelta(days=1)
+            event.starts_on = max(earliest, published - days(rng, 20, 120))
+        elif kind in ("change", "temporary", "exception"):
+            event.starts_on = published + days(rng, 0, 45)
         if kind == "temporary":
             event.kind = "temporary"
             event.ends_on = event.starts_on + days(rng, 30, 90)
         if kind == "exception":
             event.kind = "exception"
             event.group = rng.choice(GROUPS)
-        if kind == "correction":
-            event.kind = "correction"
-            event.acts_on = rng.choice(main[1:])  # never the first notice
-            old = events[event.acts_on]
-            if rng.random() < 0.5:
-                event.starts_on = None  # corrects the value
-            else:
-                shift = days(rng, 10, 28) * rng.choice([-1, 1])  # shorter than any temporary rule
-                event.starts_on = max(first_start + timedelta(days=1), old.starts_on + shift)
-        if event.kind in ("change", "temporary") or (
-            event.kind == "correction" and event.starts_on is None
-        ):
-            event.value = values.pop()
+        if event.kind in ("change", "temporary"):
+            event.value = values[-1]
+        if event.value:
+            values.pop()  # never use the same value twice in a family
         events.append(event)
     return Family(family_id=family_id, organisation=organisation, topic=topic, events=events)
 
@@ -149,9 +178,8 @@ def make_families(split: str, settings: dict) -> list[Family]:
     pairs = [(org, topic) for org in ORGANISATIONS[split] for topic in TOPICS]
     if count > len(pairs):
         raise ValueError(f"only {len(pairs)} different {split} families are possible")
-    shares = {name: settings[name] for name in ("clear", "vague", "missing")}
     families = [
-        make_family(rng, f"{split}-{i:02}", org, topic, shares)
+        make_family(rng, f"{split}-{i:02}", org, topic, settings)
         for i, (org, topic) in enumerate(rng.sample(pairs, count), start=1)
     ]
     number_notices(families)
@@ -171,6 +199,8 @@ def true_answer(family: Family, valid_at: date, known_at: date, who: str) -> Tru
             if event.value:
                 changes["value"] = event.value
             layers[event.acts_on] = layers[event.acts_on].model_copy(update=changes)
+        elif event.kind == "withdrawal":  # scrape the layer off, for every day
+            del layers[event.acts_on]
         else:
             layers[position] = event
 
@@ -182,3 +212,25 @@ def true_answer(family: Family, valid_at: date, known_at: date, who: str) -> Tru
         if covers_day and layer.group in (None, who):
             answer = Truth(value=layer.value or "exempt", doc_id=layer.doc_id)
     return answer
+
+
+def link_matters(family: Family, valid_at: date, known_at: date, who: str) -> bool:
+    """True if misunderstanding ONE unclear correction or withdrawal changes the answer."""
+    truth = true_answer(family, valid_at, known_at, who)
+    for position, event in enumerate(family.events):
+        if event.published_on > known_at:
+            break
+        if event.kind not in ("correction", "withdrawal") or event.link_type == "clear":
+            continue
+        for other in possible_targets(family.events[:position]):
+            events = list(family.events)
+            events[position] = event.model_copy(update={"acts_on": other})
+            # A later notice may act on `other`; skip readings that contradict themselves.
+            later_fixes = [e.acts_on for e in events[position + 1 :]
+                           if e.kind in ("correction", "withdrawal")]  # fmt: skip
+            if event.kind == "withdrawal" and other in later_fixes:
+                continue
+            misread = family.model_copy(update={"events": events})
+            if true_answer(misread, valid_at, known_at, who).value != truth.value:
+                return True
+    return False

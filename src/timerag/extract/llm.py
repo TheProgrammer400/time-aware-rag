@@ -13,7 +13,7 @@ class LLM:
         self.settings = settings
         self.cache_folder = cache_folder
 
-    def _request_body(self, prompt: str, schema: type[BaseModel]) -> dict:
+    def _request_body(self, prompt: str, schema: type[BaseModel], options: dict) -> dict:
         return {
             "model": self.settings["model"],
             "messages": [{"role": "user", "content": prompt}],
@@ -23,6 +23,7 @@ class LLM:
                 "temperature": self.settings["temperature"],
                 "num_ctx": self.settings["num_ctx"],
                 "num_predict": self.settings["max_reply_tokens"],
+                **options,
             },
         }
 
@@ -35,9 +36,12 @@ class LLM:
         with urllib.request.urlopen(request, timeout=self.settings["timeout_seconds"]) as reply:
             return json.load(reply)["message"]["content"]
 
-    def ask(self, prompt: str, schema: type[BaseModel]) -> BaseModel:
-        """Return the reply as `schema`. Raises ValueError if the reply does not fit it."""
-        body = self._request_body(prompt, schema)
+    def ask(self, prompt: str, schema: type[BaseModel], **options) -> BaseModel:
+        """Return the reply as `schema`. Raises ValueError if the reply does not fit it.
+
+        `options` can replace Ollama settings for one question, e.g. temperature and seed.
+        """
+        body = self._request_body(prompt, schema, options)
         key = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()
         cache_file = self.cache_folder / f"{key}.json"
         if cache_file.exists():

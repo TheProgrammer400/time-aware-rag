@@ -1,0 +1,49 @@
+Dev split, 76 notices
+
+=== regex ===
+field          all              none             clear            vague            missing          
+relation       100.0% (76/76)   100.0% (15/15)   100.0% (40/40)   100.0% (13/13)   100.0% (8/8)     
+new_text       100.0% (76/76)   100.0% (15/15)   100.0% (40/40)   100.0% (13/13)   100.0% (8/8)     
+scope          100.0% (76/76)   100.0% (15/15)   100.0% (40/40)   100.0% (13/13)   100.0% (8/8)     
+in_force_on    100.0% (76/76)   100.0% (15/15)   100.0% (40/40)   100.0% (13/13)   100.0% (8/8)     
+applies_from   100.0% (76/76)   100.0% (15/15)   100.0% (40/40)   100.0% (13/13)   100.0% (8/8)     
+applies_until  100.0% (76/76)   100.0% (15/15)   100.0% (40/40)   100.0% (13/13)   100.0% (8/8)     
+link: best      98.7% (75/76)   100.0% (15/15)   100.0% (40/40)    92.3% (12/13)   100.0% (8/8)     
+link: in list  100.0% (76/76)   100.0% (15/15)   100.0% (40/40)   100.0% (13/13)   100.0% (8/8)     
+
+Same fields, only where the true value is not empty:
+relation       100.0% (76/76)
+new_text       100.0% (63/63)
+scope          100.0% (8/8)
+in_force_on    100.0% (38/38)
+applies_from   100.0% (73/73)
+applies_until  100.0% (5/5)
+
+Is the link confidence honest? (without the first notices)
+  said 25% sure, was right   0.0% (0/1)
+  said 87% sure, was right 100.0% (16/16)
+  said 96% sure, was right 100.0% (44/44)
+
+=== llama3.2 ===
+field          all              none             clear            vague            missing          
+relation       100.0% (76/76)   100.0% (15/15)   100.0% (40/40)   100.0% (13/13)   100.0% (8/8)     
+new_text        96.1% (73/76)   100.0% (15/15)    92.5% (37/40)   100.0% (13/13)   100.0% (8/8)     
+scope           97.4% (74/76)   100.0% (15/15)   100.0% (40/40)   100.0% (13/13)    75.0% (6/8)     
+in_force_on     81.6% (62/76)    80.0% (12/15)    82.5% (33/40)    76.9% (10/13)    87.5% (7/8)     
+applies_from    60.5% (46/76)    80.0% (12/15)    50.0% (20/40)    53.8% (7/13)     87.5% (7/8)     
+applies_until   85.5% (65/76)   100.0% (15/15)    75.0% (30/40)    92.3% (12/13)   100.0% (8/8)     
+link: best      98.7% (75/76)   100.0% (15/15)   100.0% (40/40)    92.3% (12/13)   100.0% (8/8)     
+link: in list  100.0% (76/76)   100.0% (15/15)   100.0% (40/40)   100.0% (13/13)   100.0% (8/8)     
+
+Same fields, only where the true value is not empty:
+relation       100.0% (76/76)
+new_text        95.2% (60/63)
+scope           75.0% (6/8)
+in_force_on     63.2% (24/38)
+applies_from    63.0% (46/73)
+applies_until  100.0% (5/5)
+
+Is the link confidence honest? (without the first notices)
+  said 25% sure, was right   0.0% (0/1)
+  said 86% sure, was right 100.0% (16/16)
+  said 96% sure, was right 100.0% (44/44)

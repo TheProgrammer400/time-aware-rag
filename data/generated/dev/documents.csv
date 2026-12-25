@@ -1,77 +1,100 @@
 doc_id,number,kind,title,published_on,source_url,sha256,filename
-lakeview-institute-1-2019,1/2019,notice,Lakeview Institute: parking charge,2019-06-09,,84f6d09b51666990d83d5e1a0b988813aea806742a71be7c76c0082d0994c32a,lakeview-institute-1-2019.txt
-lakeview-institute-2-2019,2/2019,notice,Lakeview Institute: parking charge,2019-07-24,,fed83ca0efa21903c53726a260e0a9a61060a83feec79737c1385c3f485b4d33,lakeview-institute-2-2019.txt
-lakeview-institute-3-2019,3/2019,notice,Lakeview Institute: parking charge,2019-11-21,,7d114998142234089ce8868bf5c5070ede4eb7830898eaa7d4340ceda00eb53c,lakeview-institute-3-2019.txt
-harbour-transport-office-1-2019,1/2019,notice,Harbour Transport Office: library fine,2019-11-23,,32e52ef66bd8e6feceea7a1a553ef7ceb75310f1673e02f32177491018c56f7b,harbour-transport-office-1-2019.txt
-lakeview-institute-1-2020,1/2020,notice,Lakeview Institute: parking charge,2020-01-02,,3c1d9a3a06f67be15ea38f4f9a22b1313cf75f6c867c2facdfee993c1d1c6112,lakeview-institute-1-2020.txt
-lakeview-institute-2-2020,2/2020,notice,Lakeview Institute: minimum attendance,2020-03-08,,7810012c6c6688c96a57e88740bb0c897e995c44dc02b2a4245ed1996db745ab,lakeview-institute-2-2020.txt
-harbour-transport-office-1-2020,1/2020,notice,Harbour Transport Office: library fine,2020-03-16,,c0b864703a642516c9cd357d1af4db7ddde1a426c9dfa7e5c1d24e5adaa48267,harbour-transport-office-1-2020.txt
-lakeview-institute-3-2020,3/2020,notice,Lakeview Institute: parking charge,2020-04-11,,da6745c3bb5b431c42f9ba269111d7e280a9860d3ccea06e30925e81debdb562,lakeview-institute-3-2020.txt
-northfield-college-1-2020,1/2020,notice,Northfield College: travel allowance,2020-05-10,,24be8f9730db170e96a825119a5dfe8c9cd644d389c674f0378560db4cceca7c,northfield-college-1-2020.txt
-harbour-transport-office-2-2020,2/2020,notice,Harbour Transport Office: daily allowance,2020-05-17,,3fcc3d96557a4386d7b58983635b9ad36f9416e13d59aa765b165ccfca084ac7,harbour-transport-office-2-2020.txt
-harbour-transport-office-3-2020,3/2020,notice,Harbour Transport Office: library fine,2020-06-30,,13cfb3083234d346b1920c8f095e59522b7b5c0f7a8985e6dcca517835cf79d7,harbour-transport-office-3-2020.txt
-lakeview-institute-4-2020,4/2020,notice,Lakeview Institute: minimum attendance,2020-07-12,,6a6a96471390e9a289b03d8853db63535eb54742e3cce68d4efb98537dbefa6d,lakeview-institute-4-2020.txt
-northfield-college-2-2020,2/2020,notice,Northfield College: travel allowance,2020-07-26,,fb7701397df61ae44f640601d0e8cf764263c44f4c98918087f9c7a8579faf02,northfield-college-2-2020.txt
-lakeview-institute-5-2020,5/2020,corrigendum,Lakeview Institute: parking charge,2020-07-30,,584ace654125b19fb69efefc8aa4906985e0969fb32f64c936a4b09b62e81517,lakeview-institute-5-2020.txt
-northfield-college-3-2020,3/2020,notice,Northfield College: travel allowance,2020-10-05,,fa188a9a2d74024e5b779ea0e8fbed8b4c27ce5894cf2ccf89cf65708c8758aa,northfield-college-3-2020.txt
-harbour-transport-office-4-2020,4/2020,notice,Harbour Transport Office: library fine,2020-10-23,,cb538a41c9b350ce3fd0506fad6d796950ddb5e283236fc5a51dda4a8c53d619,harbour-transport-office-4-2020.txt
-harbour-transport-office-5-2020,5/2020,notice,Harbour Transport Office: daily allowance,2020-10-24,,02e6befd097dc84ae28df8c4dfaa97061eaa0fc315a51e0c97540ea4fdc663c8,harbour-transport-office-5-2020.txt
-lakeview-institute-6-2020,6/2020,notice,Lakeview Institute: minimum attendance,2020-11-11,,e57841594fb499b2d645b1b1e9af2702eddd0e4c3e7d0b982b14415b9257eaad,lakeview-institute-6-2020.txt
-northfield-college-4-2020,4/2020,notice,Northfield College: late registration fee,2020-12-01,,bc06cd838f6f6a07d31819ac1ef19b534a29e91d16d499c8689c25411811c70b,northfield-college-4-2020.txt
-harbour-transport-office-6-2020,6/2020,notice,Harbour Transport Office: daily allowance,2020-12-24,,d59fea02f91eb82949701d2f1e676b6576a676098f8735d1b79f09fd92cca7ef,harbour-transport-office-6-2020.txt
-harbour-transport-office-1-2021,1/2021,notice,Harbour Transport Office: daily allowance,2021-02-10,,a6f9fa8409e2dda1878e66bb169e58a9ed9fe8c2cbc62ebc85ece00cb29e09eb,harbour-transport-office-1-2021.txt
-lakeview-institute-1-2021,1/2021,notice,Lakeview Institute: minimum attendance,2021-02-20,,ab033981d8cc892dec18f377b6934470813defa714b67502af80834aee09dd29,lakeview-institute-1-2021.txt
-northfield-college-1-2021,1/2021,notice,Northfield College: travel allowance,2021-03-01,,b2762d52c173f84bc25ba1cf00b27409a82cfa6cb6e757ec1e49f836274ca198,northfield-college-1-2021.txt
-northfield-college-2-2021,2/2021,notice,Northfield College: parking charge,2021-03-18,,bc63bfa9a89c3345c3521c11945c638cee1ae216ab4ee4046ac2daee1c45349e,northfield-college-2-2021.txt
-northfield-college-3-2021,3/2021,notice,Northfield College: late registration fee,2021-04-03,,6d44557d2d3872dd364813ea323b8d5e0dc7a05ea28f1bf65d03736fb39f1971,northfield-college-3-2021.txt
-lakeview-institute-2-2021,2/2021,notice,Lakeview Institute: hostel fee,2021-04-20,,56092d9939fa67efb8858b3b0c26fcc1a834df27854f58c72f0b5886a60ad43a,lakeview-institute-2-2021.txt
-lakeview-institute-3-2021,3/2021,corrigendum,Lakeview Institute: minimum attendance,2021-05-02,,5da8b02966d5e44dd277bdba80d6b59cd5a615b5dce7aab5f15126ccd8750334,lakeview-institute-3-2021.txt
-harbour-transport-office-2-2021,2/2021,notice,Harbour Transport Office: daily allowance,2021-05-03,,0210bcedc85075415e63919b0bd3907c9d2d9f1cb3cdb63d0a8dbe63789fb5d2,harbour-transport-office-2-2021.txt
-northfield-college-4-2021,4/2021,notice,Northfield College: resignation notice period,2021-07-07,,bda593f47fd4cc93939d62fae55941a95567336c4da123e6dedf9268c38daae6,northfield-college-4-2021.txt
-lakeview-institute-4-2021,4/2021,notice,Lakeview Institute: daily allowance,2021-07-16,,c6fe78c0ea90bdf79fe2361ce0255f1e0893a5b9200cf95419e00c26cddb7b28,lakeview-institute-4-2021.txt
-northfield-college-5-2021,5/2021,notice,Northfield College: parking charge,2021-08-13,,1d70d49059f6f9fc939591e5b112d9e34b3429fb4514982f110b67b10cab1687,northfield-college-5-2021.txt
-lakeview-institute-5-2021,5/2021,notice,Lakeview Institute: hostel fee,2021-08-17,,f6ed9cf13f512d39ed8a83cc011c05ee8690dab930674915055086595b10045f,lakeview-institute-5-2021.txt
-harbour-transport-office-3-2021,3/2021,corrigendum,Harbour Transport Office: daily allowance,2021-08-27,,a0f812645f8733148be1d79422aea71cdd9c70525f2fa551a8a820138c442ef2,harbour-transport-office-3-2021.txt
-northfield-college-6-2021,6/2021,notice,Northfield College: late registration fee,2021-09-03,,c1487126cc4b23b46daa9e8b4ad2fa6a052dc1ef1055e59f59a2c2c6065fe77f,northfield-college-6-2021.txt
-northfield-college-7-2021,7/2021,notice,Northfield College: parking charge,2021-11-03,,f1ff33895b1e55424b54932dceecb1691ff8ca69018112e915efc42c509ad82f,northfield-college-7-2021.txt
-lakeview-institute-6-2021,6/2021,notice,Lakeview Institute: hostel fee,2021-11-04,,9b6cda48c100ca35ae86c73916fbc7777f38e22703cf14462581c6d79295d740,lakeview-institute-6-2021.txt
-northfield-college-8-2021,8/2021,notice,Northfield College: resignation notice period,2021-11-04,,392a9a0f8f43b0e599a1db6c1311270a383d8719f64a5a0b9cfdd97191e20662,northfield-college-8-2021.txt
-lakeview-institute-7-2021,7/2021,notice,Lakeview Institute: daily allowance,2021-12-07,,e348db6139210f9f739e7a14c20f085dec3fe0579354a221b69cdfb2fb945f0f,lakeview-institute-7-2021.txt
-lakeview-institute-8-2021,8/2021,notice,Lakeview Institute: hostel fee,2021-12-25,,859f64c3a8098c3c9caf6cd1855420590a3fe37ec982232f7bf221e930f13f5f,lakeview-institute-8-2021.txt
-northfield-college-1-2022,1/2022,notice,Northfield College: late registration fee,2022-01-09,,abca417dc0f163d1b9003cffb9f82275ebe531a3287b620298b34dbac9f69ece,northfield-college-1-2022.txt
-lakeview-institute-1-2022,1/2022,notice,Lakeview Institute: resignation notice period,2022-02-03,,30c6c416e62fe8f433ca45fc8ca0ebf29f7da7761d3f67b67301dbdaa59c36b0,lakeview-institute-1-2022.txt
-northfield-college-2-2022,2/2022,notice,Northfield College: parking charge,2022-02-04,,23dbdf57f320080912854b978fba5f833677354a4f641f105c06bef113f432a2,northfield-college-2-2022.txt
-northfield-college-3-2022,3/2022,notice,Northfield College: resignation notice period,2022-02-09,,c3dc4e557163a562ffae9ff743173112c201c2e40fac84c124aca4870958c424,northfield-college-3-2022.txt
-lakeview-institute-2-2022,2/2022,notice,Lakeview Institute: daily allowance,2022-03-08,,a3450c05b6d6d68c195d667c0bf9a77a7e4b1c90d1070b8bdfb338ffb9f6aee9,lakeview-institute-2-2022.txt
-harbour-transport-office-1-2022,1/2022,notice,Harbour Transport Office: hostel fee,2022-03-11,,92f4670be2b08616a0584ad2839d5f9f140d447e37aade3dd179a9ee30056cbe,harbour-transport-office-1-2022.txt
-lakeview-institute-3-2022,3/2022,notice,Lakeview Institute: resignation notice period,2022-03-29,,f473f0c6aa7254fa539872439ad22bd4d589f6e3bf74f59393dcc45cf7b6220d,lakeview-institute-3-2022.txt
-northfield-college-4-2022,4/2022,corrigendum,Northfield College: parking charge,2022-03-29,,883d2b55550ec5e6a817f0ce92bdcb5239d42058c202e1890924d4f56322c643,northfield-college-4-2022.txt
-lakeview-institute-4-2022,4/2022,notice,Lakeview Institute: hostel fee,2022-04-05,,085ba869baad494ec23f97de37df5132bfa0a8354aac3e6cf55bfd664fc359c0,lakeview-institute-4-2022.txt
-northfield-college-5-2022,5/2022,notice,Northfield College: minimum attendance,2022-04-13,,d660a422bb7ac1fcaf8c608c4782e92fbdcb049c587d36221022a6e976ac4ff1,northfield-college-5-2022.txt
-northfield-college-6-2022,6/2022,corrigendum,Northfield College: resignation notice period,2022-04-16,,a125c5ae4c5d2155778bf810ecc81b90caf743e9461cf652f3588f37106e90c0,northfield-college-6-2022.txt
-lakeview-institute-5-2022,5/2022,notice,Lakeview Institute: resignation notice period,2022-05-28,,a3c01215bb246068e86c4d2323d766eaced86e8a00a820dfc42847085f9811cc,lakeview-institute-5-2022.txt
-northfield-college-7-2022,7/2022,notice,Northfield College: minimum attendance,2022-06-03,,c7923f91afb38b9df82589c46b49d1756e572e2e118bd2f42c715ac2babf12b3,northfield-college-7-2022.txt
-northfield-college-8-2022,8/2022,notice,Northfield College: resignation notice period,2022-06-06,,210cfdf056d4e8b0a3f683b4d01ab4c0241c2e00c7c67bbac095d3b42f58f8eb,northfield-college-8-2022.txt
-northfield-college-9-2022,9/2022,notice,Northfield College: late registration fee,2022-06-10,,4043ab474a2932afc9c4ad4fc1c5c4b8e1bd73581f0c3f897423188611db8536,northfield-college-9-2022.txt
-harbour-transport-office-2-2022,2/2022,notice,Harbour Transport Office: hostel fee,2022-07-06,,f26b696ddc4e7a8bb9f74fe0892e2363f41c4344440296e55e06c8323e04c203,harbour-transport-office-2-2022.txt
-northfield-college-10-2022,10/2022,notice,Northfield College: parking charge,2022-07-30,,0f2b71f04f33f91eeabfcd9169e943efa4eeadc367f85a10328a81988ead8fdc,northfield-college-10-2022.txt
-lakeview-institute-6-2022,6/2022,notice,Lakeview Institute: library fine,2022-08-01,,8489a40b19a80751f4dbddbed42c70a41c47bb539bd79c2ced268ac999f9b435,lakeview-institute-6-2022.txt
-northfield-college-11-2022,11/2022,notice,Northfield College: late registration fee,2022-08-11,,39980323dcc87b5f664c827e668ee1079543aaa42e072bc74bae4e8bf4c8138d,northfield-college-11-2022.txt
-northfield-college-12-2022,12/2022,notice,Northfield College: minimum attendance,2022-08-18,,c883345a42c0e587511b53f669c944386c8409ab3fa59d7cb8b9329ca491711a,northfield-college-12-2022.txt
-lakeview-institute-7-2022,7/2022,notice,Lakeview Institute: resignation notice period,2022-09-05,,6e62c10494fd930572f6faa4ae4d13f6d441d732831f41c7407944e57ccbf875,lakeview-institute-7-2022.txt
-harbour-transport-office-3-2022,3/2022,notice,Harbour Transport Office: hostel fee,2022-10-16,,73d3b4210691004b6f2e3cce0e68878b7b1a452d53b6125e64c9427c1da58523,harbour-transport-office-3-2022.txt
-harbour-transport-office-4-2022,4/2022,notice,Harbour Transport Office: travel allowance,2022-11-05,,aae95dc63c63c8761c3e9e59010fec1ceb9992e88ee18af7fdcb00a02cd61dc0,harbour-transport-office-4-2022.txt
-northfield-college-13-2022,13/2022,notice,Northfield College: minimum attendance,2022-11-28,,0c37195ad978840ba2f10844f39fc0c5a5caf2ff02ed3735d3269578a40f2d15,northfield-college-13-2022.txt
-lakeview-institute-8-2022,8/2022,notice,Lakeview Institute: resignation notice period,2022-12-03,,5ed27e9918043efe76c8951337847e976bd57031d1d5a21c6d240b82990e2b93,lakeview-institute-8-2022.txt
-harbour-transport-office-5-2022,5/2022,notice,Harbour Transport Office: hostel fee,2022-12-13,,4f6e0b996ea00843c5dd40b39669bc620418def3be5d6510a8326414f605612c,harbour-transport-office-5-2022.txt
-lakeview-institute-9-2022,9/2022,notice,Lakeview Institute: library fine,2022-12-19,,166c6fe8e3d7428e6466bc1ed6e1db93f29f453c0c597207d651fd241f5a43b1,lakeview-institute-9-2022.txt
-harbour-transport-office-6-2022,6/2022,notice,Harbour Transport Office: travel allowance,2022-12-20,,1628e616c06952fd53927791ec4be68e57fac4d53eb74c38951742c1290c0050,harbour-transport-office-6-2022.txt
-lakeview-institute-1-2023,1/2023,corrigendum,Lakeview Institute: resignation notice period,2023-02-13,,daa61fb3ceedfdf6cbd52edb1b03c6ed7c975011ed7222513d3ae2f7678547eb,lakeview-institute-1-2023.txt
-harbour-transport-office-1-2023,1/2023,notice,Harbour Transport Office: travel allowance,2023-03-13,,cd5accf19b57a180e2962fd3c3d73d4bea405fc31892ae0d8bc0ea9a87b5ff89,harbour-transport-office-1-2023.txt
-northfield-college-1-2023,1/2023,corrigendum,Northfield College: minimum attendance,2023-03-15,,4f0206293d502c806705b1c501700f84db6206b4d4a36ebacf1ed88d79169d56,northfield-college-1-2023.txt
-lakeview-institute-2-2023,2/2023,notice,Lakeview Institute: library fine,2023-04-05,,86d9aeb3e1ab27463455989b6faeb028fb1dc36c530558387eb61626be1f0538,lakeview-institute-2-2023.txt
-harbour-transport-office-2-2023,2/2023,notice,Harbour Transport Office: travel allowance,2023-04-23,,804b50cdd8b1cee892e2ed578da385122414806d51ae4e8d444530eb49c1370e,harbour-transport-office-2-2023.txt
-northfield-college-2-2023,2/2023,notice,Northfield College: minimum attendance,2023-06-08,,dd7d23efb80a47b3517b7f50934c1e7073ca9fffbf6979ca2f1e28b00e5c8ccd,northfield-college-2-2023.txt
-lakeview-institute-3-2023,3/2023,corrigendum,Lakeview Institute: library fine,2023-06-10,,8577501bee9b8689eaee874e49ccd09d3d8e437536e4ab1fe8360ed96e7646f0,lakeview-institute-3-2023.txt
-lakeview-institute-4-2023,4/2023,notice,Lakeview Institute: library fine,2023-09-27,,e7db432bcf7c6e5e615c2c01a60cabced96794d57586e696e55901780de38cda,lakeview-institute-4-2023.txt
-lakeview-institute-1-2024,1/2024,notice,Lakeview Institute: library fine,2024-02-07,,92902724d626aa9e51024126de5b3b1f6025c767ca3b62d583a09cfa23701753,lakeview-institute-1-2024.txt
+northfield-college-1-2019,1/2019,notice,Northfield College: minimum attendance,2019-01-30,,074a2df08b4e5e45a75b57eb0c92a157c2a20862e7a69f942e4dc7f538b02137,northfield-college-1-2019.txt
+lakeview-institute-1-2019,1/2019,notice,Lakeview Institute: minimum attendance,2019-05-13,,91bec40e0ac23ec14e0956d91882fc4d0c2ab3f3b1785a063bb938d65c534d4e,lakeview-institute-1-2019.txt
+northfield-college-2-2019,2/2019,notice,Northfield College: late registration fee,2019-05-13,,7b61f50e1f23b25a050efd9d0187e03ad2befe106841c4289021c7126b9e2900,northfield-college-2-2019.txt
+northfield-college-3-2019,3/2019,notice,Northfield College: minimum attendance,2019-05-22,,d96eb723bc73debe9722ff1b96b9912ce3aeed9eb9e211e567c10fc2443e6486,northfield-college-3-2019.txt
+northfield-college-4-2019,4/2019,notice,Northfield College: late registration fee,2019-08-12,,ab2394edbc46943f2fa347034aa9e0802a4914abc70a3653a5a5389676fcae69,northfield-college-4-2019.txt
+northfield-college-5-2019,5/2019,notice,Northfield College: minimum attendance,2019-09-08,,89af56c432f5a135df3945778c2e3fad50f5d19a51b69a60bf32447b92d47b01,northfield-college-5-2019.txt
+lakeview-institute-2-2019,2/2019,notice,Lakeview Institute: minimum attendance,2019-09-22,,c040f81d5fa5097c64a38c3fda468420c0ddeda8c2deeed88687ee30dda3869c,lakeview-institute-2-2019.txt
+northfield-college-6-2019,6/2019,notice,Northfield College: late registration fee,2019-09-30,,6262eb3314e4d5bd5e2e470ffbc3429fdae8ee78fad3d788979e102dc965438e,northfield-college-6-2019.txt
+northfield-college-7-2019,7/2019,notice,Northfield College: late registration fee,2019-12-20,,189e451df2a10339c623facfe15af5929ea815dd9b620480916c26fa8816d596,northfield-college-7-2019.txt
+northfield-college-1-2020,1/2020,corrigendum,Northfield College: minimum attendance,2020-01-31,,b75a2b9aa27d5ecb558c72d562d54700a26c9404756fad6e15c0417dec07e7ff,northfield-college-1-2020.txt
+northfield-college-2-2020,2/2020,notice,Northfield College: late registration fee,2020-02-08,,831845dd32a2cf15db1ba936138ceb33aa809cfeffb3b90a1ee95d68a209fa04,northfield-college-2-2020.txt
+lakeview-institute-1-2020,1/2020,notice,Lakeview Institute: daily allowance,2020-02-14,,5abde131fd54cc5132eaa19211462c506cd3a22e76eb9d8f039e4662eac507ea,lakeview-institute-1-2020.txt
+lakeview-institute-2-2020,2/2020,notice,Lakeview Institute: minimum attendance,2020-02-19,,bfff2d720013d6d55908d6ff2da4cb68eaeab3ebfec24fffa272b6ee53f5d975,lakeview-institute-2-2020.txt
+northfield-college-3-2020,3/2020,corrigendum,Northfield College: minimum attendance,2020-03-23,,f4126a77bc17618b1cf5de0248ecf07aab2d3026eae29237b13c7dfe2af753f7,northfield-college-3-2020.txt
+lakeview-institute-3-2020,3/2020,notice,Lakeview Institute: minimum attendance,2020-04-09,,45c7ec35d82ea174c1f9e23eca113fe0a736ebbf2e5d61afac96c757175b06b8,lakeview-institute-3-2020.txt
+northfield-college-4-2020,4/2020,notice,Northfield College: resignation notice period,2020-05-03,,6836c436d9914f56e4d6998b2142b7474c5ff29a7434ef5fefa566c121ce0320,northfield-college-4-2020.txt
+northfield-college-5-2020,5/2020,notice,Northfield College: travel allowance,2020-05-10,,583886a953e126af237bd7133bed0d9300b72b29b00a3df22055b9123b660488,northfield-college-5-2020.txt
+lakeview-institute-4-2020,4/2020,notice,Lakeview Institute: daily allowance,2020-05-23,,f1288b260af2123bb4a92e14fa63c1f6072b5898ab5c332fd9f39fb8c14e9af7,lakeview-institute-4-2020.txt
+northfield-college-6-2020,6/2020,notice,Northfield College: resignation notice period,2020-06-25,,ae311baf96fd34bfff82d5af389f9ac1ee61a99332c6d9639966a87b19ee173f,northfield-college-6-2020.txt
+northfield-college-7-2020,7/2020,corrigendum,Northfield College: late registration fee,2020-06-28,,0aa44d9330867819668804b384e75fb3e4f7efa36385d7994181bca61a78e074,northfield-college-7-2020.txt
+lakeview-institute-5-2020,5/2020,corrigendum,Lakeview Institute: minimum attendance,2020-08-09,,3e6b598d27122917adc246d7539d6bf5f42de5b865ab6e34abe0591566a952cb,lakeview-institute-5-2020.txt
+northfield-college-8-2020,8/2020,notice,Northfield College: resignation notice period,2020-08-11,,a083e76133dcd572d3583043721bd8ab0e3b82f14069911a85146d9a43d22a0a,northfield-college-8-2020.txt
+northfield-college-9-2020,9/2020,notice,Northfield College: late registration fee,2020-08-11,,4aacaec166ecf3fcf38ab0b4eb11c5e28ca6acc27a82993aa1f7c341f0d6eda3,northfield-college-9-2020.txt
+lakeview-institute-6-2020,6/2020,notice,Lakeview Institute: daily allowance,2020-09-04,,13e724659167d83ada8e187970b960a5d33dd82a1c5c487efcd421c7af8d4ebf,lakeview-institute-6-2020.txt
+northfield-college-10-2020,10/2020,notice,Northfield College: travel allowance,2020-09-15,,30f6b78b31e47174c7d97516ef4eb9bfcdbbefbb104b841fc97890c9b3403929,northfield-college-10-2020.txt
+northfield-college-11-2020,11/2020,notice,Northfield College: resignation notice period,2020-10-23,,3b1f1cccc1e8254a67b452c2b32b0f4444ee92b602f8667e437907d2089e7992,northfield-college-11-2020.txt
+lakeview-institute-7-2020,7/2020,notice,Lakeview Institute: daily allowance,2020-11-06,,b799a16c95d88cb32087161a9ae25ef5b81308f79fc183d09f1621df69f160ab,lakeview-institute-7-2020.txt
+northfield-college-12-2020,12/2020,notice,Northfield College: travel allowance,2020-11-23,,b67a949996f163375a76c74b61fc268d29126ee26fab02cf9b202f6b8cd4b851,northfield-college-12-2020.txt
+lakeview-institute-8-2020,8/2020,notice,Lakeview Institute: minimum attendance,2020-11-24,,2efda79936ad3c1abd8148d178b83a194fd278a0d97095f4026c82004559e62a,lakeview-institute-8-2020.txt
+northfield-college-13-2020,13/2020,notice,Northfield College: resignation notice period,2020-12-20,,feebca2258ae961dcb72fdce3845aee7cec4861752b14971322f6aa2f5a801da,northfield-college-13-2020.txt
+lakeview-institute-1-2021,1/2021,notice,Lakeview Institute: minimum attendance,2021-01-16,,a41f6240c54312c05a6e40cfd3b63b011cd53115b0250b22af089f487546d012,lakeview-institute-1-2021.txt
+northfield-college-1-2021,1/2021,notice,Northfield College: travel allowance,2021-01-23,,9b1da779dc07ef82f5ba1b3cbaf9bfedd1c8ed7b9287e880b94ee16e48124684,northfield-college-1-2021.txt
+northfield-college-2-2021,2/2021,notice,Northfield College: resignation notice period,2021-02-24,,092cfd5edc02331ef6924fdf72120d07e23e05ed56f6920db4b6a7e78c2fd1d6,northfield-college-2-2021.txt
+harbour-transport-office-1-2021,1/2021,notice,Harbour Transport Office: hostel fee,2021-02-27,,55455e456bc364d222cef5b8cf1b68eb3173e1a371208bca78d958d0011d9069,harbour-transport-office-1-2021.txt
+northfield-college-3-2021,3/2021,notice,Northfield College: travel allowance,2021-03-04,,df29975d965df06f87cffeb4d7b31727262211422bca80f66d869b6d0751a499,northfield-college-3-2021.txt
+lakeview-institute-2-2021,2/2021,corrigendum,Lakeview Institute: daily allowance,2021-03-07,,4271a69388b8b1cde8b50978c68a9765b578f7a5a3c2afe7979da998ce76c598,lakeview-institute-2-2021.txt
+northfield-college-4-2021,4/2021,notice,Northfield College: parking charge,2021-03-18,,321338400f1f9338db7497d173af1f7a15084240e4b9a01ac8d1cd5a762ba293,northfield-college-4-2021.txt
+lakeview-institute-3-2021,3/2021,notice,Lakeview Institute: minimum attendance,2021-04-13,,943238fbc83955c18b57b1e5e18f16ae33dbd4ec8713a6936f56778990e0aaac,lakeview-institute-3-2021.txt
+harbour-transport-office-2-2021,2/2021,notice,Harbour Transport Office: daily allowance,2021-04-17,,432ef3da57ef030183ec6b863320e58d10f1ac20783bedf69a68619555aff36c,harbour-transport-office-2-2021.txt
+northfield-college-5-2021,5/2021,corrigendum,Northfield College: travel allowance,2021-04-19,,b41e296428815724f28b5b7df1506e5b9c71086eaf272954c5ba5d902d3ceffc,northfield-college-5-2021.txt
+northfield-college-6-2021,6/2021,corrigendum,Northfield College: resignation notice period,2021-04-26,,ea70b37cd5e286bad4b69422225b78ed6752e2f72c64f9bbb99d46193bddfabb,northfield-college-6-2021.txt
+lakeview-institute-4-2021,4/2021,corrigendum,Lakeview Institute: daily allowance,2021-04-29,,63c61141ac3effe5dc3cacf8dc7b0139469d9acac0b36361b6f92fa0f421633d,lakeview-institute-4-2021.txt
+harbour-transport-office-3-2021,3/2021,notice,Harbour Transport Office: travel allowance,2021-05-10,,d7232e4ba88ca847c50d6f14780ce3c6058ecfb759fc7ea1d0c5bc68370de4e5,harbour-transport-office-3-2021.txt
+harbour-transport-office-4-2021,4/2021,notice,Harbour Transport Office: hostel fee,2021-06-04,,a2d81b6adce546d6d9dafd7823770e42e0d205b5053055e925bf5383ebb21a79,harbour-transport-office-4-2021.txt
+lakeview-institute-5-2021,5/2021,notice,Lakeview Institute: daily allowance,2021-07-20,,24d6a4cae7ec1445e0d4a0ec5d706a1808937bb6e95763f374af4b3d9bcf6d7c,lakeview-institute-5-2021.txt
+northfield-college-7-2021,7/2021,notice,Northfield College: parking charge,2021-07-21,,44c05cc7ff134b3494a4cbffe6ac27ccc531c068ffebd2f2eb6c51f011db294a,northfield-college-7-2021.txt
+harbour-transport-office-5-2021,5/2021,notice,Harbour Transport Office: hostel fee,2021-07-22,,db2165a5e823f2b5e0ffbbda76baf74674980c64c918a1baeb9fa075f63ba0d9,harbour-transport-office-5-2021.txt
+harbour-transport-office-6-2021,6/2021,notice,Harbour Transport Office: travel allowance,2021-09-10,,c898558326e4dc97f4b3a85cc647f9db9e846b26d77fbcbd6b2052ddf69230eb,harbour-transport-office-6-2021.txt
+harbour-transport-office-7-2021,7/2021,notice,Harbour Transport Office: daily allowance,2021-09-13,,611fd89a7eb565c4d6523073ffd97fafa51993ad876ef2a2a62cbc282a27a7bf,harbour-transport-office-7-2021.txt
+northfield-college-8-2021,8/2021,notice,Northfield College: parking charge,2021-09-24,,8d3cdfe280c7165d2f6dc57f1b6ffd9e4d565af4427a4a9889e9622162d5e497,northfield-college-8-2021.txt
+northfield-college-9-2021,9/2021,notice,Northfield College: travel allowance,2021-09-24,,5affaf77fb5eba5283ccf9c7b660a61eeffb702548c85a458d2c8025e285612d,northfield-college-9-2021.txt
+lakeview-institute-6-2021,6/2021,notice,Lakeview Institute: daily allowance,2021-11-08,,3af9735b31cfb14f9e4d5e94f915777ae799713978397be1ba2327e88601dc36,lakeview-institute-6-2021.txt
+harbour-transport-office-8-2021,8/2021,corrigendum,Harbour Transport Office: hostel fee,2021-11-09,,ffa8b1d1a8da53b866a781127b8831ce621dee30984e1db05d69a7ce49322b34,harbour-transport-office-8-2021.txt
+harbour-transport-office-9-2021,9/2021,notice,Harbour Transport Office: daily allowance,2021-11-23,,bb98cb2c40aa2c1bdbf0ee9a773d3f630b9c584c65703a02fd8ce34f875c9769,harbour-transport-office-9-2021.txt
+northfield-college-10-2021,10/2021,notice,Northfield College: parking charge,2021-12-10,,11469ab893d07a2c704fcfba82b912752f76f8116f72f165204e62a2540260f5,northfield-college-10-2021.txt
+lakeview-institute-7-2021,7/2021,notice,Lakeview Institute: hostel fee,2021-12-20,,12a27921a6b30b4450244912ca4669c9b9ea6c3047e3a0ccba95879590d2291c,lakeview-institute-7-2021.txt
+harbour-transport-office-10-2021,10/2021,notice,Harbour Transport Office: hostel fee,2021-12-25,,764923b7172842d31b6710572abeed3d29f2df95a8bb11272f14a8179c8c9659,harbour-transport-office-10-2021.txt
+harbour-transport-office-1-2022,1/2022,notice,Harbour Transport Office: travel allowance,2022-01-06,,ce3ab74314a375e90f7e5537981e03805c83d42a67313041a5bd2240a3e9e20c,harbour-transport-office-1-2022.txt
+harbour-transport-office-2-2022,2/2022,notice,Harbour Transport Office: hostel fee,2022-02-16,,9c01fb8a6cdf63cf37d6111c03a5a10baada3310b2e37e8a551b99f1a14fd2d5,harbour-transport-office-2-2022.txt
+harbour-transport-office-3-2022,3/2022,notice,Harbour Transport Office: daily allowance,2022-02-19,,d90acb5beddea83180ddc9b34e766df23ba13a13203b60ea063bc74e61dcce63,harbour-transport-office-3-2022.txt
+lakeview-institute-1-2022,1/2022,notice,Lakeview Institute: hostel fee,2022-02-22,,bb330811c9c77994cb0559c3ea0cbe01b048f19f8292e30a76d67371cb2ca192,lakeview-institute-1-2022.txt
+northfield-college-1-2022,1/2022,notice,Northfield College: parking charge,2022-04-11,,bece1b8fed0fb803b5dc58b2ace75c824067793ff632d6d9b14cfa221e3a5dcf,northfield-college-1-2022.txt
+lakeview-institute-2-2022,2/2022,notice,Lakeview Institute: parking charge,2022-04-13,,bb411c1c5fd225b19217f09c9bbefda83fed0a89caf9245a9d6e183269ecefbe,lakeview-institute-2-2022.txt
+harbour-transport-office-4-2022,4/2022,notice,Harbour Transport Office: library fine,2022-05-06,,e539dadfdc614ada2c32e595539e86cde5ebfc723a50d49471c4c81409336dfb,harbour-transport-office-4-2022.txt
+lakeview-institute-3-2022,3/2022,notice,Lakeview Institute: resignation notice period,2022-05-18,,73194da6843b489684738d767633605062a8bcd14fa7833a7bdbe6eb98f6446e,lakeview-institute-3-2022.txt
+lakeview-institute-4-2022,4/2022,notice,Lakeview Institute: hostel fee,2022-05-18,,256dac6506c0b74c5c5525beda9cb4c02bf519faaef03d343e3888ac6796dce1,lakeview-institute-4-2022.txt
+harbour-transport-office-5-2022,5/2022,notice,Harbour Transport Office: travel allowance,2022-05-21,,c9f66b03035e9bf043633226cecc64edae5ecd6041968456b82df9e5b221bff7,harbour-transport-office-5-2022.txt
+lakeview-institute-5-2022,5/2022,notice,Lakeview Institute: library fine,2022-06-11,,956e9de50dca78288873c44fcb4d258b7f20ea0df67707813fe79a9ad34a9b49,lakeview-institute-5-2022.txt
+harbour-transport-office-6-2022,6/2022,corrigendum,Harbour Transport Office: daily allowance,2022-06-14,,df059f4ce9e4f528bec7166e2a205304996c5382341f3b672e2af48bd23c3c57,harbour-transport-office-6-2022.txt
+harbour-transport-office-7-2022,7/2022,notice,Harbour Transport Office: hostel fee,2022-06-16,,eaf77e79593aefa95f0adba8f721723da74aa67aed43aad2ca692534ed219ad1,harbour-transport-office-7-2022.txt
+lakeview-institute-6-2022,6/2022,notice,Lakeview Institute: hostel fee,2022-06-28,,815cc0c853e591716ed344f216b5dab8633b45a99376c0578a7b69098e11be45,lakeview-institute-6-2022.txt
+lakeview-institute-7-2022,7/2022,notice,Lakeview Institute: parking charge,2022-06-30,,1ef7bef986c4f3428455bb97385a45028e1f99bb2aa3ad768e4d68b53670ea51,lakeview-institute-7-2022.txt
+harbour-transport-office-8-2022,8/2022,notice,Harbour Transport Office: library fine,2022-07-19,,2a5e8b97dce7da645b526bdc082cb3896400c59fb6255cad4ff3da56a1252008,harbour-transport-office-8-2022.txt
+harbour-transport-office-9-2022,9/2022,notice,Harbour Transport Office: daily allowance,2022-07-25,,c4f1d3d82179e42f7a41a63b79749d51e8e4dd28023fbaa52df99fe9b5d5e92c,harbour-transport-office-9-2022.txt
+northfield-college-2-2022,2/2022,notice,Northfield College: parking charge,2022-08-28,,d7b9b2bc5c0bbefeecbc89adeb574ae2b738ccd8d0a2e6d5557d2e9cac0c279a,northfield-college-2-2022.txt
+lakeview-institute-8-2022,8/2022,notice,Lakeview Institute: parking charge,2022-08-30,,8b1b71d88f218ab1d285561696f46bf343bb7764fd0a3a8d6bb043c35d2293d9,lakeview-institute-8-2022.txt
+lakeview-institute-9-2022,9/2022,notice,Lakeview Institute: hostel fee,2022-09-18,,a4e1d8ea0b6d36dfe51771ae7f4553633e97be111f949f9e7986a1ed7984c7b6,lakeview-institute-9-2022.txt
+lakeview-institute-10-2022,10/2022,notice,Lakeview Institute: library fine,2022-09-26,,dc58943f399d515b419cb0d6ef6ce59cd3c83601fd4c2efe60c41815ef47b8e4,lakeview-institute-10-2022.txt
+lakeview-institute-11-2022,11/2022,notice,Lakeview Institute: resignation notice period,2022-10-08,,fca4d1fa84c6bf8a1b263ba3f9fd0b9d7720a464b1a185c506e150d3e49c7722,lakeview-institute-11-2022.txt
+harbour-transport-office-10-2022,10/2022,notice,Harbour Transport Office: travel allowance,2022-10-19,,7e6dc76b8c671340f5633a5ec1b2dfcf57d7218b7631c9a4253a167d511bfc1e,harbour-transport-office-10-2022.txt
+harbour-transport-office-11-2022,11/2022,notice,Harbour Transport Office: library fine,2022-10-22,,2346b66c0d058579af9f9759391ce54fa84d2fea653b74320a07ee63328fc096,harbour-transport-office-11-2022.txt
+lakeview-institute-12-2022,12/2022,notice,Lakeview Institute: hostel fee,2022-11-25,,6b42fad92e081bc515e5b69311ce456a317b89a1d6155971c0a6896daaaeda4d,lakeview-institute-12-2022.txt
+lakeview-institute-13-2022,13/2022,notice,Lakeview Institute: parking charge,2022-12-13,,111de3942713fe2d75a7457a7e1757a982c247795247597ee6a96b9615a50f79,lakeview-institute-13-2022.txt
+harbour-transport-office-12-2022,12/2022,notice,Harbour Transport Office: daily allowance,2022-12-14,,97d8ad5881e8d8dceeeef2a27a117d2bcab97272c1ab03de4555b218beb19d7b,harbour-transport-office-12-2022.txt
+lakeview-institute-14-2022,14/2022,notice,Lakeview Institute: resignation notice period,2022-12-18,,22fbfb0a61bcba7f682536abb7f6597c388550dc73e725164b32b4f74b3fa652,lakeview-institute-14-2022.txt
+harbour-transport-office-1-2023,1/2023,corrigendum,Harbour Transport Office: travel allowance,2023-01-13,,5cadf451e975acaaeaaacb53a95f89b14ff46801c74ab98385c933b4dd38787a,harbour-transport-office-1-2023.txt
+lakeview-institute-1-2023,1/2023,notice,Lakeview Institute: library fine,2023-02-13,,c99de76a60770667d37248ec25c575603645ab406a15fd6f634d3737ef092846,lakeview-institute-1-2023.txt
+lakeview-institute-2-2023,2/2023,notice,Lakeview Institute: resignation notice period,2023-02-18,,4b90c30aa67aae2399b65f78a070540d9eef124213411d08de4f2bff9bb89fe3,lakeview-institute-2-2023.txt
+harbour-transport-office-2-2023,2/2023,notice,Harbour Transport Office: library fine,2023-03-08,,e507567645ffc05de64594f5da26a68927ebfe30b4899ba910b06311cf22ef49,harbour-transport-office-2-2023.txt
+lakeview-institute-3-2023,3/2023,notice,Lakeview Institute: parking charge,2023-03-29,,1bf318a80fbe580848e5709367342eb5ac7b507bd14a5be8630a22e6169f5c09,lakeview-institute-3-2023.txt
+lakeview-institute-4-2023,4/2023,notice,Lakeview Institute: library fine,2023-04-15,,ab5ee931c32cc5abe2ab7d2a3beb014c443e830d397290ac980a186a3854a6fd,lakeview-institute-4-2023.txt
+harbour-transport-office-3-2023,3/2023,notice,Harbour Transport Office: daily allowance,2023-05-15,,2ad9fbe82e394a7f6103f1fa2839d20b3aaef719f1d6f776c0538023af34bb30,harbour-transport-office-3-2023.txt
+lakeview-institute-5-2023,5/2023,notice,Lakeview Institute: library fine,2023-05-30,,42ed893af8c9b7a769d67c8d806deb9d3e44d1e3997a1435032b67e5b56207bd,lakeview-institute-5-2023.txt
+harbour-transport-office-4-2023,4/2023,notice,Harbour Transport Office: library fine,2023-06-01,,5ed806e1f57182da5eab686b352740603eb753da53c185a669b54374197683a2,harbour-transport-office-4-2023.txt
+harbour-transport-office-5-2023,5/2023,notice,Harbour Transport Office: travel allowance,2023-06-06,,2cc552817260b2e1f2a9698f88b75a9ddae6e8f7e577bc41fe9bc13abe9f5da1,harbour-transport-office-5-2023.txt
+lakeview-institute-6-2023,6/2023,corrigendum,Lakeview Institute: resignation notice period,2023-06-17,,e5b1f678dc0bb9ee229122e7b8f7dc256023424d9f03d8781775c5254c7a6f49,lakeview-institute-6-2023.txt
+harbour-transport-office-6-2023,6/2023,notice,Harbour Transport Office: travel allowance,2023-09-05,,7ef238cd98ce1b4e227fe903a9df6924e4639c090372e5171107ea5c41618aa0,harbour-transport-office-6-2023.txt
+lakeview-institute-7-2023,7/2023,notice,Lakeview Institute: resignation notice period,2023-11-04,,49626bdb67a063508c396456f82550a87854003b154930bc72f4b8a699567e78,lakeview-institute-7-2023.txt
+lakeview-institute-8-2023,8/2023,notice,Lakeview Institute: resignation notice period,2023-12-27,,a29e4b9e3ba6e783ecd700e282db9d840ee536125a90dac370d1a2d64e204870,lakeview-institute-8-2023.txt

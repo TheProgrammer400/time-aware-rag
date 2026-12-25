@@ -1,351 +1,351 @@
-question_id,pair_id,family_id,pair_kind,hardest_link,expected_value,expected_doc_id
-q0001,test-12-changed-3,test-12,changed,missing,Rs 6 per day,riverside-polytechnic-11-2021
-q0002,test-05-changed-3,test-05,changed,none,Rs 900,riverside-polytechnic-4-2022
-q0003,test-29-changed-2,test-29,changed,none,Rs 5500 per month,hilltop-research-centre-3-2021
-q0004,test-06-same-1,test-06,same,clear,Rs 22 per km,meadow-public-works-2-2019
-q0005,test-10-changed-2,test-10,changed,missing,Rs 14 per day,eastgate-university-4-2019
-q0006,test-22-changed-3,test-22,changed,none,Rs 150 per month,sunrise-training-academy-2-2021
-q0007,test-01-changed-3,test-01,changed,vague,65%,sunrise-training-academy-11-2021
-q0008,test-27-changed-1,test-27,changed,clear,Rs 8 per day,sunrise-training-academy-5-2021
-q0009,test-10-changed-3,test-10,changed,none,Rs 16 per day,eastgate-university-2-2019
-q0010,test-26-changed-3,test-26,changed,missing,Rs 400 per day,eastgate-university-6-2020
-q0011,test-34-same-2,test-34,same,vague,Rs 350 per month,riverside-polytechnic-9-2021
-q0012,test-29-changed-3,test-29,changed,none,Rs 5500 per month,hilltop-research-centre-3-2021
-q0013,test-05-changed-2,test-05,changed,none,Rs 900,riverside-polytechnic-4-2022
-q0014,test-12-same-2,test-12,same,missing,Rs 2 per day,riverside-polytechnic-2-2021
-q0015,test-03-same-2,test-03,same,vague,Rs 4000 per month,riverside-polytechnic-8-2022
-q0016,test-24-changed-3,test-24,changed,vague,Rs 10 per km,sunrise-training-academy-1-2023
-q0017,test-23-same-1,test-23,same,missing,Rs 350 per day,hilltop-research-centre-7-2022
-q0018,test-04-same-1,test-04,same,none,15 days,hilltop-research-centre-1-2022
-q0019,test-05-changed-1,test-05,changed,none,Rs 900,riverside-polytechnic-4-2022
-q0020,test-21-changed-2,test-21,changed,missing,Rs 400 per day,meadow-public-works-7-2021
-q0021,test-19-changed-3,test-19,changed,missing,Rs 20 per km,eastgate-university-9-2021
-q0022,test-26-changed-2,test-26,changed,clear,Rs 600 per day,eastgate-university-6-2019
-q0023,test-30-changed-2,test-30,changed,missing,Rs 12 per day,meadow-public-works-3-2022
-q0024,test-31-changed-3,test-31,changed,clear,Rs 300 per month,eastgate-university-3-2021
-q0025,test-21-same-2,test-21,same,missing,Rs 350 per day,meadow-public-works-3-2021
-q0026,test-14-same-1,test-14,same,clear,85%,riverside-polytechnic-1-2019
-q0027,test-35-changed-2,test-35,changed,none,75 days,eastgate-university-5-2022
-q0028,test-16-changed-3,test-16,changed,none,Rs 4500 per month,sunrise-training-academy-10-2022
-q0029,test-14-changed-3,test-14,changed,vague,55%,riverside-polytechnic-3-2019
-q0030,test-35-changed-3,test-35,changed,none,75 days,eastgate-university-5-2022
-q0031,test-07-changed-3,test-07,changed,missing,Rs 700,eastgate-university-7-2019
-q0032,test-15-same-2,test-15,same,missing,90%,eastgate-university-3-2019
-q0033,test-13-same-1,test-13,same,missing,70%,meadow-public-works-2-2022
-q0034,test-02-changed-3,test-02,changed,none,Rs 1000,sunrise-training-academy-5-2022
-q0035,test-30-same-1,test-30,same,missing,Rs 12 per day,meadow-public-works-3-2022
-q0036,test-17-same-2,test-17,same,none,75 days,riverside-polytechnic-2-2020
-q0037,test-08-same-2,test-08,same,missing,Rs 12 per day,hilltop-research-centre-8-2021
-q0038,test-01-same-1,test-01,same,vague,65%,sunrise-training-academy-11-2021
-q0039,test-34-changed-1,test-34,changed,missing,Rs 350 per month,riverside-polytechnic-9-2021
-q0040,test-21-same-1,test-21,same,missing,Rs 550 per day,meadow-public-works-1-2021
-q0041,test-23-same-1,test-23,same,vague,Rs 350 per day,hilltop-research-centre-7-2022
-q0042,test-17-changed-1,test-17,changed,missing,85 days,riverside-polytechnic-4-2020
-q0043,test-23-changed-2,test-23,changed,missing,Rs 700 per day,hilltop-research-centre-2-2023
-q0044,test-32-same-2,test-32,same,clear,Rs 450 per day,sunrise-training-academy-4-2021
-q0045,test-12-same-1,test-12,same,none,Rs 2 per day,riverside-polytechnic-2-2021
-q0046,test-02-same-2,test-02,same,missing,Rs 400,sunrise-training-academy-7-2023
-q0047,test-19-same-1,test-19,same,clear,Rs 24 per km,eastgate-university-2-2021
-q0048,test-18-changed-3,test-18,changed,none,Rs 200,hilltop-research-centre-1-2020
-q0049,test-23-changed-1,test-23,changed,missing,Rs 700 per day,hilltop-research-centre-2-2023
-q0050,test-17-changed-2,test-17,changed,none,75 days,riverside-polytechnic-2-2020
-q0051,test-25-changed-1,test-25,changed,clear,Rs 400,meadow-public-works-9-2023
-q0052,test-02-changed-2,test-02,changed,none,Rs 1000,sunrise-training-academy-5-2022
-q0053,test-13-changed-2,test-13,changed,none,70%,meadow-public-works-2-2022
-q0054,test-31-same-1,test-31,same,vague,Rs 250 per month,eastgate-university-8-2021
-q0055,test-20-changed-3,test-20,changed,missing,85 days,sunrise-training-academy-7-2022
-q0056,test-08-changed-2,test-08,changed,missing,Rs 16 per day,hilltop-research-centre-4-2021
-q0057,test-20-changed-3,test-20,changed,missing,75 days,sunrise-training-academy-3-2023
-q0058,test-06-changed-2,test-06,changed,clear,Rs 22 per km,meadow-public-works-2-2019
-q0059,test-27-changed-3,test-27,changed,missing,Rs 8 per day,sunrise-training-academy-3-2022
-q0060,test-29-same-2,test-29,same,missing,Rs 4000 per month,hilltop-research-centre-7-2021
-q0061,test-07-changed-1,test-07,changed,missing,Rs 1000,eastgate-university-10-2020
-q0062,test-23-same-2,test-23,same,missing,Rs 700 per day,hilltop-research-centre-2-2023
-q0063,test-33-changed-3,test-33,changed,clear,Rs 6000 per month,meadow-public-works-4-2021
-q0064,test-07-changed-2,test-07,changed,missing,Rs 500,eastgate-university-4-2021
-q0065,test-11-same-2,test-11,same,vague,Rs 14 per km,riverside-polytechnic-1-2021
-q0066,test-11-changed-1,test-11,changed,none,Rs 8 per km,riverside-polytechnic-5-2020
-q0067,test-07-same-2,test-07,same,clear,Rs 700,eastgate-university-7-2019
-q0068,test-31-changed-1,test-31,changed,vague,Rs 250 per month,eastgate-university-8-2021
-q0069,test-22-changed-2,test-22,changed,none,Rs 150 per month,sunrise-training-academy-2-2021
-q0070,test-12-changed-2,test-12,changed,missing,Rs 4 per day,riverside-polytechnic-6-2021
-q0071,test-02-same-2,test-02,same,missing,Rs 400,sunrise-training-academy-12-2022
-q0072,test-17-changed-3,test-17,changed,none,75 days,riverside-polytechnic-2-2020
-q0073,test-06-changed-2,test-06,changed,clear,Rs 24 per km,meadow-public-works-1-2020
-q0074,test-33-changed-1,test-33,changed,missing,Rs 3500 per month,meadow-public-works-6-2021
-q0075,test-20-same-2,test-20,same,missing,85 days,sunrise-training-academy-7-2022
-q0076,test-02-same-1,test-02,same,vague,Rs 400,sunrise-training-academy-12-2022
-q0077,test-13-changed-3,test-13,changed,missing,50%,meadow-public-works-5-2022
-q0078,test-22-same-1,test-22,same,vague,Rs 500 per month,sunrise-training-academy-3-2021
-q0079,test-06-same-1,test-06,same,clear,Rs 22 per km,meadow-public-works-2-2019
-q0080,test-30-changed-1,test-30,changed,missing,Rs 12 per day,meadow-public-works-3-2022
-q0081,test-31-changed-1,test-31,changed,clear,Rs 300 per month,eastgate-university-3-2021
-q0082,test-08-changed-3,test-08,changed,missing,Rs 16 per day,hilltop-research-centre-4-2021
-q0083,test-04-changed-2,test-04,changed,clear,85 days,hilltop-research-centre-5-2022
-q0084,test-33-changed-2,test-33,changed,clear,Rs 6000 per month,meadow-public-works-4-2021
-q0085,test-29-changed-3,test-29,changed,missing,Rs 4500 per month,hilltop-research-centre-5-2021
-q0086,test-12-changed-1,test-12,changed,missing,Rs 12 per day,riverside-polytechnic-6-2022
-q0087,test-22-same-2,test-22,same,none,Rs 150 per month,sunrise-training-academy-2-2021
-q0088,test-10-same-2,test-10,same,missing,Rs 14 per day,eastgate-university-4-2019
-q0089,test-13-changed-1,test-13,changed,missing,60%,meadow-public-works-5-2023
-q0090,test-06-same-2,test-06,same,clear,Rs 22 per km,meadow-public-works-2-2019
-q0091,test-35-changed-1,test-35,changed,vague,35 days,eastgate-university-1-2023
-q0092,test-33-same-1,test-33,same,clear,Rs 4500 per month,meadow-public-works-2-2021
-q0093,test-07-same-1,test-07,same,missing,Rs 700,eastgate-university-7-2019
-q0094,test-34-changed-3,test-34,changed,none,Rs 200 per month,riverside-polytechnic-4-2021
-q0095,test-35-changed-2,test-35,changed,vague,35 days,eastgate-university-1-2023
-q0096,test-18-same-2,test-18,same,vague,Rs 400,hilltop-research-centre-2-2020
-q0097,test-20-changed-1,test-20,changed,missing,85 days,sunrise-training-academy-7-2022
-q0098,test-29-same-1,test-29,same,missing,Rs 4500 per month,hilltop-research-centre-5-2021
-q0099,test-04-same-2,test-04,same,clear,85 days,hilltop-research-centre-5-2022
-q0100,test-25-same-1,test-25,same,clear,Rs 900,meadow-public-works-3-2023
-q0101,test-21-changed-1,test-21,changed,missing,Rs 350 per day,meadow-public-works-3-2021
-q0102,test-32-changed-2,test-32,changed,clear,Rs 500 per day,sunrise-training-academy-9-2021
-q0103,test-13-same-2,test-13,same,clear,70%,meadow-public-works-2-2022
-q0104,test-20-changed-2,test-20,changed,missing,55 days,sunrise-training-academy-13-2022
-q0105,test-04-changed-3,test-04,changed,vague,55 days,hilltop-research-centre-8-2022
-q0106,test-35-same-2,test-35,same,vague,35 days,eastgate-university-1-2023
-q0107,test-22-changed-2,test-22,changed,vague,Rs 500 per month,sunrise-training-academy-3-2021
-q0108,test-01-changed-2,test-01,changed,vague,65%,sunrise-training-academy-11-2021
-q0109,test-32-same-1,test-32,same,missing,Rs 450 per day,sunrise-training-academy-4-2021
-q0110,test-10-changed-3,test-10,changed,missing,Rs 14 per day,eastgate-university-4-2019
-q0111,test-11-changed-2,test-11,changed,vague,Rs 14 per km,riverside-polytechnic-1-2021
-q0112,test-16-same-1,test-16,same,none,Rs 4500 per month,sunrise-training-academy-10-2022
-q0113,test-30-changed-1,test-30,changed,none,Rs 18 per day,meadow-public-works-1-2022
-q0114,test-24-same-1,test-24,same,vague,Rs 18 per km,sunrise-training-academy-8-2023
-q0115,test-21-same-1,test-21,same,none,Rs 550 per day,meadow-public-works-1-2021
-q0116,test-01-changed-3,test-01,changed,none,70%,sunrise-training-academy-6-2021
-q0117,test-26-changed-3,test-26,changed,clear,Rs 600 per day,eastgate-university-6-2019
-q0118,test-19-same-2,test-19,same,missing,Rs 24 per km,eastgate-university-2-2021
-q0119,test-17-changed-1,test-17,changed,missing,25 days,riverside-polytechnic-3-2021
-q0120,test-05-same-1,test-05,same,clear,Rs 800,riverside-polytechnic-1-2023
-q0121,test-12-same-2,test-12,same,none,Rs 2 per day,riverside-polytechnic-2-2021
-q0122,test-20-changed-2,test-20,changed,missing,75 days,sunrise-training-academy-3-2023
-q0123,test-01-same-1,test-01,same,clear,65%,sunrise-training-academy-11-2021
-q0124,test-01-changed-1,test-01,changed,none,70%,sunrise-training-academy-6-2021
-q0125,test-24-changed-1,test-24,changed,none,Rs 22 per km,sunrise-training-academy-11-2022
-q0126,test-30-same-1,test-30,same,missing,Rs 12 per day,meadow-public-works-3-2022
-q0127,test-19-same-2,test-19,same,clear,Rs 24 per km,eastgate-university-2-2021
-q0128,test-28-changed-1,test-28,changed,vague,Rs 250 per month,meadow-public-works-6-2022
-q0129,test-18-changed-3,test-18,changed,vague,Rs 400,hilltop-research-centre-2-2020
-q0130,test-10-same-1,test-10,same,missing,Rs 14 per day,eastgate-university-4-2019
-q0131,test-04-changed-1,test-04,changed,clear,85 days,hilltop-research-centre-5-2022
-q0132,test-31-same-2,test-31,same,vague,Rs 300 per month,eastgate-university-3-2021
-q0133,test-15-changed-2,test-15,changed,missing,75%,eastgate-university-3-2020
-q0134,test-04-changed-3,test-04,changed,vague,35 days,hilltop-research-centre-10-2022
-q0135,test-18-same-1,test-18,same,none,Rs 200,hilltop-research-centre-1-2020
-q0136,test-27-changed-2,test-27,changed,none,Rs 10 per day,sunrise-training-academy-1-2021
-q0137,test-09-same-2,test-09,same,clear,Rs 500 per month,hilltop-research-centre-1-2023
-q0138,test-16-same-1,test-16,same,missing,Rs 4500 per month,sunrise-training-academy-10-2022
-q0139,test-04-same-2,test-04,same,vague,85 days,hilltop-research-centre-5-2022
-q0140,test-11-changed-2,test-11,changed,none,Rs 8 per km,riverside-polytechnic-5-2020
-q0141,test-20-same-1,test-20,same,missing,85 days,sunrise-training-academy-7-2022
-q0142,test-08-changed-2,test-08,changed,missing,Rs 18 per day,hilltop-research-centre-6-2022
-q0143,test-28-same-2,test-28,same,none,Rs 150 per month,meadow-public-works-4-2022
-q0144,test-24-changed-2,test-24,changed,vague,Rs 18 per km,sunrise-training-academy-8-2023
-q0145,test-01-changed-1,test-01,changed,vague,65%,sunrise-training-academy-11-2021
-q0146,test-23-same-2,test-23,same,missing,Rs 700 per day,hilltop-research-centre-2-2023
-q0147,test-06-changed-1,test-06,changed,clear,Rs 22 per km,meadow-public-works-2-2019
-q0148,test-09-changed-1,test-09,changed,vague,Rs 400 per month,hilltop-research-centre-9-2023
-q0149,test-31-changed-2,test-31,changed,clear,Rs 100 per month,eastgate-university-6-2021
-q0150,test-19-changed-3,test-19,changed,clear,Rs 22 per km,eastgate-university-5-2021
-q0151,test-14-changed-2,test-14,changed,none,85%,riverside-polytechnic-1-2019
-q0152,test-22-same-1,test-22,same,vague,Rs 500 per month,sunrise-training-academy-3-2021
-q0153,test-22-changed-1,test-22,changed,none,Rs 150 per month,sunrise-training-academy-2-2021
-q0154,test-29-changed-1,test-29,changed,missing,Rs 6500 per month,hilltop-research-centre-3-2022
-q0155,test-29-changed-1,test-29,changed,missing,Rs 4000 per month,hilltop-research-centre-7-2021
-q0156,test-02-changed-1,test-02,changed,missing,Rs 400,sunrise-training-academy-12-2022
-q0157,test-25-changed-3,test-25,changed,clear,Rs 900,meadow-public-works-3-2023
-q0158,test-33-changed-1,test-33,changed,clear,Rs 6000 per month,meadow-public-works-4-2021
-q0159,test-34-same-2,test-34,same,clear,Rs 350 per month,riverside-polytechnic-9-2021
-q0160,test-23-changed-1,test-23,changed,vague,Rs 650 per day,hilltop-research-centre-11-2022
-q0161,test-19-changed-1,test-19,changed,clear,Rs 22 per km,eastgate-university-5-2021
-q0162,test-14-same-1,test-14,same,none,85%,riverside-polytechnic-1-2019
-q0163,test-15-same-2,test-15,same,none,90%,eastgate-university-3-2019
-q0164,test-27-same-2,test-27,same,clear,Rs 10 per day,sunrise-training-academy-1-2021
-q0165,test-31-same-1,test-31,same,vague,Rs 250 per month,eastgate-university-8-2021
-q0166,test-33-changed-3,test-33,changed,missing,Rs 3500 per month,meadow-public-works-6-2021
-q0167,test-14-same-2,test-14,same,vague,55%,riverside-polytechnic-3-2019
-q0168,test-21-changed-1,test-21,changed,none,Rs 550 per day,meadow-public-works-1-2021
-q0169,test-32-changed-3,test-32,changed,vague,Rs 400 per day,sunrise-training-academy-2-2022
-q0170,test-03-same-2,test-03,same,clear,Rs 4000 per month,riverside-polytechnic-8-2022
-q0171,test-30-changed-2,test-30,changed,none,Rs 18 per day,meadow-public-works-1-2022
-q0172,test-16-changed-1,test-16,changed,missing,Rs 5000 per month,sunrise-training-academy-2-2023
-q0173,test-06-same-2,test-06,same,clear,Rs 22 per km,meadow-public-works-2-2019
-q0174,test-28-changed-3,test-28,changed,vague,Rs 250 per month,meadow-public-works-6-2022
-q0175,test-16-same-2,test-16,same,missing,Rs 5000 per month,sunrise-training-academy-2-2023
-q0176,test-17-same-1,test-17,same,missing,25 days,riverside-polytechnic-3-2021
-q0177,test-06-changed-1,test-06,changed,none,Rs 18 per km,meadow-public-works-1-2019
-q0178,test-14-changed-2,test-14,changed,vague,50%,riverside-polytechnic-2-2019
-q0179,test-01-same-2,test-01,same,vague,65%,sunrise-training-academy-11-2021
-q0180,test-32-changed-1,test-32,changed,clear,Rs 350 per day,sunrise-training-academy-12-2021
-q0181,test-11-changed-3,test-11,changed,none,Rs 8 per km,riverside-polytechnic-5-2020
-q0182,test-05-same-2,test-05,same,clear,Rs 900,riverside-polytechnic-4-2022
-q0183,test-10-same-1,test-10,same,missing,Rs 14 per day,eastgate-university-4-2019
-q0184,test-29-changed-2,test-29,changed,missing,Rs 4500 per month,hilltop-research-centre-5-2021
-q0185,test-20-changed-1,test-20,changed,missing,75 days,sunrise-training-academy-3-2023
-q0186,test-08-same-1,test-08,same,missing,Rs 8 per day,hilltop-research-centre-2-2021
-q0187,test-03-same-1,test-03,same,none,Rs 3000 per month,riverside-polytechnic-5-2022
-q0188,test-15-same-1,test-15,same,missing,90%,eastgate-university-3-2019
-q0189,test-05-same-2,test-05,same,none,Rs 900,riverside-polytechnic-4-2022
-q0190,test-35-changed-3,test-35,changed,vague,35 days,eastgate-university-1-2023
-q0191,test-22-same-2,test-22,same,vague,Rs 150 per month,sunrise-training-academy-2-2021
-q0192,test-01-changed-2,test-01,changed,none,70%,sunrise-training-academy-6-2021
-q0193,test-07-changed-3,test-07,changed,missing,Rs 500,eastgate-university-4-2021
-q0194,test-01-same-2,test-01,same,clear,65%,sunrise-training-academy-11-2021
-q0195,test-34-changed-3,test-34,changed,clear,Rs 350 per month,riverside-polytechnic-9-2021
-q0196,test-32-changed-3,test-32,changed,clear,Rs 500 per day,sunrise-training-academy-9-2021
-q0197,test-12-same-1,test-12,same,missing,Rs 2 per day,riverside-polytechnic-2-2021
-q0198,test-25-same-1,test-25,same,clear,Rs 900,meadow-public-works-3-2023
-q0199,test-17-changed-2,test-17,changed,missing,85 days,riverside-polytechnic-4-2020
-q0200,test-18-changed-2,test-18,changed,vague,Rs 400,hilltop-research-centre-2-2020
-q0201,test-14-changed-1,test-14,changed,none,85%,riverside-polytechnic-1-2019
-q0202,test-09-same-2,test-09,same,vague,Rs 500 per month,hilltop-research-centre-1-2023
-q0203,test-09-same-1,test-09,same,none,Rs 450 per month,hilltop-research-centre-9-2022
-q0204,test-20-same-1,test-20,same,missing,85 days,sunrise-training-academy-7-2022
-q0205,test-27-changed-1,test-27,changed,vague,Rs 14 per day,sunrise-training-academy-7-2021
-q0206,test-25-changed-2,test-25,changed,clear,Rs 600,meadow-public-works-6-2023
-q0207,test-24-same-2,test-24,same,vague,Rs 22 per km,sunrise-training-academy-11-2022
-q0208,test-26-changed-1,test-26,changed,none,Rs 300 per day,eastgate-university-1-2019
-q0209,test-03-changed-2,test-03,changed,clear,Rs 3000 per month,riverside-polytechnic-5-2022
-q0210,test-13-changed-3,test-13,changed,none,70%,meadow-public-works-2-2022
-q0211,test-19-changed-2,test-19,changed,missing,Rs 22 per km,eastgate-university-2-2022
-q0212,test-03-same-1,test-03,same,vague,Rs 3000 per month,riverside-polytechnic-5-2022
-q0213,test-05-changed-2,test-05,changed,missing,Rs 400,riverside-polytechnic-10-2022
-q0214,test-17-same-2,test-17,same,missing,75 days,riverside-polytechnic-2-2020
-q0215,test-28-changed-2,test-28,changed,none,Rs 150 per month,meadow-public-works-4-2022
-q0216,test-34-same-1,test-34,same,vague,Rs 200 per month,riverside-polytechnic-4-2021
-q0217,test-28-changed-3,test-28,changed,vague,Rs 150 per month,meadow-public-works-4-2022
-q0218,test-07-same-1,test-07,same,missing,Rs 700,eastgate-university-7-2019
-q0219,test-27-same-1,test-27,same,clear,Rs 10 per day,sunrise-training-academy-1-2021
-q0220,test-09-changed-2,test-09,changed,vague,Rs 250 per month,hilltop-research-centre-3-2023
-q0221,test-16-changed-1,test-16,changed,missing,Rs 6000 per month,sunrise-training-academy-6-2023
-q0222,test-32-same-2,test-32,same,none,Rs 450 per day,sunrise-training-academy-4-2021
-q0223,test-25-same-2,test-25,same,clear,Rs 1000,meadow-public-works-9-2022
-q0224,test-24-changed-3,test-24,changed,vague,Rs 18 per km,sunrise-training-academy-8-2023
-q0225,test-13-same-2,test-13,same,missing,70%,meadow-public-works-2-2022
-q0226,test-03-changed-1,test-03,changed,vague,Rs 5000 per month,riverside-polytechnic-4-2023
-q0227,test-26-same-1,test-26,same,none,Rs 300 per day,eastgate-university-1-2019
-q0228,test-09-changed-1,test-09,changed,vague,Rs 250 per month,hilltop-research-centre-3-2023
-q0229,test-19-same-1,test-19,same,none,Rs 24 per km,eastgate-university-2-2021
-q0230,test-28-same-1,test-28,same,vague,Rs 450 per month,meadow-public-works-1-2023
-q0231,test-34-same-1,test-34,same,none,Rs 200 per month,riverside-polytechnic-4-2021
-q0232,test-34-changed-1,test-34,changed,none,Rs 200 per month,riverside-polytechnic-4-2021
-q0233,test-09-same-1,test-09,same,clear,Rs 450 per month,hilltop-research-centre-9-2022
-q0234,test-11-same-1,test-11,same,vague,Rs 14 per km,riverside-polytechnic-1-2021
-q0235,test-18-same-2,test-18,same,vague,Rs 400,hilltop-research-centre-2-2020
-q0236,test-23-changed-3,test-23,changed,none,Rs 350 per day,hilltop-research-centre-7-2022
-q0237,test-16-changed-2,test-16,changed,missing,Rs 5000 per month,sunrise-training-academy-2-2023
-q0238,test-15-changed-1,test-15,changed,missing,75%,eastgate-university-3-2020
-q0239,test-30-changed-3,test-30,changed,missing,Rs 12 per day,meadow-public-works-3-2022
-q0240,test-11-same-2,test-11,same,vague,Rs 14 per km,riverside-polytechnic-1-2021
-q0241,test-10-same-2,test-10,same,missing,Rs 14 per day,eastgate-university-4-2019
-q0242,test-02-changed-1,test-02,changed,none,Rs 1000,sunrise-training-academy-5-2022
-q0243,test-31-changed-3,test-31,changed,vague,Rs 250 per month,eastgate-university-8-2021
-q0244,test-12-changed-3,test-12,changed,missing,Rs 4 per day,riverside-polytechnic-6-2021
-q0245,test-24-changed-2,test-24,changed,none,Rs 22 per km,sunrise-training-academy-11-2022
-q0246,test-11-changed-1,test-11,changed,vague,Rs 14 per km,riverside-polytechnic-1-2021
-q0247,test-26-same-1,test-26,same,clear,Rs 300 per day,eastgate-university-1-2019
-q0248,test-06-changed-3,test-06,changed,clear,Rs 22 per km,meadow-public-works-2-2019
-q0249,test-12-changed-1,test-12,changed,missing,Rs 8 per day,riverside-polytechnic-9-2022
-q0250,test-14-changed-3,test-14,changed,none,85%,riverside-polytechnic-1-2019
-q0251,test-35-changed-1,test-35,changed,none,75 days,eastgate-university-5-2022
-q0252,test-04-changed-2,test-04,changed,none,15 days,hilltop-research-centre-1-2022
-q0253,test-07-changed-1,test-07,changed,missing,Rs 200,eastgate-university-7-2020
-q0254,test-29-same-2,test-29,same,missing,Rs 4000 per month,hilltop-research-centre-7-2021
-q0255,test-05-changed-1,test-05,changed,missing,Rs 400,riverside-polytechnic-10-2022
-q0256,test-07-changed-2,test-07,changed,missing,Rs 700,eastgate-university-7-2019
-q0257,test-10-changed-2,test-10,changed,none,Rs 16 per day,eastgate-university-2-2019
-q0258,test-13-changed-2,test-13,changed,clear,50%,meadow-public-works-5-2022
-q0259,test-34-changed-2,test-34,changed,none,Rs 200 per month,riverside-polytechnic-4-2021
-q0260,test-04-same-1,test-04,same,clear,15 days,hilltop-research-centre-1-2022
-q0261,test-26-changed-1,test-26,changed,vague,Rs 600 per day,eastgate-university-6-2019
-q0262,test-26-same-2,test-26,same,missing,Rs 300 per day,eastgate-university-1-2019
-q0263,test-18-changed-2,test-18,changed,none,Rs 200,hilltop-research-centre-1-2020
-q0264,test-34-changed-2,test-34,changed,vague,Rs 350 per month,riverside-polytechnic-9-2021
-q0265,test-08-same-1,test-08,same,clear,Rs 8 per day,hilltop-research-centre-2-2021
-q0266,test-23-changed-2,test-23,changed,missing,Rs 300 per day,hilltop-research-centre-5-2023
-q0267,test-23-changed-3,test-23,changed,missing,Rs 650 per day,hilltop-research-centre-11-2022
-q0268,test-15-changed-3,test-15,changed,missing,55%,eastgate-university-5-2019
-q0269,test-22-changed-1,test-22,changed,vague,Rs 500 per month,sunrise-training-academy-3-2021
-q0270,test-13-changed-1,test-13,changed,clear,50%,meadow-public-works-5-2022
-q0271,test-09-changed-3,test-09,changed,vague,Rs 250 per month,hilltop-research-centre-3-2023
-q0272,test-22-changed-3,test-22,changed,vague,Rs 500 per month,sunrise-training-academy-3-2021
-q0273,test-24-same-1,test-24,same,vague,Rs 18 per km,sunrise-training-academy-8-2023
-q0274,test-18-changed-1,test-18,changed,vague,Rs 300,hilltop-research-centre-3-2020
-q0275,test-35-same-1,test-35,same,vague,35 days,eastgate-university-1-2023
-q0276,test-19-changed-1,test-19,changed,missing,Rs 20 per km,eastgate-university-9-2021
-q0277,test-16-same-2,test-16,same,missing,Rs 5000 per month,sunrise-training-academy-2-2023
-q0278,test-25-changed-2,test-25,changed,clear,Rs 900,meadow-public-works-3-2023
-q0279,test-08-changed-3,test-08,changed,missing,Rs 18 per day,hilltop-research-centre-6-2022
-q0280,test-08-changed-1,test-08,changed,missing,Rs 18 per day,hilltop-research-centre-6-2022
-q0281,test-27-changed-2,test-27,changed,missing,Rs 8 per day,sunrise-training-academy-3-2022
-q0282,test-11-same-1,test-11,same,missing,Rs 14 per km,riverside-polytechnic-1-2021
-q0283,test-27-same-1,test-27,same,vague,Rs 10 per day,sunrise-training-academy-1-2021
-q0284,test-02-changed-3,test-02,changed,missing,Rs 400,sunrise-training-academy-7-2023
-q0285,test-06-changed-3,test-06,changed,none,Rs 18 per km,meadow-public-works-1-2019
-q0286,test-15-changed-3,test-15,changed,missing,75%,eastgate-university-3-2020
-q0287,test-28-same-2,test-28,same,vague,Rs 150 per month,meadow-public-works-4-2022
-q0288,test-19-changed-2,test-19,changed,missing,Rs 24 per km,eastgate-university-2-2021
-q0289,test-33-same-2,test-33,same,none,Rs 4500 per month,meadow-public-works-2-2021
-q0290,test-28-same-1,test-28,same,vague,Rs 450 per month,meadow-public-works-1-2023
-q0291,test-15-changed-2,test-15,changed,missing,55%,eastgate-university-5-2019
-q0292,test-13-same-1,test-13,same,missing,70%,meadow-public-works-2-2022
-q0293,test-24-same-2,test-24,same,none,Rs 22 per km,sunrise-training-academy-11-2022
-q0294,test-26-same-2,test-26,same,missing,Rs 300 per day,eastgate-university-1-2019
-q0295,test-24-changed-1,test-24,changed,vague,Rs 10 per km,sunrise-training-academy-1-2023
-q0296,test-32-changed-2,test-32,changed,vague,Rs 400 per day,sunrise-training-academy-2-2022
-q0297,test-16-changed-3,test-16,changed,missing,Rs 5000 per month,sunrise-training-academy-2-2023
-q0298,test-17-changed-3,test-17,changed,missing,85 days,riverside-polytechnic-4-2020
-q0299,test-12-changed-2,test-12,changed,missing,Rs 6 per day,riverside-polytechnic-11-2021
-q0300,test-04-changed-1,test-04,changed,vague,35 days,hilltop-research-centre-10-2022
-q0301,test-10-changed-1,test-10,changed,missing,Rs 10 per day,eastgate-university-2-2020
-q0302,test-25-same-2,test-25,same,clear,Rs 1000,meadow-public-works-9-2022
-q0303,test-27-same-2,test-27,same,vague,Rs 10 per day,sunrise-training-academy-1-2021
-q0304,test-07-same-2,test-07,same,missing,Rs 700,eastgate-university-7-2019
-q0305,test-21-changed-2,test-21,changed,missing,Rs 600 per day,meadow-public-works-8-2021
-q0306,test-25-changed-1,test-25,changed,clear,Rs 600,meadow-public-works-6-2023
-q0307,test-16-changed-2,test-16,changed,none,Rs 4500 per month,sunrise-training-academy-10-2022
-q0308,test-18-changed-1,test-18,changed,vague,Rs 400,hilltop-research-centre-2-2020
-q0309,test-33-same-1,test-33,same,none,Rs 4500 per month,meadow-public-works-2-2021
-q0310,test-02-same-1,test-02,same,missing,Rs 400,sunrise-training-academy-12-2022
-q0311,test-03-changed-2,test-03,changed,vague,Rs 5000 per month,riverside-polytechnic-4-2023
-q0312,test-08-same-2,test-08,same,missing,Rs 12 per day,hilltop-research-centre-8-2021
-q0313,test-05-changed-3,test-05,changed,missing,Rs 400,riverside-polytechnic-10-2022
-q0314,test-33-changed-2,test-33,changed,missing,Rs 3500 per month,meadow-public-works-6-2021
-q0315,test-28-changed-1,test-28,changed,none,Rs 150 per month,meadow-public-works-4-2022
-q0316,test-26-changed-2,test-26,changed,missing,Rs 400 per day,eastgate-university-6-2020
-q0317,test-03-changed-1,test-03,changed,clear,Rs 3000 per month,riverside-polytechnic-5-2022
-q0318,test-14-same-2,test-14,same,vague,55%,riverside-polytechnic-3-2019
-q0319,test-21-changed-3,test-21,changed,missing,Rs 300 per day,meadow-public-works-5-2021
-q0320,test-02-changed-2,test-02,changed,missing,Rs 400,sunrise-training-academy-12-2022
-q0321,test-27-changed-3,test-27,changed,none,Rs 10 per day,sunrise-training-academy-1-2021
-q0322,test-35-same-2,test-35,same,vague,35 days,eastgate-university-1-2023
-q0323,test-18-same-1,test-18,same,vague,Rs 200,hilltop-research-centre-1-2020
-q0324,test-17-same-1,test-17,same,missing,25 days,riverside-polytechnic-3-2021
-q0325,test-14-changed-1,test-14,changed,missing,50%,riverside-polytechnic-2-2019
-q0326,test-15-changed-1,test-15,changed,missing,55%,eastgate-university-5-2019
-q0327,test-30-changed-3,test-30,changed,none,Rs 18 per day,meadow-public-works-1-2022
-q0328,test-09-changed-3,test-09,changed,vague,Rs 400 per month,hilltop-research-centre-9-2023
-q0329,test-15-same-1,test-15,same,missing,90%,eastgate-university-3-2019
-q0330,test-09-changed-2,test-09,changed,vague,Rs 400 per month,hilltop-research-centre-9-2023
-q0331,test-21-changed-3,test-21,changed,missing,Rs 400 per day,meadow-public-works-7-2021
-q0332,test-03-changed-3,test-03,changed,vague,Rs 5000 per month,riverside-polytechnic-4-2023
-q0333,test-20-same-2,test-20,same,missing,85 days,sunrise-training-academy-7-2022
-q0334,test-32-same-1,test-32,same,clear,Rs 450 per day,sunrise-training-academy-4-2021
-q0335,test-21-same-2,test-21,same,clear,Rs 350 per day,meadow-public-works-3-2021
-q0336,test-31-changed-2,test-31,changed,vague,Rs 250 per month,eastgate-university-8-2021
-q0337,test-32-changed-1,test-32,changed,vague,Rs 400 per day,sunrise-training-academy-2-2022
-q0338,test-29-same-1,test-29,same,missing,Rs 4500 per month,hilltop-research-centre-5-2021
-q0339,test-08-changed-1,test-08,changed,missing,Rs 16 per day,hilltop-research-centre-4-2021
-q0340,test-03-changed-3,test-03,changed,clear,Rs 3000 per month,riverside-polytechnic-5-2022
-q0341,test-05-same-1,test-05,same,clear,Rs 800,riverside-polytechnic-1-2023
-q0342,test-30-same-2,test-30,same,missing,Rs 12 per day,meadow-public-works-3-2022
-q0343,test-31-same-2,test-31,same,none,Rs 300 per month,eastgate-university-3-2021
-q0344,test-35-same-1,test-35,same,vague,35 days,eastgate-university-1-2023
-q0345,test-33-same-2,test-33,same,missing,Rs 4500 per month,meadow-public-works-2-2021
-q0346,test-25-changed-3,test-25,changed,clear,Rs 600,meadow-public-works-6-2023
-q0347,test-11-changed-3,test-11,changed,missing,Rs 14 per km,riverside-polytechnic-1-2021
-q0348,test-30-same-2,test-30,same,missing,Rs 12 per day,meadow-public-works-3-2022
-q0349,test-10-changed-1,test-10,changed,missing,Rs 14 per day,eastgate-university-4-2019
-q0350,test-28-changed-2,test-28,changed,vague,Rs 250 per month,meadow-public-works-6-2022
+question_id,pair_id,family_id,pair_kind,hardest_link,link_matters,expected_value,expected_doc_id
+q0001,test-30-changed-3,test-30,changed,missing,True,Rs 12 per day,meadow-public-works-5-2020
+q0002,test-31-same-2,test-31,same,missing,False,Rs 150 per month,eastgate-university-1-2020
+q0003,test-13-same-2,test-13,same,none,False,80%,meadow-public-works-3-2020
+q0004,test-29-same-2,test-29,same,missing,False,Rs 6000 per month,hilltop-research-centre-11-2021
+q0005,test-17-same-1,test-17,same,clear,False,15 days,riverside-polytechnic-1-2021
+q0006,test-25-changed-3,test-25,changed,vague,False,Rs 800,meadow-public-works-12-2022
+q0007,test-31-changed-3,test-31,changed,missing,True,Rs 400 per month,eastgate-university-3-2020
+q0008,test-05-changed-3,test-05,changed,clear,False,Rs 700,riverside-polytechnic-8-2020
+q0009,test-20-changed-1,test-20,changed,missing,True,95 days,sunrise-training-academy-1-2020
+q0010,test-01-same-2,test-01,same,missing,True,65%,sunrise-training-academy-16-2021
+q0011,test-04-changed-3,test-04,changed,vague,False,75 days,hilltop-research-centre-1-2019
+q0012,test-03-changed-3,test-03,changed,none,False,Rs 3500 per month,riverside-polytechnic-11-2021
+q0013,test-13-changed-1,test-13,changed,missing,False,65%,meadow-public-works-4-2020
+q0014,test-27-same-2,test-27,same,vague,False,Rs 18 per day,sunrise-training-academy-8-2020
+q0015,test-03-changed-1,test-03,changed,none,False,Rs 3500 per month,riverside-polytechnic-11-2021
+q0016,test-19-changed-2,test-19,changed,vague,False,Rs 24 per km,eastgate-university-8-2022
+q0017,test-24-same-2,test-24,same,clear,False,Rs 8 per km,sunrise-training-academy-2-2020
+q0018,test-27-same-1,test-27,same,missing,False,Rs 16 per day,sunrise-training-academy-14-2020
+q0019,test-26-changed-1,test-26,changed,clear,False,Rs 550 per day,eastgate-university-5-2020
+q0020,test-22-changed-3,test-22,changed,vague,True,Rs 400 per month,sunrise-training-academy-3-2023
+q0021,test-18-changed-3,test-18,changed,clear,False,Rs 800,hilltop-research-centre-4-2020
+q0022,test-05-same-1,test-05,same,none,False,Rs 600,riverside-polytechnic-2-2020
+q0023,test-05-changed-2,test-05,changed,clear,False,Rs 900,riverside-polytechnic-4-2020
+q0024,test-11-same-1,test-11,same,none,False,Rs 12 per km,riverside-polytechnic-4-2022
+q0025,test-17-same-2,test-17,same,clear,False,95 days,riverside-polytechnic-5-2021
+q0026,test-10-changed-3,test-10,changed,clear,False,Rs 6 per day,eastgate-university-1-2019
+q0027,test-01-changed-3,test-01,changed,missing,True,65%,sunrise-training-academy-16-2021
+q0028,test-28-changed-2,test-28,changed,vague,True,Rs 450 per month,meadow-public-works-2-2022
+q0029,test-30-same-2,test-30,same,missing,False,Rs 14 per day,meadow-public-works-1-2019
+q0030,test-04-same-1,test-04,same,vague,True,85 days,hilltop-research-centre-1-2020
+q0031,test-33-changed-3,test-33,changed,missing,True,Rs 5000 per month,meadow-public-works-2-2023
+q0032,test-03-changed-2,test-03,changed,missing,False,Rs 4000 per month,riverside-polytechnic-2-2022
+q0033,test-08-same-1,test-08,same,missing,False,Rs 10 per day,hilltop-research-centre-8-2021
+q0034,test-28-same-2,test-28,same,vague,True,Rs 350 per month,meadow-public-works-3-2021
+q0035,test-35-same-1,test-35,same,clear,False,55 days,eastgate-university-14-2021
+q0036,test-01-changed-3,test-01,changed,none,False,70%,sunrise-training-academy-12-2021
+q0037,test-09-changed-1,test-09,changed,vague,False,Rs 500 per month,hilltop-research-centre-18-2021
+q0038,test-11-same-2,test-11,same,missing,False,Rs 12 per km,riverside-polytechnic-4-2022
+q0039,test-29-changed-2,test-29,changed,none,False,Rs 4500 per month,hilltop-research-centre-6-2021
+q0040,test-16-changed-1,test-16,changed,missing,True,Rs 3500 per month,sunrise-training-academy-11-2021
+q0041,test-28-same-1,test-28,same,vague,False,Rs 200 per month,meadow-public-works-5-2021
+q0042,test-24-changed-3,test-24,changed,clear,False,Rs 12 per km,sunrise-training-academy-1-2021
+q0043,test-08-same-2,test-08,same,missing,True,Rs 10 per day,hilltop-research-centre-8-2021
+q0044,test-35-changed-2,test-35,changed,clear,False,65 days,eastgate-university-10-2021
+q0045,test-16-same-2,test-16,same,clear,False,Rs 3000 per month,sunrise-training-academy-3-2020
+q0046,test-15-same-2,test-15,same,clear,False,90%,eastgate-university-6-2021
+q0047,test-15-same-1,test-15,same,clear,False,90%,eastgate-university-6-2021
+q0048,test-04-changed-2,test-04,changed,vague,False,35 days,hilltop-research-centre-2-2019
+q0049,test-30-changed-1,test-30,changed,clear,False,Rs 2 per day,meadow-public-works-3-2019
+q0050,test-14-same-1,test-14,same,clear,False,55%,riverside-polytechnic-10-2021
+q0051,test-21-same-2,test-21,same,vague,True,Rs 350 per day,meadow-public-works-5-2023
+q0052,test-07-changed-2,test-07,changed,clear,False,Rs 700,eastgate-university-6-2022
+q0053,test-17-changed-3,test-17,changed,clear,False,15 days,riverside-polytechnic-1-2021
+q0054,test-24-same-1,test-24,same,clear,False,Rs 24 per km,sunrise-training-academy-6-2020
+q0055,test-26-same-2,test-26,same,none,False,Rs 700 per day,eastgate-university-4-2020
+q0056,test-32-changed-3,test-32,changed,none,False,Rs 500 per day,sunrise-training-academy-2-2022
+q0057,test-03-same-1,test-03,same,missing,False,Rs 4000 per month,riverside-polytechnic-2-2022
+q0058,test-24-same-1,test-24,same,clear,False,Rs 24 per km,sunrise-training-academy-6-2020
+q0059,test-02-same-1,test-02,same,missing,False,Rs 800,sunrise-training-academy-4-2021
+q0060,test-05-changed-1,test-05,changed,vague,True,Rs 500,riverside-polytechnic-9-2021
+q0061,test-19-same-2,test-19,same,vague,True,Rs 24 per km,eastgate-university-8-2022
+q0062,test-22-same-2,test-22,same,vague,True,Rs 400 per month,sunrise-training-academy-3-2023
+q0063,test-33-changed-2,test-33,changed,missing,True,Rs 6500 per month,meadow-public-works-6-2023
+q0064,test-25-changed-2,test-25,changed,vague,False,Rs 1000,meadow-public-works-7-2023
+q0065,test-29-changed-2,test-29,changed,missing,False,Rs 6000 per month,hilltop-research-centre-11-2021
+q0066,test-32-same-1,test-32,same,missing,True,Rs 550 per day,sunrise-training-academy-3-2022
+q0067,test-12-same-1,test-12,same,clear,False,Rs 8 per day,riverside-polytechnic-1-2022
+q0068,test-28-same-1,test-28,same,vague,True,Rs 200 per month,meadow-public-works-5-2021
+q0069,test-10-changed-1,test-10,changed,clear,False,Rs 6 per day,eastgate-university-1-2019
+q0070,test-29-changed-1,test-29,changed,missing,False,Rs 3500 per month,hilltop-research-centre-16-2021
+q0071,test-16-same-2,test-16,same,missing,False,Rs 3000 per month,sunrise-training-academy-3-2020
+q0072,test-08-changed-1,test-08,changed,none,False,Rs 8 per day,hilltop-research-centre-5-2021
+q0073,test-29-changed-3,test-29,changed,missing,False,Rs 6000 per month,hilltop-research-centre-11-2021
+q0074,test-31-changed-1,test-31,changed,missing,False,Rs 250 per month,eastgate-university-6-2020
+q0075,test-27-changed-2,test-27,changed,none,False,Rs 12 per day,sunrise-training-academy-7-2020
+q0076,test-13-same-1,test-13,same,none,False,80%,meadow-public-works-3-2020
+q0077,test-03-same-2,test-03,same,missing,False,Rs 4000 per month,riverside-polytechnic-2-2022
+q0078,test-22-changed-1,test-22,changed,vague,True,Rs 400 per month,sunrise-training-academy-3-2023
+q0079,test-25-changed-3,test-25,changed,vague,True,Rs 500,meadow-public-works-8-2022
+q0080,test-02-same-2,test-02,same,missing,False,Rs 800,sunrise-training-academy-4-2021
+q0081,test-17-changed-1,test-17,changed,vague,False,95 days,riverside-polytechnic-5-2021
+q0082,test-05-same-1,test-05,same,vague,False,Rs 600,riverside-polytechnic-2-2020
+q0083,test-03-changed-3,test-03,changed,missing,True,Rs 4000 per month,riverside-polytechnic-2-2022
+q0084,test-12-changed-2,test-12,changed,clear,False,Rs 2 per day,riverside-polytechnic-6-2022
+q0085,test-12-changed-3,test-12,changed,clear,False,Rs 16 per day,riverside-polytechnic-3-2023
+q0086,test-15-same-1,test-15,same,clear,False,90%,eastgate-university-6-2021
+q0087,test-01-same-1,test-01,same,missing,True,65%,sunrise-training-academy-16-2021
+q0088,test-03-same-1,test-03,same,clear,False,Rs 4000 per month,riverside-polytechnic-2-2022
+q0089,test-35-changed-3,test-35,changed,none,False,95 days,eastgate-university-8-2021
+q0090,test-08-changed-1,test-08,changed,missing,True,Rs 10 per day,hilltop-research-centre-8-2021
+q0091,test-07-same-1,test-07,same,clear,False,Rs 800,eastgate-university-16-2021
+q0092,test-23-same-2,test-23,same,clear,False,Rs 350 per day,hilltop-research-centre-3-2020
+q0093,test-13-same-1,test-13,same,missing,False,80%,meadow-public-works-3-2020
+q0094,test-02-changed-2,test-02,changed,missing,True,Rs 500,sunrise-training-academy-13-2020
+q0095,test-14-changed-2,test-14,changed,clear,False,60%,riverside-polytechnic-7-2021
+q0096,test-22-changed-2,test-22,changed,clear,False,Rs 250 per month,sunrise-training-academy-2-2023
+q0097,test-09-changed-2,test-09,changed,vague,True,Rs 450 per month,hilltop-research-centre-4-2021
+q0098,test-29-changed-1,test-29,changed,missing,False,Rs 3000 per month,hilltop-research-centre-20-2021
+q0099,test-04-changed-1,test-04,changed,vague,False,75 days,hilltop-research-centre-1-2019
+q0100,test-01-same-1,test-01,same,clear,False,65%,sunrise-training-academy-16-2021
+q0101,test-28-same-2,test-28,same,vague,False,Rs 350 per month,meadow-public-works-3-2021
+q0102,test-13-changed-2,test-13,changed,missing,True,85%,meadow-public-works-9-2020
+q0103,test-02-changed-3,test-02,changed,missing,False,Rs 800,sunrise-training-academy-4-2021
+q0104,test-34-changed-1,test-34,changed,vague,False,Rs 300 per month,riverside-polytechnic-2-2019
+q0105,test-30-same-1,test-30,same,clear,False,Rs 14 per day,meadow-public-works-1-2019
+q0106,test-01-changed-2,test-01,changed,clear,False,65%,sunrise-training-academy-16-2021
+q0107,test-20-changed-1,test-20,changed,missing,False,15 days,sunrise-training-academy-4-2020
+q0108,test-15-changed-2,test-15,changed,vague,True,90%,eastgate-university-1-2022
+q0109,test-32-changed-1,test-32,changed,missing,True,Rs 550 per day,sunrise-training-academy-3-2022
+q0110,test-31-changed-1,test-31,changed,missing,True,Rs 400 per month,eastgate-university-3-2020
+q0111,test-09-changed-1,test-09,changed,vague,True,Rs 300 per month,hilltop-research-centre-1-2022
+q0112,test-22-same-1,test-22,same,vague,False,Rs 150 per month,sunrise-training-academy-5-2022
+q0113,test-23-same-1,test-23,same,vague,False,Rs 350 per day,hilltop-research-centre-3-2020
+q0114,test-34-changed-3,test-34,changed,none,False,Rs 150 per month,riverside-polytechnic-1-2019
+q0115,test-30-changed-1,test-30,changed,clear,False,Rs 12 per day,meadow-public-works-2-2019
+q0116,test-27-changed-1,test-27,changed,vague,False,Rs 18 per day,sunrise-training-academy-8-2020
+q0117,test-32-changed-2,test-32,changed,missing,False,Rs 300 per day,sunrise-training-academy-10-2022
+q0118,test-35-same-2,test-35,same,none,False,95 days,eastgate-university-8-2021
+q0119,test-25-same-2,test-25,same,none,False,Rs 500,meadow-public-works-8-2022
+q0120,test-10-same-2,test-10,same,none,False,Rs 6 per day,eastgate-university-1-2019
+q0121,test-07-changed-3,test-07,changed,vague,False,Rs 900,eastgate-university-3-2022
+q0122,test-14-changed-3,test-14,changed,clear,False,55%,riverside-polytechnic-10-2021
+q0123,test-30-changed-3,test-30,changed,clear,False,Rs 2 per day,meadow-public-works-3-2019
+q0124,test-18-changed-2,test-18,changed,missing,True,Rs 1000,hilltop-research-centre-8-2020
+q0125,test-16-changed-1,test-16,changed,missing,True,Rs 6000 per month,sunrise-training-academy-11-2020
+q0126,test-26-changed-2,test-26,changed,none,False,Rs 700 per day,eastgate-university-4-2020
+q0127,test-13-changed-2,test-13,changed,missing,False,55%,meadow-public-works-8-2020
+q0128,test-01-changed-1,test-01,changed,none,False,70%,sunrise-training-academy-12-2021
+q0129,test-20-changed-2,test-20,changed,missing,False,15 days,sunrise-training-academy-4-2020
+q0130,test-18-same-1,test-18,same,missing,False,Rs 800,hilltop-research-centre-4-2020
+q0131,test-30-same-1,test-30,same,missing,False,Rs 14 per day,meadow-public-works-1-2019
+q0132,test-31-changed-2,test-31,changed,vague,False,Rs 400 per month,eastgate-university-3-2020
+q0133,test-35-changed-1,test-35,changed,none,False,95 days,eastgate-university-8-2021
+q0134,test-19-changed-3,test-19,changed,vague,True,Rs 24 per km,eastgate-university-8-2022
+q0135,test-09-changed-2,test-09,changed,vague,True,Rs 500 per month,hilltop-research-centre-18-2021
+q0136,test-32-same-2,test-32,same,missing,True,Rs 550 per day,sunrise-training-academy-3-2022
+q0137,test-15-changed-1,test-15,changed,clear,False,90%,eastgate-university-6-2021
+q0138,test-02-same-2,test-02,same,clear,False,Rs 800,sunrise-training-academy-4-2021
+q0139,test-24-changed-2,test-24,changed,vague,True,Rs 20 per km,sunrise-training-academy-12-2020
+q0140,test-28-changed-1,test-28,changed,none,False,Rs 400 per month,meadow-public-works-1-2021
+q0141,test-06-same-2,test-06,same,clear,False,Rs 20 per km,meadow-public-works-3-2022
+q0142,test-24-changed-2,test-24,changed,clear,False,Rs 12 per km,sunrise-training-academy-1-2021
+q0143,test-01-changed-1,test-01,changed,clear,False,65%,sunrise-training-academy-16-2021
+q0144,test-06-same-1,test-06,same,clear,False,Rs 24 per km,meadow-public-works-5-2022
+q0145,test-06-changed-3,test-06,changed,none,False,Rs 20 per km,meadow-public-works-3-2022
+q0146,test-10-changed-2,test-10,changed,vague,False,Rs 16 per day,eastgate-university-3-2019
+q0147,test-12-changed-2,test-12,changed,none,False,Rs 8 per day,riverside-polytechnic-1-2022
+q0148,test-27-changed-3,test-27,changed,none,False,Rs 12 per day,sunrise-training-academy-7-2020
+q0149,test-20-same-2,test-20,same,none,False,75 days,sunrise-training-academy-1-2019
+q0150,test-34-changed-2,test-34,changed,clear,False,Rs 300 per month,riverside-polytechnic-2-2019
+q0151,test-09-same-1,test-09,same,vague,True,Rs 500 per month,hilltop-research-centre-18-2021
+q0152,test-15-changed-3,test-15,changed,clear,False,80%,eastgate-university-12-2021
+q0153,test-14-same-2,test-14,same,clear,False,50%,riverside-polytechnic-2-2021
+q0154,test-26-changed-3,test-26,changed,clear,False,Rs 650 per day,eastgate-university-7-2020
+q0155,test-10-changed-2,test-10,changed,clear,False,Rs 14 per day,eastgate-university-2-2019
+q0156,test-21-same-1,test-21,same,clear,False,Rs 500 per day,meadow-public-works-1-2022
+q0157,test-27-same-2,test-27,same,vague,False,Rs 18 per day,sunrise-training-academy-8-2020
+q0158,test-06-changed-2,test-06,changed,none,False,Rs 20 per km,meadow-public-works-3-2022
+q0159,test-07-changed-2,test-07,changed,vague,False,Rs 900,eastgate-university-3-2022
+q0160,test-14-same-1,test-14,same,clear,False,55%,riverside-polytechnic-3-2022
+q0161,test-22-changed-2,test-22,changed,clear,False,Rs 400 per month,sunrise-training-academy-9-2022
+q0162,test-11-same-2,test-11,same,clear,False,Rs 12 per km,riverside-polytechnic-4-2022
+q0163,test-33-changed-3,test-33,changed,missing,False,Rs 7000 per month,meadow-public-works-10-2022
+q0164,test-11-changed-3,test-11,changed,missing,True,Rs 14 per km,riverside-polytechnic-10-2022
+q0165,test-25-changed-1,test-25,changed,vague,True,Rs 500,meadow-public-works-8-2022
+q0166,test-23-same-2,test-23,same,clear,False,Rs 350 per day,hilltop-research-centre-3-2020
+q0167,test-08-same-2,test-08,same,missing,False,Rs 10 per day,hilltop-research-centre-8-2021
+q0168,test-14-same-2,test-14,same,clear,False,50%,riverside-polytechnic-2-2021
+q0169,test-02-changed-2,test-02,changed,clear,False,Rs 800,sunrise-training-academy-4-2021
+q0170,test-02-changed-3,test-02,changed,missing,True,Rs 500,sunrise-training-academy-13-2020
+q0171,test-10-changed-3,test-10,changed,vague,False,Rs 16 per day,eastgate-university-3-2019
+q0172,test-09-changed-3,test-09,changed,vague,False,Rs 200 per month,hilltop-research-centre-19-2021
+q0173,test-20-changed-3,test-20,changed,missing,False,15 days,sunrise-training-academy-4-2020
+q0174,test-29-changed-3,test-29,changed,none,False,Rs 4500 per month,hilltop-research-centre-6-2021
+q0175,test-15-changed-3,test-15,changed,vague,True,90%,eastgate-university-1-2022
+q0176,test-27-changed-2,test-27,changed,vague,False,Rs 18 per day,sunrise-training-academy-8-2020
+q0177,test-12-same-2,test-12,same,clear,False,Rs 2 per day,riverside-polytechnic-6-2022
+q0178,test-17-same-1,test-17,same,clear,False,15 days,riverside-polytechnic-1-2021
+q0179,test-29-same-1,test-29,same,missing,False,Rs 6000 per month,hilltop-research-centre-11-2021
+q0180,test-14-changed-2,test-14,changed,clear,False,55%,riverside-polytechnic-10-2021
+q0181,test-25-same-1,test-25,same,vague,True,Rs 1000,meadow-public-works-7-2023
+q0182,test-23-changed-1,test-23,changed,vague,True,Rs 700 per day,hilltop-research-centre-3-2019
+q0183,test-20-same-1,test-20,same,missing,False,75 days,sunrise-training-academy-1-2019
+q0184,test-35-changed-3,test-35,changed,clear,False,65 days,eastgate-university-10-2021
+q0185,test-12-changed-3,test-12,changed,clear,False,Rs 18 per day,riverside-polytechnic-1-2023
+q0186,test-02-same-1,test-02,same,clear,False,Rs 800,sunrise-training-academy-4-2021
+q0187,test-21-changed-2,test-21,changed,missing,True,Rs 700 per day,meadow-public-works-6-2022
+q0188,test-10-same-1,test-10,same,none,False,Rs 6 per day,eastgate-university-1-2019
+q0189,test-13-changed-3,test-13,changed,missing,True,65%,meadow-public-works-2-2021
+q0190,test-14-changed-1,test-14,changed,clear,False,60%,riverside-polytechnic-7-2021
+q0191,test-33-same-1,test-33,same,missing,True,Rs 5000 per month,meadow-public-works-2-2023
+q0192,test-10-changed-1,test-10,changed,vague,False,Rs 16 per day,eastgate-university-3-2019
+q0193,test-06-changed-3,test-06,changed,missing,True,Rs 24 per km,meadow-public-works-5-2022
+q0194,test-31-changed-2,test-31,changed,missing,False,Rs 250 per month,eastgate-university-6-2020
+q0195,test-20-same-1,test-20,same,missing,False,75 days,sunrise-training-academy-1-2019
+q0196,test-11-changed-2,test-11,changed,missing,False,Rs 24 per km,riverside-polytechnic-14-2022
+q0197,test-22-changed-3,test-22,changed,vague,True,Rs 150 per month,sunrise-training-academy-5-2022
+q0198,test-31-same-1,test-31,same,vague,False,Rs 150 per month,eastgate-university-1-2020
+q0199,test-24-same-2,test-24,same,clear,False,Rs 8 per km,sunrise-training-academy-2-2020
+q0200,test-16-changed-2,test-16,changed,clear,False,Rs 5500 per month,sunrise-training-academy-5-2020
+q0201,test-30-changed-2,test-30,changed,missing,True,Rs 12 per day,meadow-public-works-5-2020
+q0202,test-31-same-1,test-31,same,none,False,Rs 150 per month,eastgate-university-1-2020
+q0203,test-20-changed-2,test-20,changed,missing,True,75 days,sunrise-training-academy-1-2019
+q0204,test-28-changed-2,test-28,changed,vague,False,Rs 500 per month,meadow-public-works-4-2021
+q0205,test-04-same-2,test-04,same,vague,False,85 days,hilltop-research-centre-1-2020
+q0206,test-06-same-1,test-06,same,clear,False,Rs 24 per km,meadow-public-works-5-2022
+q0207,test-04-same-2,test-04,same,vague,False,85 days,hilltop-research-centre-1-2020
+q0208,test-32-changed-3,test-32,changed,clear,False,Rs 550 per day,sunrise-training-academy-3-2022
+q0209,test-12-changed-1,test-12,changed,none,False,Rs 8 per day,riverside-polytechnic-1-2022
+q0210,test-22-same-2,test-22,same,vague,True,Rs 400 per month,sunrise-training-academy-3-2023
+q0211,test-35-changed-1,test-35,changed,clear,False,65 days,eastgate-university-10-2021
+q0212,test-21-changed-2,test-21,changed,clear,False,Rs 450 per day,meadow-public-works-9-2022
+q0213,test-19-same-1,test-19,same,vague,False,Rs 8 per km,eastgate-university-5-2022
+q0214,test-05-same-2,test-05,same,vague,False,Rs 600,riverside-polytechnic-2-2020
+q0215,test-12-same-2,test-12,same,clear,False,Rs 2 per day,riverside-polytechnic-6-2022
+q0216,test-08-changed-2,test-08,changed,missing,False,Rs 10 per day,hilltop-research-centre-8-2021
+q0217,test-19-changed-3,test-19,changed,vague,False,Rs 8 per km,eastgate-university-5-2022
+q0218,test-13-changed-1,test-13,changed,none,False,80%,meadow-public-works-3-2020
+q0219,test-08-changed-3,test-08,changed,missing,False,Rs 10 per day,hilltop-research-centre-8-2021
+q0220,test-23-changed-2,test-23,changed,missing,True,Rs 700 per day,hilltop-research-centre-3-2019
+q0221,test-16-same-1,test-16,same,clear,False,Rs 6000 per month,sunrise-training-academy-11-2020
+q0222,test-11-changed-1,test-11,changed,missing,False,Rs 16 per km,riverside-polytechnic-2-2023
+q0223,test-35-changed-2,test-35,changed,clear,False,95 days,eastgate-university-8-2021
+q0224,test-33-changed-1,test-33,changed,missing,True,Rs 3000 per month,meadow-public-works-7-2022
+q0225,test-19-changed-1,test-19,changed,vague,False,Rs 14 per km,eastgate-university-3-2023
+q0226,test-04-changed-2,test-04,changed,vague,False,85 days,hilltop-research-centre-1-2020
+q0227,test-19-changed-2,test-19,changed,vague,False,Rs 8 per km,eastgate-university-5-2022
+q0228,test-07-changed-3,test-07,changed,vague,False,Rs 1000,eastgate-university-1-2024
+q0229,test-31-same-2,test-31,same,missing,False,Rs 150 per month,eastgate-university-1-2020
+q0230,test-32-changed-1,test-32,changed,none,False,Rs 500 per day,sunrise-training-academy-2-2022
+q0231,test-16-same-1,test-16,same,missing,True,Rs 6000 per month,sunrise-training-academy-11-2020
+q0232,test-17-changed-2,test-17,changed,clear,False,15 days,riverside-polytechnic-1-2021
+q0233,test-33-same-2,test-33,same,missing,True,Rs 6500 per month,meadow-public-works-6-2023
+q0234,test-28-changed-3,test-28,changed,clear,False,Rs 350 per month,meadow-public-works-3-2021
+q0235,test-22-same-1,test-22,same,none,False,Rs 150 per month,sunrise-training-academy-5-2022
+q0236,test-21-changed-1,test-21,changed,clear,False,Rs 450 per day,meadow-public-works-9-2022
+q0237,test-18-same-2,test-18,same,missing,False,Rs 500,hilltop-research-centre-2-2020
+q0238,test-23-changed-2,test-23,changed,clear,False,Rs 350 per day,hilltop-research-centre-3-2020
+q0239,test-19-same-2,test-19,same,vague,True,Rs 24 per km,eastgate-university-8-2022
+q0240,test-34-same-2,test-34,same,clear,False,Rs 350 per month,riverside-polytechnic-3-2020
+q0241,test-26-same-1,test-26,same,clear,False,Rs 650 per day,eastgate-university-7-2020
+q0242,test-14-changed-3,test-14,changed,clear,False,60%,riverside-polytechnic-7-2021
+q0243,test-08-same-1,test-08,same,missing,False,Rs 10 per day,hilltop-research-centre-8-2021
+q0244,test-26-changed-2,test-26,changed,missing,True,Rs 650 per day,eastgate-university-2-2021
+q0245,test-33-same-1,test-33,same,missing,False,Rs 5000 per month,meadow-public-works-2-2023
+q0246,test-23-changed-3,test-23,changed,none,False,Rs 700 per day,hilltop-research-centre-3-2019
+q0247,test-31-changed-3,test-31,changed,missing,False,Rs 250 per month,eastgate-university-6-2020
+q0248,test-07-same-1,test-07,same,none,False,Rs 800,eastgate-university-16-2021
+q0249,test-21-changed-1,test-21,changed,vague,False,Rs 350 per day,meadow-public-works-5-2023
+q0250,test-18-same-2,test-18,same,clear,False,Rs 500,hilltop-research-centre-2-2020
+q0251,test-07-changed-1,test-07,changed,vague,False,Rs 900,eastgate-university-3-2022
+q0252,test-30-same-2,test-30,same,none,False,Rs 14 per day,meadow-public-works-1-2019
+q0253,test-27-changed-1,test-27,changed,none,False,Rs 12 per day,sunrise-training-academy-7-2020
+q0254,test-15-same-2,test-15,same,vague,True,90%,eastgate-university-1-2022
+q0255,test-06-same-2,test-06,same,none,False,Rs 20 per km,meadow-public-works-3-2022
+q0256,test-28-changed-3,test-28,changed,vague,False,Rs 400 per month,meadow-public-works-1-2021
+q0257,test-01-same-2,test-01,same,vague,False,65%,sunrise-training-academy-16-2021
+q0258,test-28-changed-1,test-28,changed,vague,False,Rs 350 per month,meadow-public-works-3-2021
+q0259,test-11-changed-2,test-11,changed,missing,True,Rs 14 per km,riverside-polytechnic-10-2022
+q0260,test-26-changed-3,test-26,changed,clear,False,Rs 700 per day,eastgate-university-4-2020
+q0261,test-14-changed-1,test-14,changed,clear,False,55%,riverside-polytechnic-3-2022
+q0262,test-16-changed-3,test-16,changed,missing,False,Rs 5500 per month,sunrise-training-academy-5-2020
+q0263,test-18-changed-2,test-18,changed,missing,False,Rs 300,hilltop-research-centre-1-2021
+q0264,test-08-changed-3,test-08,changed,none,False,Rs 8 per day,hilltop-research-centre-5-2021
+q0265,test-07-changed-1,test-07,changed,vague,False,Rs 1000,eastgate-university-1-2024
+q0266,test-06-changed-1,test-06,changed,missing,True,Rs 24 per km,meadow-public-works-5-2022
+q0267,test-21-changed-3,test-21,changed,vague,True,Rs 700 per day,meadow-public-works-6-2022
+q0268,test-33-changed-2,test-33,changed,missing,False,Rs 5000 per month,meadow-public-works-2-2023
+q0269,test-03-changed-2,test-03,changed,none,False,Rs 3500 per month,riverside-polytechnic-11-2021
+q0270,test-18-changed-1,test-18,changed,missing,True,Rs 1000,hilltop-research-centre-8-2020
+q0271,test-03-same-2,test-03,same,missing,False,Rs 4000 per month,riverside-polytechnic-2-2022
+q0272,test-25-changed-1,test-25,changed,vague,False,Rs 800,meadow-public-works-12-2022
+q0273,test-21-same-2,test-21,same,vague,False,Rs 350 per day,meadow-public-works-5-2023
+q0274,test-26-same-2,test-26,same,clear,False,Rs 700 per day,eastgate-university-4-2020
+q0275,test-20-changed-3,test-20,changed,missing,True,95 days,sunrise-training-academy-1-2020
+q0276,test-08-changed-2,test-08,changed,none,False,Rs 8 per day,hilltop-research-centre-5-2021
+q0277,test-26-same-1,test-26,same,missing,False,Rs 650 per day,eastgate-university-2-2021
+q0278,test-19-same-1,test-19,same,none,False,Rs 8 per km,eastgate-university-5-2022
+q0279,test-11-same-1,test-11,same,missing,False,Rs 12 per km,riverside-polytechnic-4-2022
+q0280,test-06-changed-1,test-06,changed,none,False,Rs 20 per km,meadow-public-works-3-2022
+q0281,test-17-changed-2,test-17,changed,vague,True,95 days,riverside-polytechnic-5-2021
+q0282,test-22-changed-1,test-22,changed,clear,False,Rs 150 per month,sunrise-training-academy-5-2022
+q0283,test-01-changed-2,test-01,changed,none,False,70%,sunrise-training-academy-12-2021
+q0284,test-05-changed-3,test-05,changed,vague,True,Rs 500,riverside-polytechnic-9-2021
+q0285,test-17-changed-1,test-17,changed,clear,False,25 days,riverside-polytechnic-3-2021
+q0286,test-24-changed-1,test-24,changed,clear,False,Rs 24 per km,sunrise-training-academy-6-2020
+q0287,test-29-same-1,test-29,same,missing,False,Rs 6000 per month,hilltop-research-centre-2-2022
+q0288,test-10-same-1,test-10,same,clear,False,Rs 6 per day,eastgate-university-1-2019
+q0289,test-34-same-2,test-34,same,missing,False,Rs 350 per month,riverside-polytechnic-7-2020
+q0290,test-10-same-2,test-10,same,vague,False,Rs 6 per day,eastgate-university-1-2019
+q0291,test-32-same-2,test-32,same,clear,False,Rs 550 per day,sunrise-training-academy-3-2022
+q0292,test-06-changed-2,test-06,changed,vague,False,Rs 24 per km,meadow-public-works-5-2022
+q0293,test-05-same-2,test-05,same,none,False,Rs 600,riverside-polytechnic-2-2020
+q0294,test-33-changed-1,test-33,changed,missing,False,Rs 5000 per month,meadow-public-works-13-2022
+q0295,test-27-same-1,test-27,same,vague,False,Rs 16 per day,sunrise-training-academy-14-2020
+q0296,test-17-changed-3,test-17,changed,vague,False,95 days,riverside-polytechnic-5-2021
+q0297,test-26-changed-1,test-26,changed,missing,False,Rs 650 per day,eastgate-university-2-2021
+q0298,test-04-changed-3,test-04,changed,vague,False,35 days,hilltop-research-centre-2-2019
+q0299,test-33-same-2,test-33,same,missing,True,Rs 6500 per month,meadow-public-works-6-2023
+q0300,test-02-changed-1,test-02,changed,missing,True,Rs 500,sunrise-training-academy-13-2020
+q0301,test-24-changed-1,test-24,changed,clear,False,Rs 14 per km,sunrise-training-academy-10-2020
+q0302,test-11-changed-3,test-11,changed,missing,False,Rs 24 per km,riverside-polytechnic-14-2022
+q0303,test-11-changed-1,test-11,changed,missing,False,Rs 24 per km,riverside-polytechnic-14-2022
+q0304,test-04-same-1,test-04,same,vague,False,85 days,hilltop-research-centre-1-2020
+q0305,test-23-changed-1,test-23,changed,clear,False,Rs 350 per day,hilltop-research-centre-3-2020
+q0306,test-12-same-1,test-12,same,clear,False,Rs 8 per day,riverside-polytechnic-1-2022
+q0307,test-09-same-2,test-09,same,vague,False,Rs 450 per month,hilltop-research-centre-4-2021
+q0308,test-35-same-2,test-35,same,clear,False,95 days,eastgate-university-8-2021
+q0309,test-32-changed-2,test-32,changed,missing,False,Rs 550 per day,sunrise-training-academy-3-2022
+q0310,test-34-changed-1,test-34,changed,none,False,Rs 150 per month,riverside-polytechnic-1-2019
+q0311,test-13-changed-3,test-13,changed,none,False,80%,meadow-public-works-3-2020
+q0312,test-21-same-1,test-21,same,vague,False,Rs 500 per day,meadow-public-works-1-2022
+q0313,test-16-changed-2,test-16,changed,missing,True,Rs 3500 per month,sunrise-training-academy-11-2021
+q0314,test-04-changed-1,test-04,changed,vague,False,35 days,hilltop-research-centre-2-2019
+q0315,test-25-changed-2,test-25,changed,vague,False,Rs 900,meadow-public-works-3-2023
+q0316,test-32-same-1,test-32,same,missing,True,Rs 550 per day,sunrise-training-academy-3-2022
+q0317,test-34-same-1,test-34,same,none,False,Rs 150 per month,riverside-polytechnic-1-2019
+q0318,test-18-same-1,test-18,same,clear,False,Rs 800,hilltop-research-centre-4-2020
+q0319,test-30-changed-2,test-30,changed,clear,False,Rs 2 per day,meadow-public-works-3-2019
+q0320,test-21-changed-3,test-21,changed,clear,False,Rs 450 per day,meadow-public-works-9-2022
+q0321,test-18-changed-3,test-18,changed,clear,False,Rs 1000,hilltop-research-centre-8-2020
+q0322,test-25-same-2,test-25,same,vague,False,Rs 500,meadow-public-works-8-2022
+q0323,test-05-changed-1,test-05,changed,clear,False,Rs 700,riverside-polytechnic-8-2020
+q0324,test-09-same-2,test-09,same,vague,False,Rs 450 per month,hilltop-research-centre-4-2021
+q0325,test-24-changed-3,test-24,changed,clear,False,Rs 14 per km,sunrise-training-academy-10-2020
+q0326,test-05-changed-2,test-05,changed,vague,True,Rs 600,riverside-polytechnic-2-2020
+q0327,test-34-changed-2,test-34,changed,none,False,Rs 150 per month,riverside-polytechnic-1-2019
+q0328,test-35-same-1,test-35,same,clear,False,55 days,eastgate-university-14-2021
+q0329,test-15-changed-1,test-15,changed,none,False,50%,eastgate-university-3-2021
+q0330,test-07-same-2,test-07,same,vague,False,Rs 300,eastgate-university-5-2023
+q0331,test-29-same-2,test-29,same,missing,False,Rs 6000 per month,hilltop-research-centre-11-2021
+q0332,test-18-changed-1,test-18,changed,clear,False,Rs 800,hilltop-research-centre-4-2020
+q0333,test-25-same-1,test-25,same,vague,False,Rs 1000,meadow-public-works-7-2023
+q0334,test-16-changed-3,test-16,changed,missing,True,Rs 3500 per month,sunrise-training-academy-11-2021
+q0335,test-20-same-2,test-20,same,missing,False,75 days,sunrise-training-academy-1-2019
+q0336,test-23-same-1,test-23,same,clear,False,Rs 350 per day,hilltop-research-centre-3-2020
+q0337,test-27-changed-3,test-27,changed,vague,False,Rs 18 per day,sunrise-training-academy-8-2020
+q0338,test-17-same-2,test-17,same,vague,False,95 days,riverside-polytechnic-5-2021
+q0339,test-09-changed-3,test-09,changed,vague,True,Rs 300 per month,hilltop-research-centre-1-2022
+q0340,test-15-changed-2,test-15,changed,clear,False,80%,eastgate-university-12-2021
+q0341,test-13-same-2,test-13,same,missing,False,80%,meadow-public-works-3-2020
+q0342,test-07-same-2,test-07,same,vague,False,Rs 300,eastgate-university-5-2023
+q0343,test-02-changed-1,test-02,changed,missing,False,Rs 800,sunrise-training-academy-4-2021
+q0344,test-19-changed-1,test-19,changed,vague,False,Rs 20 per km,eastgate-university-2-2023
+q0345,test-09-same-1,test-09,same,vague,True,Rs 500 per month,hilltop-research-centre-18-2021
+q0346,test-03-changed-1,test-03,changed,missing,True,Rs 4000 per month,riverside-polytechnic-2-2022
+q0347,test-12-changed-1,test-12,changed,clear,False,Rs 2 per day,riverside-polytechnic-6-2022
+q0348,test-23-changed-3,test-23,changed,vague,False,Rs 350 per day,hilltop-research-centre-3-2020
+q0349,test-34-changed-3,test-34,changed,vague,False,Rs 300 per month,riverside-polytechnic-2-2019
+q0350,test-34-same-1,test-34,same,vague,False,Rs 150 per month,riverside-polytechnic-1-2019

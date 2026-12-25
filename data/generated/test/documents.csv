@@ -1,176 +1,224 @@
 doc_id,number,kind,title,published_on,source_url,sha256,filename
-riverside-polytechnic-1-2019,1/2019,notice,Riverside Polytechnic: minimum attendance,2019-03-01,,569313603f8ad98d9c8dc9edd4e11d6e95805c86e0814424742a426f4e3c6816,riverside-polytechnic-1-2019.txt
-eastgate-university-1-2019,1/2019,notice,Eastgate University: daily allowance,2019-06-02,,ae5da4856055baa2e50cded214d7a6df669ef79b9a526497ad1478a39f304cb5,eastgate-university-1-2019.txt
-riverside-polytechnic-2-2019,2/2019,notice,Riverside Polytechnic: minimum attendance,2019-06-23,,2861727ae539ee234bb2fe0a48ca16a0b4da0476ff9637b3eab2a07eefb686cc,riverside-polytechnic-2-2019.txt
-eastgate-university-2-2019,2/2019,notice,Eastgate University: library fine,2019-06-24,,1d45ae130bc280c15e3ca0166c99cb60079109d4736ee27ed57b62a9543a1991,eastgate-university-2-2019.txt
-eastgate-university-3-2019,3/2019,notice,Eastgate University: minimum attendance,2019-07-17,,5de9f8ad19f6238884cf5dd17e4ff9cbc47cd7e4c90469cf04d23cedf16f58fa,eastgate-university-3-2019.txt
-meadow-public-works-1-2019,1/2019,notice,Meadow Public Works: travel allowance,2019-08-15,,685280cdeb7dd22f3f8993e8e8d7a93865ca836524beabc9743c77f7422a6a75,meadow-public-works-1-2019.txt
-eastgate-university-4-2019,4/2019,notice,Eastgate University: library fine,2019-08-16,,4d854f0a2c1245242604fd92f6e9be08a44a0f336b43eb1e109f87b326d43bf7,eastgate-university-4-2019.txt
-riverside-polytechnic-3-2019,3/2019,notice,Riverside Polytechnic: minimum attendance,2019-08-24,,2164e405cb1653e8662ed28aa8f7219a8a96fb60d8ee5a5427f73279431c6dcc,riverside-polytechnic-3-2019.txt
-eastgate-university-5-2019,5/2019,notice,Eastgate University: minimum attendance,2019-09-29,,35be199ed89c04b582fa52da60c24857a1af495bed9bfde7de3a1c0be6267ea1,eastgate-university-5-2019.txt
-eastgate-university-6-2019,6/2019,notice,Eastgate University: daily allowance,2019-10-27,,cc48f53b575bd632f497bc32ec70c98df9f95f4c123a962499d4ae704278226d,eastgate-university-6-2019.txt
-riverside-polytechnic-4-2019,4/2019,notice,Riverside Polytechnic: minimum attendance,2019-11-01,,db1f28a7ce472c2eaeb3f06f1e190fccaa3cc6546d7d5c71dcefa8f2ed9524de,riverside-polytechnic-4-2019.txt
-meadow-public-works-2-2019,2/2019,notice,Meadow Public Works: travel allowance,2019-12-03,,6e42518899bc33c088f5ee69d1e5067398bd6382e929d4d49eab754ce0917d12,meadow-public-works-2-2019.txt
-eastgate-university-7-2019,7/2019,notice,Eastgate University: late registration fee,2019-12-14,,82f44ed4ac60fe6f9aae2ecc7a7dfe04db93e99c4d0844fb1c3a6e4e9371f9ca,eastgate-university-7-2019.txt
-eastgate-university-8-2019,8/2019,notice,Eastgate University: library fine,2019-12-19,,9fea64721506759aea6fb79549197af9b254530c17aa0630e47cb3c598ad8a69,eastgate-university-8-2019.txt
-eastgate-university-1-2020,1/2020,notice,Eastgate University: daily allowance,2020-01-26,,1d9ce0ec62b923743cf35371f8a448f9345be11ca9e18e37a1b9aedcdedbd156,eastgate-university-1-2020.txt
-eastgate-university-2-2020,2/2020,corrigendum,Eastgate University: library fine,2020-02-02,,81d6588e009ec7d414e451b21feb96f380abe5667541b73f79acc3c02de4a7a0,eastgate-university-2-2020.txt
-riverside-polytechnic-1-2020,1/2020,corrigendum,Riverside Polytechnic: minimum attendance,2020-02-08,,26543e3b80c3e011650843e21045267fb06dc31b0f76ca181f2e26c40f80790d,riverside-polytechnic-1-2020.txt
-meadow-public-works-1-2020,1/2020,notice,Meadow Public Works: travel allowance,2020-02-18,,f019875fb9b52530711253a229e0d9ffe64dd5a8e04adece6699f0d9e57f6cdd,meadow-public-works-1-2020.txt
-eastgate-university-3-2020,3/2020,notice,Eastgate University: minimum attendance,2020-03-04,,6ba831b8ec329584d882209057ed2b4ad1b1ceb427684af2d21191c45befac00,eastgate-university-3-2020.txt
-riverside-polytechnic-2-2020,2/2020,notice,Riverside Polytechnic: resignation notice period,2020-04-19,,19d820031aa841829a502598340e3f9de14ad1bcba3143ae5dc8033591497cd6,riverside-polytechnic-2-2020.txt
-eastgate-university-4-2020,4/2020,notice,Eastgate University: late registration fee,2020-05-02,,54e913932b2cfd0fdc589e2d2470588d77e0d223f3d95479ea1c68f295dd9912,eastgate-university-4-2020.txt
-hilltop-research-centre-1-2020,1/2020,notice,Hilltop Research Centre: late registration fee,2020-05-28,,d2b730661e696c608cb76ce2db56d5922000639f0275da59600118d23e7b4dcd,hilltop-research-centre-1-2020.txt
-eastgate-university-5-2020,5/2020,notice,Eastgate University: minimum attendance,2020-06-07,,d5ef856b2ddd9e729f7d9270aa52c0e51d9c978828fac77504f9129ef6e0e01e,eastgate-university-5-2020.txt
-riverside-polytechnic-3-2020,3/2020,notice,Riverside Polytechnic: minimum attendance,2020-06-18,,b9e95c6445d0f9abbf2e3ccddf6b5dbad57541618459617324e16669e260bf72,riverside-polytechnic-3-2020.txt
-eastgate-university-6-2020,6/2020,corrigendum,Eastgate University: daily allowance,2020-07-01,,3cd39579473e922b67583854445c750b43c8e4bb405209f784ce4339d21c7478,eastgate-university-6-2020.txt
-eastgate-university-7-2020,7/2020,notice,Eastgate University: late registration fee,2020-07-04,,9035d486e82b2b10d411717f4047cc75124a8b1d28bae68863c102d8cf6af7bb,eastgate-university-7-2020.txt
-eastgate-university-8-2020,8/2020,notice,Eastgate University: minimum attendance,2020-08-13,,074e578507e27a62df06b4841fc785b4759b7651a919690a509c314532b6240d,eastgate-university-8-2020.txt
-riverside-polytechnic-4-2020,4/2020,notice,Riverside Polytechnic: resignation notice period,2020-08-23,,d897f167f7aad1078de28d56e7b85ae8540ed1e6ddbfbe3bd5595107eee266fc,riverside-polytechnic-4-2020.txt
-hilltop-research-centre-2-2020,2/2020,notice,Hilltop Research Centre: late registration fee,2020-09-11,,bebdda52e420dcf781365e69683e40209f09a7b002b54b2b6b0ccb2515daf53d,hilltop-research-centre-2-2020.txt
-riverside-polytechnic-5-2020,5/2020,notice,Riverside Polytechnic: travel allowance,2020-10-03,,57048b6078d8949d4880f67062bd7b5b72f0ef9aa5f426bfbd9af54167984a84,riverside-polytechnic-5-2020.txt
-eastgate-university-9-2020,9/2020,notice,Eastgate University: daily allowance,2020-10-16,,ddff4fd8e326a6daf2e1bfd06ad0db3dddd953ca045eac40758e5ab5851237c5,eastgate-university-9-2020.txt
-eastgate-university-10-2020,10/2020,notice,Eastgate University: late registration fee,2020-10-26,,cee007a4c95c3fbc4a1a0125e21b261f938ebf5646ba3c962be8833a356a54ff,eastgate-university-10-2020.txt
-hilltop-research-centre-3-2020,3/2020,notice,Hilltop Research Centre: late registration fee,2020-10-26,,93fda46ec206c4715c09fd6db3dc4fde6d3bf7191a4ee79b099b400a43a5f88a,hilltop-research-centre-3-2020.txt
-riverside-polytechnic-6-2020,6/2020,notice,Riverside Polytechnic: resignation notice period,2020-11-04,,262c6d02e8b48b49b9e40069176fe1c99b2b856021846476737ce06212ec1fbc,riverside-polytechnic-6-2020.txt
-riverside-polytechnic-1-2021,1/2021,notice,Riverside Polytechnic: travel allowance,2021-01-03,,e46da009696b4cb6a54dcef5cb96be2887b9a3e773a2e9a9465ea67fef4b3453,riverside-polytechnic-1-2021.txt
-hilltop-research-centre-1-2021,1/2021,corrigendum,Hilltop Research Centre: late registration fee,2021-01-06,,a40b1245b1cdb84ef57c5175b5a0767f852ad1d19a9d5e686c001c59cd15f042,hilltop-research-centre-1-2021.txt
-eastgate-university-1-2021,1/2021,notice,Eastgate University: late registration fee,2021-01-08,,f2753ea1c76b47fd730bfec3437517ee5364c4ca5aa2f5b0d07e02b1364b9a69,eastgate-university-1-2021.txt
-meadow-public-works-1-2021,1/2021,notice,Meadow Public Works: daily allowance,2021-01-31,,02c96e6235c0f522ee82d494cbabb25798ce285cb945fbf2fcf058cef20dc5ab,meadow-public-works-1-2021.txt
-hilltop-research-centre-2-2021,2/2021,notice,Hilltop Research Centre: library fine,2021-02-23,,6543847abd1440da885f8a231378f2a7a249a44ac295db29cf27bf52bee28f93,hilltop-research-centre-2-2021.txt
-hilltop-research-centre-3-2021,3/2021,notice,Hilltop Research Centre: hostel fee,2021-03-05,,e0cdb65ec3da2ed31cdb5abb5ffa820c5b112ad407339771ec197e9f693d1f61,hilltop-research-centre-3-2021.txt
-eastgate-university-2-2021,2/2021,notice,Eastgate University: travel allowance,2021-03-06,,3eb9fd906886ab41fdbf8ff1faa89910604b345d7d345609e5d16aa337d32724,eastgate-university-2-2021.txt
-riverside-polytechnic-2-2021,2/2021,notice,Riverside Polytechnic: library fine,2021-03-17,,9391e8f17d1a99ce4283c9eaba58d1acb4f59b06859451068fdad199073169fa,riverside-polytechnic-2-2021.txt
-sunrise-training-academy-1-2021,1/2021,notice,Sunrise Training Academy: library fine,2021-03-20,,e3a017b997d6b90119a68370aace4663c4e7ebd21fb274ad31635925ba20a108,sunrise-training-academy-1-2021.txt
-riverside-polytechnic-3-2021,3/2021,corrigendum,Riverside Polytechnic: resignation notice period,2021-03-31,,a3e7e2e945bc61bd38a35e7eefe45d7cd066689e170b9d1bc0193f7a99a1cc58,riverside-polytechnic-3-2021.txt
-riverside-polytechnic-4-2021,4/2021,notice,Riverside Polytechnic: parking charge,2021-04-05,,ffc2baa666b84bfec91f73cf3cebdc3905ee139d1f9059ae0b5724cc72355d93,riverside-polytechnic-4-2021.txt
-sunrise-training-academy-2-2021,2/2021,notice,Sunrise Training Academy: parking charge,2021-04-05,,5e3455f385500676daac82212926baffe8ee10d20463c8f33812326bb35331f6,sunrise-training-academy-2-2021.txt
-meadow-public-works-2-2021,2/2021,notice,Meadow Public Works: hostel fee,2021-04-15,,1f2bbb0289f242d18f112b7769b86f2c1eb1cef47db500c905e0ffc864908cfb,meadow-public-works-2-2021.txt
-riverside-polytechnic-5-2021,5/2021,notice,Riverside Polytechnic: travel allowance,2021-04-20,,feeae3bf94c614b00a255ecbd5c43643dfa0caefda43e8f66cf32b32cc86332e,riverside-polytechnic-5-2021.txt
-hilltop-research-centre-4-2021,4/2021,notice,Hilltop Research Centre: library fine,2021-04-26,,1e110e93f6e8b12f7188fc51208f3cab69378a5f0f16785955aa5a3f7f94f3d8,hilltop-research-centre-4-2021.txt
-eastgate-university-3-2021,3/2021,notice,Eastgate University: parking charge,2021-05-01,,edb15ec0e77498ae680c6d7b2df3c1112f4c1435ea28d9d8f53fab7298b28674,eastgate-university-3-2021.txt
-hilltop-research-centre-5-2021,5/2021,notice,Hilltop Research Centre: hostel fee,2021-05-26,,85ff60d848fe2112cccf420d13619eff904501929d5b9515396bae7d168b4701,hilltop-research-centre-5-2021.txt
-sunrise-training-academy-3-2021,3/2021,notice,Sunrise Training Academy: parking charge,2021-05-28,,941afbf323d38e80dc815641515ebcc3155ac9882781faf2b4b4cb8ebdf1a47f,sunrise-training-academy-3-2021.txt
-meadow-public-works-3-2021,3/2021,notice,Meadow Public Works: daily allowance,2021-06-15,,9c03fa5804f1bcc52409676002208d6d25f93a3bb5f3ef1fe768f7467bb6fa68,meadow-public-works-3-2021.txt
-eastgate-university-4-2021,4/2021,corrigendum,Eastgate University: late registration fee,2021-06-16,,9ce9051ed35d0e820719af1a6d0f4445beb29fe4f7b56fc6e479aefeb2e6a889,eastgate-university-4-2021.txt
-riverside-polytechnic-6-2021,6/2021,notice,Riverside Polytechnic: library fine,2021-06-26,,f12faa29bfc65e29bbf6e01290f05a54f1afd40168975edae030c09dbd9a4968,riverside-polytechnic-6-2021.txt
-sunrise-training-academy-4-2021,4/2021,notice,Sunrise Training Academy: daily allowance,2021-06-28,,7e6f48742a2bb89ed329bfe943ffb9d77f1d268129a56969ffe68d1f6a5df6a0,sunrise-training-academy-4-2021.txt
-eastgate-university-5-2021,5/2021,notice,Eastgate University: travel allowance,2021-06-29,,2b46e035ce938e72f4ddf2d248cae26d1a58cff6a3d8c4620d602e5fa4c6247e,eastgate-university-5-2021.txt
-meadow-public-works-4-2021,4/2021,notice,Meadow Public Works: hostel fee,2021-07-03,,87d824d0cd83f42a0ba1de12a76863828704abd715f061fc02148a323b01ed63,meadow-public-works-4-2021.txt
-riverside-polytechnic-7-2021,7/2021,notice,Riverside Polytechnic: resignation notice period,2021-07-03,,19c4e71d30a6309b74f776e843caba9dbe43de1ce8364ab7dc08b51b789472a9,riverside-polytechnic-7-2021.txt
-sunrise-training-academy-5-2021,5/2021,notice,Sunrise Training Academy: library fine,2021-07-14,,85d00335eb453f9cac626d8ea2322e22542763c648bc14583d1c3b5b5c87d7a2,sunrise-training-academy-5-2021.txt
-eastgate-university-6-2021,6/2021,notice,Eastgate University: parking charge,2021-07-18,,82b0ae9fbe246f0484d2d061d3f994d8b6e3afa80d2c29c3d281a99053af53b0,eastgate-university-6-2021.txt
-sunrise-training-academy-6-2021,6/2021,notice,Sunrise Training Academy: minimum attendance,2021-07-18,,ac89aa20acb6b8050a7946a69c406c4851b5ad4c0ed70211de1441b0f6fb2f77,sunrise-training-academy-6-2021.txt
-meadow-public-works-5-2021,5/2021,notice,Meadow Public Works: daily allowance,2021-07-26,,7c10a1f22087305b35e2b9fc014e77ba6712077f855ab030e42ca317dbfed7ed,meadow-public-works-5-2021.txt
-riverside-polytechnic-8-2021,8/2021,corrigendum,Riverside Polytechnic: travel allowance,2021-08-16,,77cad5fb402fe7acccbab2b25b97f0a7f607540d8a9dd133bc419d054c69d1a9,riverside-polytechnic-8-2021.txt
-riverside-polytechnic-9-2021,9/2021,notice,Riverside Polytechnic: parking charge,2021-08-21,,b877f0632983e47618ac628f11fbfb70422cfe00ce267bed25ae300b029600d3,riverside-polytechnic-9-2021.txt
-eastgate-university-7-2021,7/2021,notice,Eastgate University: late registration fee,2021-08-22,,ed9f22bc2ba49ef6b8fd7806a8265eca6a9455193a9315ca49ba4c0650c49809,eastgate-university-7-2021.txt
-sunrise-training-academy-7-2021,7/2021,notice,Sunrise Training Academy: library fine,2021-08-25,,44eef380546e17bc425e8d5ecd71532c9e39d282aff5ac6d1c60ea3f69cc3ca4,sunrise-training-academy-7-2021.txt
-hilltop-research-centre-6-2021,6/2021,notice,Hilltop Research Centre: library fine,2021-09-05,,f8026d73648b3ffd5ed5ddad206f8fcafc4ccc0b86dfdfb274d9803697a9c3dc,hilltop-research-centre-6-2021.txt
-sunrise-training-academy-8-2021,8/2021,notice,Sunrise Training Academy: parking charge,2021-09-07,,83ffd5cbab14cc3e87c76c86071560b84d4695a37079b4b69e85e9d0aa6d2221,sunrise-training-academy-8-2021.txt
-eastgate-university-8-2021,8/2021,notice,Eastgate University: parking charge,2021-09-23,,5630bd184255fc2f5f0a3231b8cc75f141f7ce9ad93079740f1227faf67affd4,eastgate-university-8-2021.txt
-sunrise-training-academy-9-2021,9/2021,notice,Sunrise Training Academy: daily allowance,2021-09-26,,a6f8b7fcdca45aa520686533802f26bfebe070d5aad39977f5bf0d85f884fd1a,sunrise-training-academy-9-2021.txt
-sunrise-training-academy-10-2021,10/2021,notice,Sunrise Training Academy: library fine,2021-10-05,,d9ca2bd39eef84151c22ceff5717536304a12ef6e6749ef8641067b40523af53,sunrise-training-academy-10-2021.txt
-eastgate-university-9-2021,9/2021,notice,Eastgate University: travel allowance,2021-10-07,,998d4b08da3acdfeeba01403173d79cd2cb615b4100707a3adf4dcbb81aff9ee,eastgate-university-9-2021.txt
-riverside-polytechnic-10-2021,10/2021,notice,Riverside Polytechnic: parking charge,2021-10-11,,d204f5e6683223b1267e3d3fbcf13b5a05fe128eaae51e81ab7d38e0adad8fa0,riverside-polytechnic-10-2021.txt
-sunrise-training-academy-11-2021,11/2021,notice,Sunrise Training Academy: minimum attendance,2021-10-12,,b5824e3bee0c6a7f552e9683119a7c79c22addf04cc350a65e786c1f2df7139f,sunrise-training-academy-11-2021.txt
-meadow-public-works-6-2021,6/2021,notice,Meadow Public Works: hostel fee,2021-10-13,,96c2269a6351b2f54975ff562ccd082fb9e6551e9c5812b7645594112440de3b,meadow-public-works-6-2021.txt
-hilltop-research-centre-7-2021,7/2021,notice,Hilltop Research Centre: hostel fee,2021-10-19,,04b05746cddb50f74d1185eb7c5aa38fc47899a0d801c3cf562911afca10ad09,hilltop-research-centre-7-2021.txt
-meadow-public-works-7-2021,7/2021,corrigendum,Meadow Public Works: daily allowance,2021-10-31,,8bbc0f9cc0d2c22e8e6aab1a1789f4f2d3bed3eaa480a49231585b909a7acbdd,meadow-public-works-7-2021.txt
-riverside-polytechnic-11-2021,11/2021,notice,Riverside Polytechnic: library fine,2021-11-08,,ce3683dcb43c1561e2f82c41b2c2c20feb6d98ffa8ab03c11ae459c84f15af03,riverside-polytechnic-11-2021.txt
-sunrise-training-academy-12-2021,12/2021,notice,Sunrise Training Academy: daily allowance,2021-11-23,,8e79fc7dd4739f9e77036cd8df6a084a4973a1814de93580f1139d236a0b5187,sunrise-training-academy-12-2021.txt
-sunrise-training-academy-13-2021,13/2021,corrigendum,Sunrise Training Academy: parking charge,2021-11-26,,3486e9031a641b6b072f3686a0dc7a9da28df71d0c8d1eae997f13dfa6454740,sunrise-training-academy-13-2021.txt
-hilltop-research-centre-8-2021,8/2021,notice,Hilltop Research Centre: library fine,2021-11-27,,253d55502275bb68b478fa99956e3e72d538d10181535e5e8785d8fb802f728c,hilltop-research-centre-8-2021.txt
-eastgate-university-10-2021,10/2021,notice,Eastgate University: travel allowance,2021-11-29,,6d0d78f94bb466115c77a09a0594f2b6184d1a4f2a9b72f1f01eda976f04b646,eastgate-university-10-2021.txt
-riverside-polytechnic-12-2021,12/2021,notice,Riverside Polytechnic: parking charge,2021-12-25,,07bb9117db7e5942848115e50581616de965a9e847e51524469d4fa2fde363e8,riverside-polytechnic-12-2021.txt
-meadow-public-works-8-2021,8/2021,notice,Meadow Public Works: daily allowance,2021-12-30,,ebb449cccf9430f4734f4e21db6c5e50b9be72f927aad1725f7d5b2740a5c087,meadow-public-works-8-2021.txt
-hilltop-research-centre-1-2022,1/2022,notice,Hilltop Research Centre: resignation notice period,2022-01-05,,c3aa1ff931c000c532fd0fd736ff40307098e5a923e8006cf4955c4672d8092c,hilltop-research-centre-1-2022.txt
-hilltop-research-centre-2-2022,2/2022,notice,Hilltop Research Centre: library fine,2022-01-12,,70e45a4c00c496615e36e3209e8826a9b9308bc2214b05e89bddaa2bf930494c,hilltop-research-centre-2-2022.txt
-riverside-polytechnic-1-2022,1/2022,notice,Riverside Polytechnic: travel allowance,2022-01-13,,8050da6ce7617256f074104c9162d928b76fee3b033c8b9b1e86be17045e370f,riverside-polytechnic-1-2022.txt
-hilltop-research-centre-3-2022,3/2022,notice,Hilltop Research Centre: hostel fee,2022-02-11,,b6a61614e2d221ed6ad4d9d5daa7b10709fcd802eae9546bcc9e88cc4d04a52b,hilltop-research-centre-3-2022.txt
-eastgate-university-1-2022,1/2022,notice,Eastgate University: parking charge,2022-02-13,,ffeb945358fa3147a0747a8ef9484e83df81df8605a21d7d05537e1b3f0ee3e6,eastgate-university-1-2022.txt
-sunrise-training-academy-1-2022,1/2022,notice,Sunrise Training Academy: minimum attendance,2022-02-15,,7d38b0dda6aa30fc29c1ebe64ad4f2036b794ff4bd413fc552d00d25c0a80c8e,sunrise-training-academy-1-2022.txt
-riverside-polytechnic-2-2022,2/2022,notice,Riverside Polytechnic: library fine,2022-02-20,,956a1983c39dd1b95e443e17020a1da528e5756ba71b123bd6db34e2bcbcd938,riverside-polytechnic-2-2022.txt
-sunrise-training-academy-2-2022,2/2022,notice,Sunrise Training Academy: daily allowance,2022-02-21,,fdb1ce9632456eebef4f14cf0ca1fc786fcd5f60e6ca5efaa13942148d31a203,sunrise-training-academy-2-2022.txt
-eastgate-university-2-2022,2/2022,corrigendum,Eastgate University: travel allowance,2022-02-24,,906b9822d2bec5748ff04690a80062fc1a56a26301adbd271c6cab800e87e437,eastgate-university-2-2022.txt
-sunrise-training-academy-3-2022,3/2022,corrigendum,Sunrise Training Academy: library fine,2022-03-09,,6933a796ca7a23031356a69726a4ad8a1d74ec7eede7664e73a744f442b4ed69,sunrise-training-academy-3-2022.txt
-hilltop-research-centre-4-2022,4/2022,corrigendum,Hilltop Research Centre: hostel fee,2022-04-02,,e3c3095c447c6cd39de3545b267c96c9bd06916c824b9449fd0f137fd797fb55,hilltop-research-centre-4-2022.txt
-eastgate-university-3-2022,3/2022,notice,Eastgate University: parking charge,2022-04-10,,79d70621d5b379c29906dc5e76dcbc77995b7b98d70c69d23e370d80d720c04f,eastgate-university-3-2022.txt
-sunrise-training-academy-4-2022,4/2022,notice,Sunrise Training Academy: daily allowance,2022-04-10,,631d843a77e77b2a5018c46b298d49382e8334da30b43246f0afde5424c22341,sunrise-training-academy-4-2022.txt
-hilltop-research-centre-5-2022,5/2022,notice,Hilltop Research Centre: resignation notice period,2022-04-11,,e7049c4bdae9379b9b72295f9efc704566249d7ccb8924b0bff98e9de8cff298,hilltop-research-centre-5-2022.txt
-eastgate-university-4-2022,4/2022,notice,Eastgate University: travel allowance,2022-04-15,,9cc2e8278f380991ce658e1f845d16696b14b7a5f6dcf0322b1421d306d681ae,eastgate-university-4-2022.txt
-hilltop-research-centre-6-2022,6/2022,corrigendum,Hilltop Research Centre: library fine,2022-04-24,,743997d3a6b13099feb71fad8d03bc92f1a762d3d554276e02aa90ed8697fb2d,hilltop-research-centre-6-2022.txt
-meadow-public-works-1-2022,1/2022,notice,Meadow Public Works: library fine,2022-05-06,,f5220d7d25ddf59e9318d34f921f30f143171d4cb08d5930187d44c41599a1a8,meadow-public-works-1-2022.txt
-meadow-public-works-2-2022,2/2022,notice,Meadow Public Works: minimum attendance,2022-05-10,,ac1c4334e8478d9111faddbd98c827d59533b857ab8ece0f3af21a996abee6b1,meadow-public-works-2-2022.txt
-sunrise-training-academy-5-2022,5/2022,notice,Sunrise Training Academy: late registration fee,2022-05-27,,e80f85e1468218a2cd46469ddf918c6d3878d8a2f5f2bf052f35ab18725e1c53,sunrise-training-academy-5-2022.txt
-riverside-polytechnic-3-2022,3/2022,notice,Riverside Polytechnic: travel allowance,2022-05-29,,9f7291bf218c2a4ed571ffd63f7f0cfaedd64d2db93a575c76c4982c8b4d6f5f,riverside-polytechnic-3-2022.txt
-sunrise-training-academy-6-2022,6/2022,corrigendum,Sunrise Training Academy: minimum attendance,2022-06-15,,a98627a5ab2b92341a6e4df77544e4531487e6ad8b91dd48582eb98719a67aa5,sunrise-training-academy-6-2022.txt
-sunrise-training-academy-7-2022,7/2022,notice,Sunrise Training Academy: resignation notice period,2022-06-21,,eb49f066dadc77d023486918b9b308d58b2fde5417e7c16e534133e14345ffaf,sunrise-training-academy-7-2022.txt
-riverside-polytechnic-4-2022,4/2022,notice,Riverside Polytechnic: late registration fee,2022-06-24,,7ea77b36465e8d5d4db518c320a634f7c242ca7d13c8736c0b085c386ffcd95a,riverside-polytechnic-4-2022.txt
-sunrise-training-academy-8-2022,8/2022,notice,Sunrise Training Academy: library fine,2022-06-25,,6b804fdb90b6f86e9599719ae64218dfd6eba87ea5db3d88c0bef43d33e7a353,sunrise-training-academy-8-2022.txt
-meadow-public-works-3-2022,3/2022,notice,Meadow Public Works: library fine,2022-06-26,,50a724b91602ec6ed50955a06b7b489d8f35d959dd5d218521d86bf7450bac82,meadow-public-works-3-2022.txt
-hilltop-research-centre-7-2022,7/2022,notice,Hilltop Research Centre: daily allowance,2022-07-06,,46e274b7c9346b28b8bd8eeda15bacb1c9e6386205578ea510e771b069be4920,hilltop-research-centre-7-2022.txt
-meadow-public-works-4-2022,4/2022,notice,Meadow Public Works: parking charge,2022-07-14,,1c21f442d497b7f536dce84f54370857dd5964bdd319d6d2888048d1988752aa,meadow-public-works-4-2022.txt
-hilltop-research-centre-8-2022,8/2022,notice,Hilltop Research Centre: resignation notice period,2022-07-21,,574146321dc3b00e47f06ccf4deadf7459abae07e36c22b9cea57aacde9581df,hilltop-research-centre-8-2022.txt
-riverside-polytechnic-5-2022,5/2022,notice,Riverside Polytechnic: hostel fee,2022-07-27,,b47db476f619464e2ae8fc2410bed984b8dda8c466dd92089149f094b7775aa8,riverside-polytechnic-5-2022.txt
-riverside-polytechnic-6-2022,6/2022,notice,Riverside Polytechnic: library fine,2022-07-28,,bbb329c8a9da21d1c7de6edfbb4ded79ecf1aeebc3535fb332a55e776b9d692f,riverside-polytechnic-6-2022.txt
-meadow-public-works-5-2022,5/2022,notice,Meadow Public Works: minimum attendance,2022-07-31,,5b8fdbee4667f950aa859d54e176f1ccd361d1ecc0f8088349971df9e948264d,meadow-public-works-5-2022.txt
-riverside-polytechnic-7-2022,7/2022,notice,Riverside Polytechnic: hostel fee,2022-09-05,,ea522337487f7fb3d6d55e03fb51c0eb7a9573e4a60a3dc1c57741788feaed0f,riverside-polytechnic-7-2022.txt
-sunrise-training-academy-9-2022,9/2022,notice,Sunrise Training Academy: minimum attendance,2022-09-13,,ad11022cc76840279f33c51245b79c9ab4dc9183f92d14c9fe672e54ca3d3c84,sunrise-training-academy-9-2022.txt
-sunrise-training-academy-10-2022,10/2022,notice,Sunrise Training Academy: hostel fee,2022-09-22,,27aee37a635ecc22822c19b4de2fd21545654a888a4808a29ae361fd1d25c12d,sunrise-training-academy-10-2022.txt
-sunrise-training-academy-11-2022,11/2022,notice,Sunrise Training Academy: travel allowance,2022-09-26,,33d45170d4d752c61974aa4cfbb2a98ced5268cd94dd215158d5b53fa64ce578,sunrise-training-academy-11-2022.txt
-sunrise-training-academy-12-2022,12/2022,notice,Sunrise Training Academy: late registration fee,2022-09-27,,0a46b73d72d6cc316e915c85a940c59cf3e9aacc5ab36db9110b7e590eb29dd2,sunrise-training-academy-12-2022.txt
-hilltop-research-centre-9-2022,9/2022,notice,Hilltop Research Centre: parking charge,2022-09-30,,b89b2b7cb789f07ff9c5f306030fc1079953eca8a086491b3f552e9893a07747,hilltop-research-centre-9-2022.txt
-meadow-public-works-6-2022,6/2022,notice,Meadow Public Works: parking charge,2022-10-09,,284998abb0add16a5716141e7acf49c5d84aa467579e66913a9c8c8b49238145,meadow-public-works-6-2022.txt
-meadow-public-works-7-2022,7/2022,notice,Meadow Public Works: library fine,2022-10-17,,15166ef07dc6ed41f2420e0b4eed2bd79d9f969467b0039178a8eab5f562c910,meadow-public-works-7-2022.txt
-meadow-public-works-8-2022,8/2022,notice,Meadow Public Works: minimum attendance,2022-10-29,,b3083752e3e7b7b9c7fdeb5e7ee5db1db7d4519c66b0ae6990df3ab6e729c1f4,meadow-public-works-8-2022.txt
-riverside-polytechnic-8-2022,8/2022,notice,Riverside Polytechnic: hostel fee,2022-11-02,,9432da4fdde3bdc7a152d8212cf0f0d4bb709c72f6a2780153c50a380432c32e,riverside-polytechnic-8-2022.txt
-hilltop-research-centre-10-2022,10/2022,corrigendum,Hilltop Research Centre: resignation notice period,2022-11-06,,17c02ef12b9ec36b3157994d6b724ac8856627c3dc078f282f40979ea23a74e4,hilltop-research-centre-10-2022.txt
-sunrise-training-academy-13-2022,13/2022,notice,Sunrise Training Academy: resignation notice period,2022-11-07,,f506105463f7bd1c42e3f48676ec3dabcdc821785ff3128a3d039eadd0b2adbd,sunrise-training-academy-13-2022.txt
-sunrise-training-academy-14-2022,14/2022,notice,Sunrise Training Academy: minimum attendance,2022-11-11,,f6f7b0ac3874cfe0de860ee010c0f61f26030fd6fcbd85dce22660e1b14ae0cd,sunrise-training-academy-14-2022.txt
-meadow-public-works-9-2022,9/2022,notice,Meadow Public Works: late registration fee,2022-11-13,,bc26f5e695e8cc51308e2850a43ee202e416d3ed11b35e1302f617ee76dcf8ba,meadow-public-works-9-2022.txt
-riverside-polytechnic-9-2022,9/2022,corrigendum,Riverside Polytechnic: library fine,2022-11-20,,0fc20f92b70b465e807b6c2932e9a7654e5384359ad3b90785f6ec6b5e63837d,riverside-polytechnic-9-2022.txt
-riverside-polytechnic-10-2022,10/2022,notice,Riverside Polytechnic: late registration fee,2022-11-21,,1b41c6756d759526c69b1337d0c2d90c196e919c55d7ea0e8e6260909c1ba791,riverside-polytechnic-10-2022.txt
-hilltop-research-centre-11-2022,11/2022,notice,Hilltop Research Centre: daily allowance,2022-11-28,,179515f0885558a4d60aab63511548de32846dd8c99854918300c67148c65478,hilltop-research-centre-11-2022.txt
-sunrise-training-academy-15-2022,15/2022,notice,Sunrise Training Academy: late registration fee,2022-12-05,,f5d6f2b9c9f3162e9699a33790b3356ba43d6f2ec0e88654220814a07fd1bd9b,sunrise-training-academy-15-2022.txt
-eastgate-university-5-2022,5/2022,notice,Eastgate University: resignation notice period,2022-12-23,,e20ded03d7adc447b40d4aa8a7187d54b06685074c95743c3702f6899f94e09e,eastgate-university-5-2022.txt
-meadow-public-works-10-2022,10/2022,notice,Meadow Public Works: minimum attendance,2022-12-24,,86f7f2e3667d394209ae83d0bd1377ae0d9bde9bcba1d59489bcd5a7cdf7ba63,meadow-public-works-10-2022.txt
-meadow-public-works-1-2023,1/2023,notice,Meadow Public Works: parking charge,2023-01-01,,1ac50d626773c4b7ab0a72295515d8752c0c0e513efe0c0fa3bf8da4d18ed44c,meadow-public-works-1-2023.txt
-hilltop-research-centre-1-2023,1/2023,notice,Hilltop Research Centre: parking charge,2023-01-02,,2f76f6557097244e3b55d75dfd1c0e2014028e0307406e3cace4426b4d5a699d,hilltop-research-centre-1-2023.txt
-meadow-public-works-2-2023,2/2023,notice,Meadow Public Works: library fine,2023-01-14,,aa1b30ef62e7a7b0c685c276be3b271ef3c8dd58611e60fecd5e176d82728cef,meadow-public-works-2-2023.txt
-hilltop-research-centre-2-2023,2/2023,notice,Hilltop Research Centre: daily allowance,2023-01-24,,3e6f74588ffbdb8e9178023df40428d0f9ff928e1c499677ee6b77cde0cccc83,hilltop-research-centre-2-2023.txt
-eastgate-university-1-2023,1/2023,notice,Eastgate University: resignation notice period,2023-02-06,,c3b821619a91fecea65354b68f5f3be824e6374e9a3c37437f7eab8bc4b60115,eastgate-university-1-2023.txt
-sunrise-training-academy-1-2023,1/2023,notice,Sunrise Training Academy: travel allowance,2023-02-06,,86974f2f73143459fb71709b81622dcf75d99dca05c359596071ce98cf92ec3a,sunrise-training-academy-1-2023.txt
-hilltop-research-centre-3-2023,3/2023,notice,Hilltop Research Centre: parking charge,2023-02-16,,1c119ae4655cbf1c554a4fec3ba3ec477e2ad4e23da24dcbbb2e93e7ac33a40b,hilltop-research-centre-3-2023.txt
-sunrise-training-academy-2-2023,2/2023,notice,Sunrise Training Academy: hostel fee,2023-02-18,,eba5da18fd4ac120526f07dd79613729b1b684046986bdad6a7357e7e15d3218,sunrise-training-academy-2-2023.txt
-riverside-polytechnic-1-2023,1/2023,notice,Riverside Polytechnic: late registration fee,2023-02-23,,d80eaf1d9fd946cc3c10cf029466236f4888c7d45976cf83e7fa3e73f2ac326a,riverside-polytechnic-1-2023.txt
-hilltop-research-centre-4-2023,4/2023,notice,Hilltop Research Centre: resignation notice period,2023-03-08,,ded3d66eb893534d1d13944af53e3d4f9fb8f8c25af29d1c8891612de6216157,hilltop-research-centre-4-2023.txt
-sunrise-training-academy-3-2023,3/2023,notice,Sunrise Training Academy: resignation notice period,2023-03-13,,831cfcac0ebfb38675ff7672113e69a24a846825e3a4495a0f20da78c4a332fb,sunrise-training-academy-3-2023.txt
-hilltop-research-centre-5-2023,5/2023,notice,Hilltop Research Centre: daily allowance,2023-03-26,,d7e59e0fcb1798e17eb8bddccf9f3ea04ebe80d068212b6f3d0e1c7c7eb17ff1,hilltop-research-centre-5-2023.txt
-meadow-public-works-3-2023,3/2023,notice,Meadow Public Works: late registration fee,2023-03-26,,97c6445997bb02572cc84bec8f94485caf5f61e95d9cbc6fb8b8ef3beebcc593,meadow-public-works-3-2023.txt
-meadow-public-works-4-2023,4/2023,corrigendum,Meadow Public Works: parking charge,2023-04-02,,26b809125c9b992f4713aa9cb377c4ac3308abea48c648546f2bc0d4c92ce784,meadow-public-works-4-2023.txt
-riverside-polytechnic-2-2023,2/2023,notice,Riverside Polytechnic: hostel fee,2023-04-11,,3200c6093c8643a094c4d79faf09f9a399e5c7c4719c48bf00825958f2120ce0,riverside-polytechnic-2-2023.txt
-meadow-public-works-5-2023,5/2023,corrigendum,Meadow Public Works: minimum attendance,2023-04-18,,c39e72735a4b2e03e35b6066a9013d2cec8fe3ac0130ccf8b0a57e3507803cde,meadow-public-works-5-2023.txt
-sunrise-training-academy-4-2023,4/2023,notice,Sunrise Training Academy: late registration fee,2023-04-24,,c4a614c8b5bc4ffb5b2a963c2fc1a1ab8bfcf45fb62aa9e633cf89be24bd552f,sunrise-training-academy-4-2023.txt
-sunrise-training-academy-5-2023,5/2023,notice,Sunrise Training Academy: travel allowance,2023-04-27,,4f5df7c582d16de404d6380e7a0edca01309adcb8e4481a38517c27c338b1c97,sunrise-training-academy-5-2023.txt
-eastgate-university-2-2023,2/2023,notice,Eastgate University: resignation notice period,2023-04-29,,c05d6d3ce0261b2cdbbe9f00f0dff431caf1b386d1b80396d97f0fd8aa3cc1e4,eastgate-university-2-2023.txt
-riverside-polytechnic-3-2023,3/2023,notice,Riverside Polytechnic: late registration fee,2023-05-17,,22cce4ccb1852a9393fb1dc2c934aa4dda252efa72d30ce447528a9e40b1de6e,riverside-polytechnic-3-2023.txt
-hilltop-research-centre-6-2023,6/2023,notice,Hilltop Research Centre: daily allowance,2023-05-20,,f45dd46d3887ce1e9ab1dc9b277fce206c817fd0182275b4df67ec763e6234e1,hilltop-research-centre-6-2023.txt
-riverside-polytechnic-4-2023,4/2023,corrigendum,Riverside Polytechnic: hostel fee,2023-05-22,,ae26a9debf633ea5d68384137e68794588311d21ead2f00d450bf6596cc397b0,riverside-polytechnic-4-2023.txt
-hilltop-research-centre-7-2023,7/2023,notice,Hilltop Research Centre: parking charge,2023-05-23,,3351c48135882ac4431fbb22b859f7b72b843999e953159ff81c29279d3cd983,hilltop-research-centre-7-2023.txt
-meadow-public-works-6-2023,6/2023,notice,Meadow Public Works: late registration fee,2023-06-05,,a7037052fdeca3e372122f319f4a19eed7899f10e6b029413508e2b012e7a208,meadow-public-works-6-2023.txt
-meadow-public-works-7-2023,7/2023,notice,Meadow Public Works: library fine,2023-06-13,,e69183776fc61bff8ba6bb72bfcf61b6bd9dc2df9d14264d0430114082b43515,meadow-public-works-7-2023.txt
-sunrise-training-academy-6-2023,6/2023,notice,Sunrise Training Academy: hostel fee,2023-06-27,,1728327984aea06754ff2bec9c7a2654cb9a21ca5ef35c00e889000177b03887,sunrise-training-academy-6-2023.txt
-meadow-public-works-8-2023,8/2023,notice,Meadow Public Works: minimum attendance,2023-06-28,,a56afc5cb60699d47e22157b78fedad6b5e72e4ced50571fc24f82dda03d2ce2,meadow-public-works-8-2023.txt
-eastgate-university-3-2023,3/2023,notice,Eastgate University: resignation notice period,2023-06-30,,8abf3b829c593027fe42a83e4bff15139e58708e26f0b90215b9a35e0654c022,eastgate-university-3-2023.txt
-sunrise-training-academy-7-2023,7/2023,corrigendum,Sunrise Training Academy: late registration fee,2023-06-30,,f520bf4fa7885d46ef6d4c326bc0160fc0467d7ec11912c038583eb6a15ab021,sunrise-training-academy-7-2023.txt
-sunrise-training-academy-8-2023,8/2023,corrigendum,Sunrise Training Academy: travel allowance,2023-07-16,,b1b2de52242147aa6907a078735aad08ac798e65a045740823bbf454c722eeff,sunrise-training-academy-8-2023.txt
-eastgate-university-4-2023,4/2023,notice,Eastgate University: resignation notice period,2023-08-19,,dd1516ac9f30983753d287c26a799cf71c53f2a270cd9b5fddc9113da3f554ca,eastgate-university-4-2023.txt
-meadow-public-works-9-2023,9/2023,notice,Meadow Public Works: late registration fee,2023-08-30,,2f4dc0124638ff5f7db034c91fbcfecef099dba818c3380b1b8aea20e1b9d346,meadow-public-works-9-2023.txt
-hilltop-research-centre-8-2023,8/2023,notice,Hilltop Research Centre: daily allowance,2023-09-25,,d21130a9544d324366bf37998f782c6655ec22b0c3eea1d19f2e1f1bc6dde24b,hilltop-research-centre-8-2023.txt
-riverside-polytechnic-5-2023,5/2023,corrigendum,Riverside Polytechnic: late registration fee,2023-10-10,,5e8b6a5b5f052bbe627f71c0f7eef66cc5e0ddd980302173cdef3b91c7b7d70e,riverside-polytechnic-5-2023.txt
-sunrise-training-academy-9-2023,9/2023,notice,Sunrise Training Academy: travel allowance,2023-10-11,,0e8c1143d865ce0572ab27c200a251df9f193a4c91253c60aac96aa0d7cf8216,sunrise-training-academy-9-2023.txt
-hilltop-research-centre-9-2023,9/2023,corrigendum,Hilltop Research Centre: parking charge,2023-10-12,,78f94b5bfe91b949a280e3b5ce98287feffd9d5611f73be3ee80d9488e631f54,hilltop-research-centre-9-2023.txt
-meadow-public-works-10-2023,10/2023,notice,Meadow Public Works: late registration fee,2023-12-04,,90219fffe654809c8967acedc2bfaf020cf265472a0548ae981d263ce010d935,meadow-public-works-10-2023.txt
-riverside-polytechnic-6-2023,6/2023,notice,Riverside Polytechnic: late registration fee,2023-12-04,,342f3cad0cb9c845b72f1290d22f604c1fe627d3a40ec0b496a72083e33a5ead,riverside-polytechnic-6-2023.txt
-sunrise-training-academy-1-2024,1/2024,notice,Sunrise Training Academy: travel allowance,2024-02-25,,84579c403ff9a2e1f2708e00006fff8e0844adbb2eed6d22bff214ec6ec717be,sunrise-training-academy-1-2024.txt
+meadow-public-works-1-2019,1/2019,notice,Meadow Public Works: library fine,2019-01-17,,fc70962bd236c9a9bc2a0eb930c0c769fcc4fe4bbabe6daeea464694d85ea443,meadow-public-works-1-2019.txt
+eastgate-university-1-2019,1/2019,notice,Eastgate University: library fine,2019-01-31,,30682ac8b9e45d2d7bfc0e6bfe7df86a1ced7cec28836adf216041556bf0d872,eastgate-university-1-2019.txt
+eastgate-university-2-2019,2/2019,notice,Eastgate University: library fine,2019-03-29,,4d2380265eaa1549d67ccdf5d4e46d3557405d524f169032fc58f6173a5f5dc7,eastgate-university-2-2019.txt
+riverside-polytechnic-1-2019,1/2019,notice,Riverside Polytechnic: parking charge,2019-06-09,,544850fa8589552e014551672b0c4b44d7947838919623c83179e2aa0e974f5f,riverside-polytechnic-1-2019.txt
+eastgate-university-3-2019,3/2019,notice,Eastgate University: library fine,2019-06-12,,00dbbbdf839527eb79c6315c821460c74cf1275bc47b391d3c6fe04b9571f7bc,eastgate-university-3-2019.txt
+meadow-public-works-2-2019,2/2019,notice,Meadow Public Works: library fine,2019-06-12,,2a22d9f171932d30bbc3739863b305f7ca9ff00c397d2d489f4a40bd1d33ce20,meadow-public-works-2-2019.txt
+sunrise-training-academy-1-2019,1/2019,notice,Sunrise Training Academy: resignation notice period,2019-08-16,,38735ef8ec0b1c2aa4930bea339a8c9269c2ee52616fb5ea6b0dff8b2144f4c7,sunrise-training-academy-1-2019.txt
+hilltop-research-centre-1-2019,1/2019,notice,Hilltop Research Centre: resignation notice period,2019-09-06,,af3ab06a909b4a9331012d09fb8788bb681b0cfe5a0ae3ed8d07ee4a4cabae3e,hilltop-research-centre-1-2019.txt
+eastgate-university-4-2019,4/2019,notice,Eastgate University: library fine,2019-09-15,,056d7fdceacd8c62fa011e95779ec6fabbda2ee53594eee7652b09db7515be80,eastgate-university-4-2019.txt
+meadow-public-works-3-2019,3/2019,notice,Meadow Public Works: library fine,2019-10-02,,f163913af6369f007c3e0a2acedb9e50efea1cafe6ff6de8b3ca9bd366cd9017,meadow-public-works-3-2019.txt
+riverside-polytechnic-2-2019,2/2019,notice,Riverside Polytechnic: parking charge,2019-10-11,,f7113c121762c3911238ef3fb3a778e4b41fd2eae03cff231e34cea43b436707,riverside-polytechnic-2-2019.txt
+hilltop-research-centre-2-2019,2/2019,notice,Hilltop Research Centre: resignation notice period,2019-10-31,,fd5b01340dbe744023707bba5336e74ce45590e7993d2d0f2ba25c973968fc98,hilltop-research-centre-2-2019.txt
+hilltop-research-centre-3-2019,3/2019,notice,Hilltop Research Centre: daily allowance,2019-12-23,,14e1955224d81d4f53561363fd5a25cbe904519587940fd9c0cf8080d691cae0,hilltop-research-centre-3-2019.txt
+riverside-polytechnic-1-2020,1/2020,notice,Riverside Polytechnic: parking charge,2020-01-14,,7f451fa60d63ec357808983dd362b910f5e4f774675110dab3c4469d4a49d68d,riverside-polytechnic-1-2020.txt
+sunrise-training-academy-1-2020,1/2020,notice,Sunrise Training Academy: resignation notice period,2020-01-14,,db7c748053474201f957bdd6a2e84ca0928039a2ec50dd302b28d6c474f319a9,sunrise-training-academy-1-2020.txt
+sunrise-training-academy-2-2020,2/2020,notice,Sunrise Training Academy: travel allowance,2020-01-15,,372dfa75712af2d011bc2ce173883cf5138366a32d84fdbf8fb87c221d88636e,sunrise-training-academy-2-2020.txt
+eastgate-university-1-2020,1/2020,notice,Eastgate University: parking charge,2020-01-21,,979ce69cce6d09a631e428b155db2a5cc7cb4108d311ee6e18fd7552d4ad09b9,eastgate-university-1-2020.txt
+meadow-public-works-1-2020,1/2020,notice,Meadow Public Works: library fine,2020-02-03,,d9f832cd22d96f694cf328ec54a706fcea57d5ce97cc321ae4b604ee038e2b6b,meadow-public-works-1-2020.txt
+riverside-polytechnic-2-2020,2/2020,notice,Riverside Polytechnic: late registration fee,2020-02-04,,7238f3347e4b7fde6e8c8357cbff3afdd3a3e8e43d48329e5fb52099e0057c90,riverside-polytechnic-2-2020.txt
+hilltop-research-centre-1-2020,1/2020,notice,Hilltop Research Centre: resignation notice period,2020-02-13,,9e590362ea466b08ccfd4f41d973593c72d4f7c0826a89f51298c51b75531a80,hilltop-research-centre-1-2020.txt
+eastgate-university-2-2020,2/2020,notice,Eastgate University: library fine,2020-02-21,,b6342cc8cdd9d66a91b75bfc516cea9a5c2c61799cfaa50bf527d687021e457f,eastgate-university-2-2020.txt
+sunrise-training-academy-3-2020,3/2020,notice,Sunrise Training Academy: hostel fee,2020-03-03,,44ac753c4c863bd7a4e7cdea7d88b9e73bceaf3f0a09b4a2018fd2a65feb4cf3,sunrise-training-academy-3-2020.txt
+hilltop-research-centre-2-2020,2/2020,notice,Hilltop Research Centre: late registration fee,2020-03-05,,ca7c6ef7807af3f730f8c9c3e6b3e42c88cdc6b1cbe365fb7a9e6036501fb2bd,hilltop-research-centre-2-2020.txt
+riverside-polytechnic-3-2020,3/2020,corrigendum,Riverside Polytechnic: parking charge,2020-04-02,,96a2a025bd87317da778f9df368064bca9860a166a038401c1a094926c7d9009,riverside-polytechnic-3-2020.txt
+meadow-public-works-2-2020,2/2020,notice,Meadow Public Works: library fine,2020-04-05,,0b73fbd5a68292568f5961fc71d785a89482f8260dcd64f4019c17838b6b9331,meadow-public-works-2-2020.txt
+hilltop-research-centre-3-2020,3/2020,notice,Hilltop Research Centre: daily allowance,2020-04-12,,96225ee1b27c0f9aa1d36b918d23d40c194dced5740d523e4f8351000e4a10ea,hilltop-research-centre-3-2020.txt
+hilltop-research-centre-4-2020,4/2020,notice,Hilltop Research Centre: late registration fee,2020-04-20,,b15b8ad42e1d61525753a5c280b200b834ec7db725ae85d6fc2ac3df43c559b4,hilltop-research-centre-4-2020.txt
+meadow-public-works-3-2020,3/2020,notice,Meadow Public Works: minimum attendance,2020-04-21,,3078146f8515e6eeecd9f9c5c5e6c981aab44585b24b5620bc3cade79a7957fe,meadow-public-works-3-2020.txt
+sunrise-training-academy-4-2020,4/2020,notice,Sunrise Training Academy: resignation notice period,2020-04-25,,b63abc36ccb5d2b3f4a5f669f348eb01b719a98a3bd1dbc44cbe17fa4066366e,sunrise-training-academy-4-2020.txt
+sunrise-training-academy-5-2020,5/2020,notice,Sunrise Training Academy: hostel fee,2020-04-26,,ab953f260b482363f81d209aff1226ffff5960f0d32700a696061f28ba627934,sunrise-training-academy-5-2020.txt
+riverside-polytechnic-4-2020,4/2020,notice,Riverside Polytechnic: late registration fee,2020-05-05,,846db056ba1163fedc9f627695eb44e2bdb9dd28f770b8bef4e83ef800db2d7d,riverside-polytechnic-4-2020.txt
+sunrise-training-academy-6-2020,6/2020,notice,Sunrise Training Academy: travel allowance,2020-05-10,,a51d48e9cd74d1bb4a683849b76cb34ff17623de16b2579765629019e7f2d6fb,sunrise-training-academy-6-2020.txt
+eastgate-university-3-2020,3/2020,notice,Eastgate University: parking charge,2020-05-16,,c6d8656e6a1b9ee2f0edd157777a13c8e83a83e94f8c978368b51f84e414b43e,eastgate-university-3-2020.txt
+sunrise-training-academy-7-2020,7/2020,notice,Sunrise Training Academy: library fine,2020-05-19,,74c906198c7dfdf2be820ff2277e9451fb49065258a76b0b5d7805b058733b6f,sunrise-training-academy-7-2020.txt
+hilltop-research-centre-5-2020,5/2020,notice,Hilltop Research Centre: daily allowance,2020-06-11,,ee1dab89fd1afb356057a1e2ebd35d6e38bbe70941089b6b96bfb047a0c3a729,hilltop-research-centre-5-2020.txt
+eastgate-university-4-2020,4/2020,notice,Eastgate University: daily allowance,2020-06-24,,186abe21a18106c6b7053987986c6de15fbd4b24d8f099fe2445b999cae1474a,eastgate-university-4-2020.txt
+hilltop-research-centre-6-2020,6/2020,notice,Hilltop Research Centre: resignation notice period,2020-07-13,,168063449a573e15dd1d1d1b038dbc27566d0b6b08110305d4744f40efefd1a8,hilltop-research-centre-6-2020.txt
+meadow-public-works-4-2020,4/2020,notice,Meadow Public Works: minimum attendance,2020-07-15,,daa831b2940415903adf2e4c7c2e9011cf8f1543e2e39d87ea8f1a9e979186f5,meadow-public-works-4-2020.txt
+sunrise-training-academy-8-2020,8/2020,notice,Sunrise Training Academy: library fine,2020-07-18,,645ed6ff48b87e0a015f5191ee6e158f668ca2410f6458b44ed2a55569d5bae2,sunrise-training-academy-8-2020.txt
+hilltop-research-centre-7-2020,7/2020,notice,Hilltop Research Centre: daily allowance,2020-08-08,,63812fac56e99624b49b9a824d503d0c690ae7a914bf9e2bae0343cc2ddfbd26,hilltop-research-centre-7-2020.txt
+eastgate-university-5-2020,5/2020,notice,Eastgate University: daily allowance,2020-08-13,,0f1bf048c9d353031bdca299d45cce328eacc8cfac8882bad2ee577c94023566,eastgate-university-5-2020.txt
+riverside-polytechnic-5-2020,5/2020,notice,Riverside Polytechnic: parking charge,2020-08-20,,93ddae60e2397a87c8ab0857bd4635efd0bb15afbdff6ae45631891ba2f5fcac,riverside-polytechnic-5-2020.txt
+meadow-public-works-5-2020,5/2020,corrigendum,Meadow Public Works: library fine,2020-08-29,,edbd27d46be2a7fe4e72c6696f1b9ecf0ac48240a569cd0ca7f2519f38b246e2,meadow-public-works-5-2020.txt
+meadow-public-works-6-2020,6/2020,notice,Meadow Public Works: minimum attendance,2020-08-30,,71ded115774b35331e6f1405a11e62d118b01dab8b63db5978150f9007f5dea8,meadow-public-works-6-2020.txt
+hilltop-research-centre-8-2020,8/2020,notice,Hilltop Research Centre: late registration fee,2020-09-06,,7449dc83b5b14356f24d44fabdffee0f8efdcc77a37395bacd32276ec3712380,hilltop-research-centre-8-2020.txt
+sunrise-training-academy-9-2020,9/2020,notice,Sunrise Training Academy: resignation notice period,2020-09-29,,e70b1810c0264ac1437d8c34ed48b1877531f1ee37c3cd8e32ebe29277c13076,sunrise-training-academy-9-2020.txt
+sunrise-training-academy-10-2020,10/2020,notice,Sunrise Training Academy: travel allowance,2020-09-30,,d8188d5fdde2fc577cb219ef4a236edcfbe246052032a9bba61828b8d4fa7b92,sunrise-training-academy-10-2020.txt
+sunrise-training-academy-11-2020,11/2020,notice,Sunrise Training Academy: hostel fee,2020-10-02,,f372b0b6ecf7fbd62cb734f2cfbdc3377a41f55e4606eb0c89af5f5b75d1eb5e,sunrise-training-academy-11-2020.txt
+riverside-polytechnic-6-2020,6/2020,notice,Riverside Polytechnic: late registration fee,2020-10-03,,8e989b2947920cfd5b4360e2ca02d848b738c16ee450d13e9299f9e457ce17de,riverside-polytechnic-6-2020.txt
+meadow-public-works-7-2020,7/2020,notice,Meadow Public Works: library fine,2020-10-13,,ea85b434a22cad1da6f98278a4c6e0c915bc77210e863e34c02467853cabb802,meadow-public-works-7-2020.txt
+eastgate-university-6-2020,6/2020,notice,Eastgate University: parking charge,2020-10-16,,f662a79cd67fbaff2b602163bd164eb876c64490edbe03e7bcfc530f8ca46e26,eastgate-university-6-2020.txt
+eastgate-university-7-2020,7/2020,notice,Eastgate University: daily allowance,2020-10-21,,b0db0ac467c780bea72c4e87998a180a417a0b10b2cfdd168e62afe2ffcddfe4,eastgate-university-7-2020.txt
+meadow-public-works-8-2020,8/2020,notice,Meadow Public Works: minimum attendance,2020-10-23,,888959709c04c4941ed78993893c51fc412215e8fdb91de226022ff44cbdef28,meadow-public-works-8-2020.txt
+hilltop-research-centre-9-2020,9/2020,notice,Hilltop Research Centre: resignation notice period,2020-11-07,,025ba35bca7b75876035f0592b770b2d5ad71311186e74b996556cd41183e701,hilltop-research-centre-9-2020.txt
+sunrise-training-academy-12-2020,12/2020,notice,Sunrise Training Academy: travel allowance,2020-11-11,,0aca7e8a66910db411be126e5913f6e68d862f14655702d0ca1770876a830e2d,sunrise-training-academy-12-2020.txt
+riverside-polytechnic-7-2020,7/2020,corrigendum,Riverside Polytechnic: parking charge,2020-12-02,,b445dc3cb8b850e075b2837ce46689763dfd6f751bdc524dd53a889089a7579b,riverside-polytechnic-7-2020.txt
+sunrise-training-academy-13-2020,13/2020,notice,Sunrise Training Academy: late registration fee,2020-12-08,,4647a28ec0d7ad34069f3f0b63dbe58dff75bfb9df2a832513cfa99179ad54b4,sunrise-training-academy-13-2020.txt
+sunrise-training-academy-14-2020,14/2020,notice,Sunrise Training Academy: library fine,2020-12-16,,58261dc8c0974ae9ef63d0a393d41f8ba552d6ee01acd27c9844db5ca2a9cb4f,sunrise-training-academy-14-2020.txt
+riverside-polytechnic-8-2020,8/2020,notice,Riverside Polytechnic: late registration fee,2020-12-22,,dc393bd4076bd350a856d5cfdf13d24e81dcbee966a5b4569018a98c2eeeae45,riverside-polytechnic-8-2020.txt
+meadow-public-works-9-2020,9/2020,corrigendum,Meadow Public Works: minimum attendance,2020-12-24,,59b98edef5789e484126419dc16d5d1fbe008da68fbf6e259196b7114118e17e,meadow-public-works-9-2020.txt
+hilltop-research-centre-1-2021,1/2021,notice,Hilltop Research Centre: late registration fee,2021-01-02,,e60300498cd1c5e270edf9fcdd53300afe8d1acc33acf82c011147ae278a7bb8,hilltop-research-centre-1-2021.txt
+hilltop-research-centre-2-2021,2/2021,notice,Hilltop Research Centre: daily allowance,2021-01-02,,d51d6e01324e3e62293e9734455a7114b71b3cf4ac46d1b776da413f9c6678a2,hilltop-research-centre-2-2021.txt
+eastgate-university-1-2021,1/2021,notice,Eastgate University: parking charge,2021-01-13,,f9ac7f1df855f88db4dc76d9d94e4e01f2b40e2d0fda039b26dea0b957fc046d,eastgate-university-1-2021.txt
+sunrise-training-academy-1-2021,1/2021,notice,Sunrise Training Academy: travel allowance,2021-01-13,,65e16dfc62a20b1c3e49fb11cb45f527e4b054b86ac0eb7a6a77a6f8d8b172e3,sunrise-training-academy-1-2021.txt
+sunrise-training-academy-2-2021,2/2021,notice,Sunrise Training Academy: hostel fee,2021-01-14,,f85ad1046589e899e06e082380d659f6cdf5922cc7d7ba9573deac9aa13005c5,sunrise-training-academy-2-2021.txt
+hilltop-research-centre-3-2021,3/2021,notice,Hilltop Research Centre: resignation notice period,2021-01-15,,f7a23550ba83684e6a1e6bea290e1e8141da46a0e8b11943782544710ec24c96,hilltop-research-centre-3-2021.txt
+sunrise-training-academy-3-2021,3/2021,notice,Sunrise Training Academy: resignation notice period,2021-01-18,,eb32539ec2d328c43cdec5d7ec381dfe09c9d2519351e923e4997c087ad56b2d,sunrise-training-academy-3-2021.txt
+hilltop-research-centre-4-2021,4/2021,notice,Hilltop Research Centre: parking charge,2021-01-25,,d9ddefa626f88271c47d87af6dfc44565788c4039009902c329582e57eb0139b,hilltop-research-centre-4-2021.txt
+sunrise-training-academy-4-2021,4/2021,notice,Sunrise Training Academy: late registration fee,2021-01-25,,f7d93390dad1fbe6641e5c94d74876c9e16af41a8d488f21332f0194c3da053b,sunrise-training-academy-4-2021.txt
+meadow-public-works-1-2021,1/2021,notice,Meadow Public Works: parking charge,2021-01-31,,4fb738279dec047f9fbaa5708d64d28549af38b60e366557695b520a8ce8dec3,meadow-public-works-1-2021.txt
+meadow-public-works-2-2021,2/2021,corrigendum,Meadow Public Works: minimum attendance,2021-02-10,,626ed6d4e516d53885afad836933795d53e2460a309c275d3f57704792dedfea,meadow-public-works-2-2021.txt
+riverside-polytechnic-1-2021,1/2021,notice,Riverside Polytechnic: resignation notice period,2021-02-13,,5d0fb0d86f0f689bc6e1c3e0833518c0e61a0db8cf63b4146ed1e50d8aebcf13,riverside-polytechnic-1-2021.txt
+sunrise-training-academy-5-2021,5/2021,notice,Sunrise Training Academy: library fine,2021-02-18,,01ee0caf400429f96910bdc4c04c9890e1a72896308c795286f9e7b62c31ed64,sunrise-training-academy-5-2021.txt
+riverside-polytechnic-2-2021,2/2021,notice,Riverside Polytechnic: minimum attendance,2021-02-19,,bf9332190eeb2645ced8b84c8d353a61384a2c2fdf880f818796d1d2562c8dfb,riverside-polytechnic-2-2021.txt
+eastgate-university-2-2021,2/2021,corrigendum,Eastgate University: daily allowance,2021-02-22,,2f008e5d4c25002792f1b139e695d94ff08d9864497782503ffa0424e52fdb2e,eastgate-university-2-2021.txt
+eastgate-university-3-2021,3/2021,notice,Eastgate University: minimum attendance,2021-02-28,,9bd8ddbb47a28bd699dcb94e62d48558c93fc124601681bb38381b2ee196c922,eastgate-university-3-2021.txt
+sunrise-training-academy-6-2021,6/2021,notice,Sunrise Training Academy: hostel fee,2021-03-11,,7be7768c86c0d5cc1c220e96306a07c1fd56419cac6a8546b6137e41705bb75f,sunrise-training-academy-6-2021.txt
+sunrise-training-academy-7-2021,7/2021,notice,Sunrise Training Academy: resignation notice period,2021-03-13,,c38c42c71666bb1dd9068c3b67775fd563e02f7d8edee31c307c4e089980f19a,sunrise-training-academy-7-2021.txt
+hilltop-research-centre-5-2021,5/2021,notice,Hilltop Research Centre: library fine,2021-03-19,,cdb2d7fa251767d68556a25ffa7070b5ad718125ed75971bec839718ae8e9b7e,hilltop-research-centre-5-2021.txt
+sunrise-training-academy-8-2021,8/2021,notice,Sunrise Training Academy: travel allowance,2021-03-30,,804e8b970b8ee911c0d6b99a6f3a7d34a3281e8ee5fefc081388034e21df8e19,sunrise-training-academy-8-2021.txt
+riverside-polytechnic-3-2021,3/2021,notice,Riverside Polytechnic: resignation notice period,2021-04-01,,eb03415bce3131de615838486c2aaf21d3079a5697fb2e501f968be3073a2d3e,riverside-polytechnic-3-2021.txt
+riverside-polytechnic-4-2021,4/2021,notice,Riverside Polytechnic: late registration fee,2021-04-06,,677f769addc8e8dab62fceb8857ba4d38321bd1d723d8e562ed528af32c86001,riverside-polytechnic-4-2021.txt
+hilltop-research-centre-6-2021,6/2021,notice,Hilltop Research Centre: hostel fee,2021-04-15,,e5c020a235aedde2721187d45f2c43f287abd48305ad7c2b58a344df5f9c249d,hilltop-research-centre-6-2021.txt
+meadow-public-works-3-2021,3/2021,notice,Meadow Public Works: parking charge,2021-04-25,,038e6d996097e04a3da06d78dd0678ce7c150eb78d04d63cd4a427f557dae595,meadow-public-works-3-2021.txt
+eastgate-university-4-2021,4/2021,notice,Eastgate University: parking charge,2021-04-26,,60c09726a0c7264e67a117173bc28c096573f4a6daeb13e8e9c05657002d1d99,eastgate-university-4-2021.txt
+hilltop-research-centre-7-2021,7/2021,notice,Hilltop Research Centre: resignation notice period,2021-04-26,,f2579f2dff89233010cc997176c889d274257c24c359afd5940f86a16e2b9e37,hilltop-research-centre-7-2021.txt
+hilltop-research-centre-8-2021,8/2021,notice,Hilltop Research Centre: library fine,2021-05-04,,0bf8eb66951bea42fd8a5285b756a5f513fbf62314f913d086f8b6669ca6c3da,hilltop-research-centre-8-2021.txt
+hilltop-research-centre-9-2021,9/2021,notice,Hilltop Research Centre: late registration fee,2021-05-08,,8efff72bdc1943cb0ae395decc1865a87a0a9d7fdbda7851a65e23fc00e0d512,hilltop-research-centre-9-2021.txt
+eastgate-university-5-2021,5/2021,notice,Eastgate University: daily allowance,2021-05-12,,c9dfd125f8c6c2c4d3705c4c934c39f6d12d4ae449cf8c1288c6638cb224fbc6,eastgate-university-5-2021.txt
+sunrise-training-academy-9-2021,9/2021,notice,Sunrise Training Academy: late registration fee,2021-05-17,,770917f642b2f1a318ca787821079c66d3485c40fc6d31d307c0437a33a16453,sunrise-training-academy-9-2021.txt
+hilltop-research-centre-10-2021,10/2021,corrigendum,Hilltop Research Centre: daily allowance,2021-05-18,,492359475d229f6bf0399c8846fbeed92b8741f9983fbd5cb281e0960d0f92fe,hilltop-research-centre-10-2021.txt
+riverside-polytechnic-5-2021,5/2021,notice,Riverside Polytechnic: resignation notice period,2021-05-24,,e4e63d7c95a5ee340f5841dd69006c50a72bd505ec8418422cf0dd09549eeb97,riverside-polytechnic-5-2021.txt
+hilltop-research-centre-11-2021,11/2021,notice,Hilltop Research Centre: hostel fee,2021-06-01,,9c0e58a124ce830de7bbaecf54b48c53b56d4314fae9a1290ad747abb08528ce,hilltop-research-centre-11-2021.txt
+riverside-polytechnic-6-2021,6/2021,notice,Riverside Polytechnic: late registration fee,2021-06-06,,163c4836c30d377f48c1697ac843b46a0e96c0203b5bba4626f969053957878a,riverside-polytechnic-6-2021.txt
+sunrise-training-academy-10-2021,10/2021,corrigendum,Sunrise Training Academy: library fine,2021-06-08,,d5c3f68694f02c8ffb3b66130b36722c9e5fb6eb85415a277d8260aef9095d2c,sunrise-training-academy-10-2021.txt
+eastgate-university-6-2021,6/2021,notice,Eastgate University: minimum attendance,2021-06-09,,df85ceb22706a4d7f8c56b30954fda291fff51939ecd7a2da44438fe83301a7d,eastgate-university-6-2021.txt
+riverside-polytechnic-7-2021,7/2021,notice,Riverside Polytechnic: minimum attendance,2021-06-11,,6402ddad936a4fd943cf32a4aa7d94569453ae39ebef6e62be7f54f0def548c6,riverside-polytechnic-7-2021.txt
+sunrise-training-academy-11-2021,11/2021,corrigendum,Sunrise Training Academy: hostel fee,2021-06-11,,f516749c8c6ba5204569cfa9555e5dc4084eb5a86442a6d28a1671d38492d492,sunrise-training-academy-11-2021.txt
+eastgate-university-7-2021,7/2021,notice,Eastgate University: daily allowance,2021-06-23,,40bf9e47a51f678d5c2d18777b8e8f45ddefdaa1f23284d7e1190a68063e175c,eastgate-university-7-2021.txt
+hilltop-research-centre-12-2021,12/2021,notice,Hilltop Research Centre: parking charge,2021-06-24,,8d04818ddf5b669b974bbccae291f89a46dfbee0b31801c1d03b84d250d99107,hilltop-research-centre-12-2021.txt
+eastgate-university-8-2021,8/2021,notice,Eastgate University: resignation notice period,2021-06-29,,8269a397a5ac9b9b9f6ebe61e443addf8be9cfcb3012b71107dbacc5978ce06f,eastgate-university-8-2021.txt
+eastgate-university-9-2021,9/2021,notice,Eastgate University: parking charge,2021-06-30,,3935b0455936b53d708ba23fba2e1a706364422104d43b7637c9ba350675237a,eastgate-university-9-2021.txt
+hilltop-research-centre-13-2021,13/2021,notice,Hilltop Research Centre: library fine,2021-07-06,,b0dcef8b3fce659d66d383ab955639c0ffe0c754fdb756b3123711c8c7aa888c,hilltop-research-centre-13-2021.txt
+sunrise-training-academy-12-2021,12/2021,notice,Sunrise Training Academy: minimum attendance,2021-07-18,,477f7be28b04a3f296e08d658b7c39b1583c3cdd6d77f7bde7e14eb3631dd73c,sunrise-training-academy-12-2021.txt
+sunrise-training-academy-13-2021,13/2021,corrigendum,Sunrise Training Academy: travel allowance,2021-07-18,,3932fc2d133e681977385c92f03a79bc5e59d294776a0384b418d034538e718d,sunrise-training-academy-13-2021.txt
+meadow-public-works-4-2021,4/2021,notice,Meadow Public Works: parking charge,2021-07-24,,6bb17baa628b6468038ba3ad6a6c3a5cb4a7f552f8af4f83e8291f4d457f982b,meadow-public-works-4-2021.txt
+hilltop-research-centre-14-2021,14/2021,notice,Hilltop Research Centre: daily allowance,2021-07-28,,6d42a958b0209e7e7d9bd8ae391562394967ca1a7646a58faed425fa339363de,hilltop-research-centre-14-2021.txt
+sunrise-training-academy-14-2021,14/2021,notice,Sunrise Training Academy: late registration fee,2021-08-04,,ee0620694e5d40c4c9d0362c594702f05152ec1e50ffc69e2db5fbfc96ff8376,sunrise-training-academy-14-2021.txt
+hilltop-research-centre-15-2021,15/2021,notice,Hilltop Research Centre: resignation notice period,2021-08-05,,979bd6b93df7d2312190944aa8eb10af7b1f133f6f86a0629260635f461a1489,hilltop-research-centre-15-2021.txt
+eastgate-university-10-2021,10/2021,notice,Eastgate University: resignation notice period,2021-08-10,,c50721be38f26a085f31dfddfc3c6b0510f006d7e0c4445cc48dd78bef9e9f62,eastgate-university-10-2021.txt
+eastgate-university-11-2021,11/2021,notice,Eastgate University: daily allowance,2021-08-13,,c5d1c62e2d0e605785d4d6991b3d106a987806adfe0e5fcd948fe7a14dbff026,eastgate-university-11-2021.txt
+hilltop-research-centre-16-2021,16/2021,notice,Hilltop Research Centre: hostel fee,2021-08-28,,adff35823478e3ef1114c67c9b7f785ed2509cfe7d5c24e5fe5db124e6c968e7,hilltop-research-centre-16-2021.txt
+hilltop-research-centre-17-2021,17/2021,notice,Hilltop Research Centre: library fine,2021-08-31,,00dead4f3ec5b63e019d87d3d1f7aab4b2816756f65e6f8a7ce4b7488739fe1c,hilltop-research-centre-17-2021.txt
+riverside-polytechnic-8-2021,8/2021,corrigendum,Riverside Polytechnic: resignation notice period,2021-09-01,,272708425ddd33e7a5538f11c909e7bb29987c5ee6fc53efd2b41e685b9e6a0f,riverside-polytechnic-8-2021.txt
+sunrise-training-academy-15-2021,15/2021,notice,Sunrise Training Academy: hostel fee,2021-09-03,,5e50d522ccae848bba75897f4b9a0f97d8d2edb39b1436d0b3838fc5a569bf40,sunrise-training-academy-15-2021.txt
+hilltop-research-centre-18-2021,18/2021,notice,Hilltop Research Centre: parking charge,2021-09-04,,897de7d2c0d292d69b5456fa5f76fd8d4c0522942bed38da3addbc02f61642ee,hilltop-research-centre-18-2021.txt
+eastgate-university-12-2021,12/2021,notice,Eastgate University: minimum attendance,2021-09-11,,05d192010589b81aae3b6f7f8448ba60fa6ca6fa72e22d7cbd14c2b35cc6f24d,eastgate-university-12-2021.txt
+meadow-public-works-5-2021,5/2021,notice,Meadow Public Works: parking charge,2021-09-20,,2240aa997f88bb13641929fad8da8cc55d6e50b3ec8e9b1a7332df2f2bffdb9e,meadow-public-works-5-2021.txt
+eastgate-university-13-2021,13/2021,notice,Eastgate University: parking charge,2021-09-30,,58000358904248e3e3e69b218a6ea25f8790e68212f2fcca58f6d04488be35fd,eastgate-university-13-2021.txt
+riverside-polytechnic-9-2021,9/2021,corrigendum,Riverside Polytechnic: late registration fee,2021-09-30,,a2aae8d7a7570d4b7d280434096d1beaf6b5cda3e0d9ff6925e420ede8dbbab5,riverside-polytechnic-9-2021.txt
+sunrise-training-academy-16-2021,16/2021,notice,Sunrise Training Academy: minimum attendance,2021-10-08,,07460c2f2f676d1fd9e0d2c1b19011c93f2a00f9c9d7a3360ba87dea1668bbdd,sunrise-training-academy-16-2021.txt
+hilltop-research-centre-19-2021,19/2021,notice,Hilltop Research Centre: parking charge,2021-10-28,,9b4580700f44da4930ee219dd049d35a1621becf7c74bdefe2fc8205c0eb75b3,hilltop-research-centre-19-2021.txt
+riverside-polytechnic-10-2021,10/2021,notice,Riverside Polytechnic: minimum attendance,2021-10-29,,2718ecadfbd3a28a0caac86eda7c7907a4a2d38363fd1b235514e6612695b2fd,riverside-polytechnic-10-2021.txt
+sunrise-training-academy-17-2021,17/2021,notice,Sunrise Training Academy: travel allowance,2021-10-29,,4128f40f106528a9787ba4c317d60437d072262d0dbbe89273189a1ee69d8cf7,sunrise-training-academy-17-2021.txt
+sunrise-training-academy-18-2021,18/2021,notice,Sunrise Training Academy: late registration fee,2021-10-31,,bc376319e2c2b481ae92fcc40cf4cff918d232f3caa3a739b5db2e4c562e4a4e,sunrise-training-academy-18-2021.txt
+eastgate-university-14-2021,14/2021,notice,Eastgate University: resignation notice period,2021-11-03,,217b2e97e472809751603feec882a7f4486081bffee348bef912e58dc70cf36b,eastgate-university-14-2021.txt
+riverside-polytechnic-11-2021,11/2021,notice,Riverside Polytechnic: hostel fee,2021-11-23,,547fafba78f47aaa12a9bc4f8602d6643b2d1922c5531a566a79c5f69aadb454,riverside-polytechnic-11-2021.txt
+riverside-polytechnic-12-2021,12/2021,notice,Riverside Polytechnic: resignation notice period,2021-11-28,,a26a9d6811765ee086d9b94ba68f710e0212f26f1c0ba9968de83254b3b2c36f,riverside-polytechnic-12-2021.txt
+eastgate-university-15-2021,15/2021,notice,Eastgate University: daily allowance,2021-11-30,,7e483ef84db406cd5f92731f57547eec65985726b2d15a603d9a3b112eb123b2,eastgate-university-15-2021.txt
+hilltop-research-centre-20-2021,20/2021,notice,Hilltop Research Centre: hostel fee,2021-12-07,,6b8946b5483c0e06f80ddd6e1f8f856a0b2f0bf3cd5667e6f9b2fbe49db58963,hilltop-research-centre-20-2021.txt
+eastgate-university-16-2021,16/2021,notice,Eastgate University: late registration fee,2021-12-17,,30096547c1e6924e8b3bb87342415ce5c4eb7369806b0412251d19bd5cae882e,eastgate-university-16-2021.txt
+hilltop-research-centre-1-2022,1/2022,corrigendum,Hilltop Research Centre: parking charge,2022-01-02,,985d8bdebf95362def693b83b7bbf1c5bc2c09ee0f3cc6547c052f31ba4c16af,hilltop-research-centre-1-2022.txt
+eastgate-university-1-2022,1/2022,corrigendum,Eastgate University: minimum attendance,2022-01-08,,edca9e9e476b8e2e3659de25233d3be5bcd0291dcfdfab5f2fe620676d14e9c8,eastgate-university-1-2022.txt
+meadow-public-works-1-2022,1/2022,notice,Meadow Public Works: daily allowance,2022-01-18,,441f02e693d8347df48563419bd9c612e59714c89e73891ce1b7ecb01dd16c72,meadow-public-works-1-2022.txt
+meadow-public-works-2-2022,2/2022,corrigendum,Meadow Public Works: parking charge,2022-01-19,,bc33ff7eb3af9a1b461c47188af1e5cb1862330d8a1ab6d23a72a6266a4483f8,meadow-public-works-2-2022.txt
+sunrise-training-academy-1-2022,1/2022,notice,Sunrise Training Academy: minimum attendance,2022-02-17,,0447f9db4ac6eefd36b4c0f8c7ba4750c00ffbee3730b0ca3a0f382921a40ee2,sunrise-training-academy-1-2022.txt
+eastgate-university-2-2022,2/2022,notice,Eastgate University: resignation notice period,2022-02-19,,b692014836ed7f4be3028d8f753fcc3044ae284fc9230688fd8cbf453e2b0279,eastgate-university-2-2022.txt
+riverside-polytechnic-1-2022,1/2022,notice,Riverside Polytechnic: library fine,2022-02-19,,f8eadd5c1fbc9d032c05fbfd56c72c8ba97ae2122499848a2aa9c661be49f260,riverside-polytechnic-1-2022.txt
+riverside-polytechnic-2-2022,2/2022,notice,Riverside Polytechnic: hostel fee,2022-02-22,,581b20286f0c45ec0821add103f1896e6f7bf3f92d8a3fab1d185ef2a67b4655,riverside-polytechnic-2-2022.txt
+meadow-public-works-3-2022,3/2022,notice,Meadow Public Works: travel allowance,2022-03-13,,798da70e4130bb6d0c97d1239bfa71f41a72a9e7239d8419e9bc4c8531c4184a,meadow-public-works-3-2022.txt
+riverside-polytechnic-3-2022,3/2022,corrigendum,Riverside Polytechnic: minimum attendance,2022-03-30,,de91b0638e9c984348f610b5371b29078f5f3ced365876d8c5aeeef0c5f90629,riverside-polytechnic-3-2022.txt
+sunrise-training-academy-2-2022,2/2022,notice,Sunrise Training Academy: daily allowance,2022-04-06,,44425150a2d70894265ccd18b64c15d2700ca80a421ceb26225bc041ccb1e1be,sunrise-training-academy-2-2022.txt
+hilltop-research-centre-2-2022,2/2022,corrigendum,Hilltop Research Centre: hostel fee,2022-04-15,,b63a9dec470432ec7e85e13bad2d15632d56d61a7b01a154f526e1e63277d2e1,hilltop-research-centre-2-2022.txt
+riverside-polytechnic-4-2022,4/2022,notice,Riverside Polytechnic: travel allowance,2022-04-15,,1762e00358169d2fc17b517359009d151c8d2bd6c7f542048180ff8764ed8011,riverside-polytechnic-4-2022.txt
+meadow-public-works-4-2022,4/2022,notice,Meadow Public Works: parking charge,2022-04-28,,1bd7b93d950822c369e726b00eba19a469b65011cac9fd3c4fe15a53978c3e5e,meadow-public-works-4-2022.txt
+meadow-public-works-5-2022,5/2022,notice,Meadow Public Works: travel allowance,2022-05-10,,435f6a92838e7ec90a6bdad88002c352c15b5701f8998750420c560e32c4893b,meadow-public-works-5-2022.txt
+eastgate-university-3-2022,3/2022,notice,Eastgate University: late registration fee,2022-05-17,,f5a88ded5de3e6ecf2b4f4b50d1c7a471f0c9fdcf3bcc309058c744fdcff11ef,eastgate-university-3-2022.txt
+riverside-polytechnic-5-2022,5/2022,notice,Riverside Polytechnic: hostel fee,2022-05-19,,28173a05223da08f65bd8417ddaf1784d2fdad18b0e5809259bcd781c7600fcc,riverside-polytechnic-5-2022.txt
+sunrise-training-academy-3-2022,3/2022,notice,Sunrise Training Academy: daily allowance,2022-05-21,,42a91f1ef959e7d8a99b93efb796585ab7d97356a0f0bfa57870d09299bfda89,sunrise-training-academy-3-2022.txt
+hilltop-research-centre-3-2022,3/2022,notice,Hilltop Research Centre: parking charge,2022-05-29,,fe622f1066684a13541119ea5cfd080ff534f252858130bdc294d879f0461144,hilltop-research-centre-3-2022.txt
+eastgate-university-4-2022,4/2022,notice,Eastgate University: minimum attendance,2022-06-16,,9798f05ae1bc65f98941dc72addfc27835ebbce611f84d817eeb7e42a9d0a044,eastgate-university-4-2022.txt
+sunrise-training-academy-4-2022,4/2022,notice,Sunrise Training Academy: minimum attendance,2022-06-17,,ab297a348ed8e47df978c4dd035e48a844e67fab0e91d868ff26ba201db11d0b,sunrise-training-academy-4-2022.txt
+hilltop-research-centre-4-2022,4/2022,notice,Hilltop Research Centre: hostel fee,2022-06-20,,4182e8cc756c4614c1123c0a7303a908ba6656733dc53687e15ac48fc40c9bbc,hilltop-research-centre-4-2022.txt
+meadow-public-works-6-2022,6/2022,notice,Meadow Public Works: daily allowance,2022-06-23,,4366ac61539ff84993ec8fb4fdd227b6abadd3ec88173215a81564b63127668b,meadow-public-works-6-2022.txt
+eastgate-university-5-2022,5/2022,notice,Eastgate University: travel allowance,2022-06-25,,2075b28d55252c0aa2f9193534803974e316ec5acd825c60e50b69a425d1e2c1,eastgate-university-5-2022.txt
+meadow-public-works-7-2022,7/2022,notice,Meadow Public Works: hostel fee,2022-06-28,,dcbbd2726bce7e4cf0e3e41140cea76940f19db290eb046d413518c3db659e9b,meadow-public-works-7-2022.txt
+sunrise-training-academy-5-2022,5/2022,notice,Sunrise Training Academy: parking charge,2022-07-08,,6d9aef8b45d94fabc6cd83007fcccaec639a5893d08aa0caf93e8f2e129b9adc,sunrise-training-academy-5-2022.txt
+meadow-public-works-8-2022,8/2022,notice,Meadow Public Works: late registration fee,2022-07-11,,a3b6de7f0aa4c384f173d1c77efff73a774d7e5078a5637754963e75ec51ffb3,meadow-public-works-8-2022.txt
+riverside-polytechnic-6-2022,6/2022,notice,Riverside Polytechnic: library fine,2022-07-12,,6de348f73107385497b81c4a524e5d53fb2fa70c95bbefb05d6437cb54f4deb0,riverside-polytechnic-6-2022.txt
+riverside-polytechnic-7-2022,7/2022,notice,Riverside Polytechnic: hostel fee,2022-07-24,,de23a276208129e9da180656c1c6cbad5abff9e7c965b1d36691ccc64fe383f2,riverside-polytechnic-7-2022.txt
+meadow-public-works-9-2022,9/2022,notice,Meadow Public Works: daily allowance,2022-08-02,,d1c6d7968905a07d1ea6bee4bc57e479e30e8401ce198447e3d5ce7d2f6ccfca,meadow-public-works-9-2022.txt
+hilltop-research-centre-5-2022,5/2022,notice,Hilltop Research Centre: parking charge,2022-08-08,,ae02a863f8d16c3fb62d3cebcf5a5c40d136296e58985b7a9e1a5b7319772d7b,hilltop-research-centre-5-2022.txt
+riverside-polytechnic-8-2022,8/2022,notice,Riverside Polytechnic: minimum attendance,2022-08-08,,facb7596525fa82f8dbce78d406d648cd43b5d1a93f4dc5161443db098984ac6,riverside-polytechnic-8-2022.txt
+eastgate-university-6-2022,6/2022,notice,Eastgate University: late registration fee,2022-08-17,,94f34cab911746cfa9c1542c1ffc5c4a71267ff6b8c9c39300573fcac920c946,eastgate-university-6-2022.txt
+eastgate-university-7-2022,7/2022,notice,Eastgate University: minimum attendance,2022-08-19,,299f2d3f95c6bf6497bb1cc9c140dad7c04b93e42418881f303332cb2ca840a3,eastgate-university-7-2022.txt
+meadow-public-works-10-2022,10/2022,notice,Meadow Public Works: hostel fee,2022-08-25,,f221b9cabc8eace1d6ddd30795da1c0540ce0168262f8986e1c914a808ede719,meadow-public-works-10-2022.txt
+riverside-polytechnic-9-2022,9/2022,notice,Riverside Polytechnic: library fine,2022-08-25,,8f54f91c909419afcfde7f732c1a5b47caa5d49c9caf3c8f9e6bd5c649b330b8,riverside-polytechnic-9-2022.txt
+sunrise-training-academy-6-2022,6/2022,notice,Sunrise Training Academy: minimum attendance,2022-08-31,,f208300942768abc1c2983e076dacdb44cb8d7585a7322b2701bc1eac964c31c,sunrise-training-academy-6-2022.txt
+riverside-polytechnic-10-2022,10/2022,notice,Riverside Polytechnic: travel allowance,2022-09-21,,96201183d3df1ebfb1e3758e5523031b95e01f993c0613ac0ce5fabf630d0c2b,riverside-polytechnic-10-2022.txt
+meadow-public-works-11-2022,11/2022,notice,Meadow Public Works: travel allowance,2022-09-24,,6d6e7c1dc0dd5e7547c246e0d9490aad46e1dada4f8b206bdae593350c4a7d1d,meadow-public-works-11-2022.txt
+eastgate-university-8-2022,8/2022,notice,Eastgate University: travel allowance,2022-09-26,,ffde22d92cdf4ea11bb9bae843810e463ef82ec864cad06dde96095e3848d566,eastgate-university-8-2022.txt
+meadow-public-works-12-2022,12/2022,notice,Meadow Public Works: late registration fee,2022-10-10,,184c7a2eb2a5621bd5a0a38a150a785edcd2dfdd838a2627e8a29f1ea482cae9,meadow-public-works-12-2022.txt
+sunrise-training-academy-7-2022,7/2022,corrigendum,Sunrise Training Academy: minimum attendance,2022-10-11,,ad25496741df0160b9b28454432218693bb080df22f066a891e4494438b7cb85,sunrise-training-academy-7-2022.txt
+sunrise-training-academy-8-2022,8/2022,notice,Sunrise Training Academy: daily allowance,2022-10-14,,6252067b63434cd6d6915747c27f75fa1c0b56dd2a52c130f98580df83a336f6,sunrise-training-academy-8-2022.txt
+meadow-public-works-13-2022,13/2022,notice,Meadow Public Works: hostel fee,2022-10-25,,a581b64d6e602c2d8362db430c0f6a7e39adee327c31a28205a348dce597be19,meadow-public-works-13-2022.txt
+riverside-polytechnic-11-2022,11/2022,notice,Riverside Polytechnic: library fine,2022-11-21,,e91b55b5c62f8374642d4a03a8c77464b7875ac91d52d56135b1306a36f989fc,riverside-polytechnic-11-2022.txt
+meadow-public-works-14-2022,14/2022,notice,Meadow Public Works: travel allowance,2022-11-23,,68fd1a481275ba01b770b697a01d76a6758b492f516dbbad3752a2f46c956014,meadow-public-works-14-2022.txt
+sunrise-training-academy-9-2022,9/2022,notice,Sunrise Training Academy: parking charge,2022-12-02,,a5a78277c9140a2b2247120b52ef8eefc525b48eb5e0caa49295f604410edb96,sunrise-training-academy-9-2022.txt
+riverside-polytechnic-12-2022,12/2022,corrigendum,Riverside Polytechnic: hostel fee,2022-12-14,,c6833739e0667755cf90ad275a54f4b940110500bfc83c685ff0f7dada69b6fa,riverside-polytechnic-12-2022.txt
+riverside-polytechnic-13-2022,13/2022,notice,Riverside Polytechnic: minimum attendance,2022-12-17,,f5c702fce3c9aed660c2f0578eb5964a56b6341607b2345e2f46290d626a1352,riverside-polytechnic-13-2022.txt
+hilltop-research-centre-6-2022,6/2022,notice,Hilltop Research Centre: parking charge,2022-12-20,,94a5957d8ead142d837d0aa5e0c234d98725d4298f5694744396dd6c6e5cea3e,hilltop-research-centre-6-2022.txt
+riverside-polytechnic-14-2022,14/2022,notice,Riverside Polytechnic: travel allowance,2022-12-24,,e82d7aa393064515d7c05c31498181a77150b258d58fa41961180eea7f1c73b7,riverside-polytechnic-14-2022.txt
+sunrise-training-academy-10-2022,10/2022,corrigendum,Sunrise Training Academy: daily allowance,2022-12-27,,83a71704dec8b1873974a07875d2f159c804650c1f878db6830d00c91a07b22d,sunrise-training-academy-10-2022.txt
+eastgate-university-9-2022,9/2022,notice,Eastgate University: late registration fee,2022-12-30,,c7b417b87fe02175b1e24ea36e7b3544ae20e80d39b7d6627b49601b1b8708c7,eastgate-university-9-2022.txt
+meadow-public-works-1-2023,1/2023,notice,Meadow Public Works: daily allowance,2023-01-07,,4fb53cbb36b19c5ba744bb76ed73dfddbf94b9566d10834a492ec9bd2ed25b8a,meadow-public-works-1-2023.txt
+eastgate-university-1-2023,1/2023,notice,Eastgate University: travel allowance,2023-02-04,,57c62749cb22ad279eba8cbab43f71f255fabdb65dc663961aef98fd9ff81fc7,eastgate-university-1-2023.txt
+meadow-public-works-2-2023,2/2023,corrigendum,Meadow Public Works: hostel fee,2023-02-04,,4bbe33642b37c521e00d6304daefad399b07cc8d88075bc2b6db02706b241856,meadow-public-works-2-2023.txt
+meadow-public-works-3-2023,3/2023,notice,Meadow Public Works: late registration fee,2023-02-12,,92c2e39215e0bf4bfbebbd27f8351c70e7bb9e8237c12fa24513ac29e13daab8,meadow-public-works-3-2023.txt
+meadow-public-works-4-2023,4/2023,corrigendum,Meadow Public Works: travel allowance,2023-02-23,,1e768635a474ad1177d32fa8e6d678c3c17ba03896f2c02283bd2632cd5f5fee,meadow-public-works-4-2023.txt
+meadow-public-works-5-2023,5/2023,notice,Meadow Public Works: daily allowance,2023-02-28,,2fe78044cda7cf549defbcc89c1619a77fde921d8d2450bea9360f18ae1e4c5c,meadow-public-works-5-2023.txt
+riverside-polytechnic-1-2023,1/2023,notice,Riverside Polytechnic: library fine,2023-03-02,,7600c0490ed3b9ae9e384e5c690aec7adef23c526e4fcef913f44ec2841a3ea0,riverside-polytechnic-1-2023.txt
+sunrise-training-academy-1-2023,1/2023,notice,Sunrise Training Academy: daily allowance,2023-03-14,,f0354c42e8e09a601d9c8977fbfeb3fcc21849489da9e3a4ed4deb6c2eb50ec8,sunrise-training-academy-1-2023.txt
+sunrise-training-academy-2-2023,2/2023,notice,Sunrise Training Academy: parking charge,2023-03-28,,75dd64c7e6ae4b072149e33f2c4db139cd4d4b247c3f65e8a194eaee42d5dfc7,sunrise-training-academy-2-2023.txt
+eastgate-university-2-2023,2/2023,corrigendum,Eastgate University: travel allowance,2023-04-05,,494226a02db9c9d5c1af01e1ebaec61d722db54a4666470ce4625e17eb231b6b,eastgate-university-2-2023.txt
+meadow-public-works-6-2023,6/2023,notice,Meadow Public Works: hostel fee,2023-05-16,,3ff522962413b12225f2317f134335e3d8e79389f9d50562c4ab3520d60e4565,meadow-public-works-6-2023.txt
+riverside-polytechnic-2-2023,2/2023,notice,Riverside Polytechnic: travel allowance,2023-05-23,,b9d5ffdec73e12db6c678edc2657c9d55a8652a256c2b29307325bd4a4c236f8,riverside-polytechnic-2-2023.txt
+eastgate-university-3-2023,3/2023,notice,Eastgate University: travel allowance,2023-05-24,,71b3c20f7b56f381390e41a2535ffc8be6c1680e8742933d260169bae9dfb54f,eastgate-university-3-2023.txt
+meadow-public-works-7-2023,7/2023,notice,Meadow Public Works: late registration fee,2023-05-30,,89f17d5ea40a7a6ca63d0c053efbdef32bf080d4ec4cd3351689da134479ade5,meadow-public-works-7-2023.txt
+meadow-public-works-8-2023,8/2023,notice,Meadow Public Works: daily allowance,2023-05-31,,81c9cdd8150d6004c5832b102f72c4fcbe11b291ebebfdbeb36c9e0b790469e4,meadow-public-works-8-2023.txt
+riverside-polytechnic-3-2023,3/2023,notice,Riverside Polytechnic: library fine,2023-05-31,,9f375185fde4dfba1d75957b444e9cab64a84d20fc6c660996182557510ab5ec,riverside-polytechnic-3-2023.txt
+eastgate-university-4-2023,4/2023,notice,Eastgate University: late registration fee,2023-06-01,,a23a3e0d3d7540ae32c6a7e8812e7964a700197a5ad446b38a222d21981ac728,eastgate-university-4-2023.txt
+meadow-public-works-9-2023,9/2023,corrigendum,Meadow Public Works: hostel fee,2023-07-25,,5040c248e0971d63aa093a471baa4c407478a03c2adeb5afc9fb70405b771f15,meadow-public-works-9-2023.txt
+meadow-public-works-10-2023,10/2023,corrigendum,Meadow Public Works: daily allowance,2023-07-29,,65c8ac24a2a451d026faf7aa902f2eeed98d812cc0173c2dd81f8a7c25feb138,meadow-public-works-10-2023.txt
+eastgate-university-5-2023,5/2023,notice,Eastgate University: late registration fee,2023-08-04,,6e485e0d14fa42b9467c1707e6bf37a686f87d5b8655b3a367769f5e1482271d,eastgate-university-5-2023.txt
+meadow-public-works-11-2023,11/2023,notice,Meadow Public Works: late registration fee,2023-08-16,,bcea968a6cefd3140a3659ed3710aa79264fa383906bea23113b45057e2bccd2,meadow-public-works-11-2023.txt
+sunrise-training-academy-3-2023,3/2023,corrigendum,Sunrise Training Academy: parking charge,2023-08-25,,22ec1d6e4f348b741cc51246cca478d85eab654ecb55ae2823dcdb5f026c91ce,sunrise-training-academy-3-2023.txt
+meadow-public-works-12-2023,12/2023,notice,Meadow Public Works: daily allowance,2023-09-09,,f1cbdc1ddbf22d4a253d375ae65e670a86a106a7e3815d3fb569082d90dccd14,meadow-public-works-12-2023.txt
+riverside-polytechnic-4-2023,4/2023,notice,Riverside Polytechnic: library fine,2023-09-26,,536c0a5bc6aa993472ee0b564576bebf80afb0d38d33f44dfd457ee95326b839,riverside-polytechnic-4-2023.txt
+eastgate-university-6-2023,6/2023,notice,Eastgate University: travel allowance,2023-10-29,,3c38beb7bb530792d54bf178e4a38e0c83f57f172c69cf51a5d30ab91cdba06d,eastgate-university-6-2023.txt
+riverside-polytechnic-5-2023,5/2023,notice,Riverside Polytechnic: travel allowance,2023-10-29,,513f83a6a1f19bc0fcd9d011847275105f4541e1a02d7642686629abd3fb13e0,riverside-polytechnic-5-2023.txt
+eastgate-university-7-2023,7/2023,notice,Eastgate University: late registration fee,2023-11-04,,c6691a6372d7f8d302c51e9a0ee76be0e9357411ef00631845e8456bb416e1fc,eastgate-university-7-2023.txt
+sunrise-training-academy-4-2023,4/2023,notice,Sunrise Training Academy: parking charge,2023-12-13,,b1741c6ebfd188e97eef3005d30b1750bc14b37f6c973c67a86a30abefdb7a2b,sunrise-training-academy-4-2023.txt
+meadow-public-works-13-2023,13/2023,notice,Meadow Public Works: hostel fee,2023-12-18,,a58152c104ab17c45c99108f7fd0353e603337708782c9a5f08a39deb5cd2a60,meadow-public-works-13-2023.txt
+riverside-polytechnic-6-2023,6/2023,notice,Riverside Polytechnic: travel allowance,2023-12-26,,cd504dcb4389eff238833ec0f281998909245096c38bb4284138670b748fba5e,riverside-polytechnic-6-2023.txt
+meadow-public-works-1-2024,1/2024,notice,Meadow Public Works: daily allowance,2024-01-07,,c3181385e07ea877fcb54ee12700328097d52eb03c5f7e018522d9e598f46745,meadow-public-works-1-2024.txt
+meadow-public-works-2-2024,2/2024,notice,Meadow Public Works: late registration fee,2024-01-22,,be58bf23c30d4f53b35114651ff12e20a0390d94ab68c3233a9fb79f4bc81923,meadow-public-works-2-2024.txt
+eastgate-university-1-2024,1/2024,corrigendum,Eastgate University: late registration fee,2024-02-21,,9759b5077f66eb4ca2d21aebdf369d5f7d3762395bbac9739726d86ac4b71b36,eastgate-university-1-2024.txt
+riverside-polytechnic-1-2024,1/2024,notice,Riverside Polytechnic: travel allowance,2024-03-07,,900ddb02162e158639d5bfdb7dcf84ca1229c56f6542a6971d24a263a4244f39,riverside-polytechnic-1-2024.txt
+eastgate-university-2-2024,2/2024,notice,Eastgate University: travel allowance,2024-03-14,,a31be60dece3f9f7322bd206fbf818c269b89f058d9602307139824a762b696e,eastgate-university-2-2024.txt
+sunrise-training-academy-1-2024,1/2024,corrigendum,Sunrise Training Academy: parking charge,2024-03-27,,6a74c51cca81d783834a47ef9b5e80619b7274bfb864ffcc3532e343384108ba,sunrise-training-academy-1-2024.txt
+meadow-public-works-3-2024,3/2024,notice,Meadow Public Works: late registration fee,2024-04-13,,14043df2b35c528bc0afb877685d119055eb4a1074ef90dc2f748f34860e26db,meadow-public-works-3-2024.txt
+riverside-polytechnic-2-2024,2/2024,notice,Riverside Polytechnic: travel allowance,2024-05-06,,1454e073d121266cfc874e9c6d1dcdb331d8e4343fbf07c593916f66965a4f59,riverside-polytechnic-2-2024.txt
+riverside-polytechnic-3-2024,3/2024,notice,Riverside Polytechnic: travel allowance,2024-08-21,,425c0dcd5e88fb92ce312948b940c2bea0ce58f595dc96c479ad393cd45a62c5,riverside-polytechnic-3-2024.txt

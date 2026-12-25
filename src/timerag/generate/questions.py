@@ -4,7 +4,7 @@ import random
 from datetime import date, timedelta
 
 from timerag.generate.notices import write_day
-from timerag.generate.timeline import EVERYONE_ELSE, Family, true_answer
+from timerag.generate.timeline import EVERYONE_ELSE, Family, link_matters, true_answer
 from timerag.models import Row
 
 LINK_ORDER = ["none", "clear", "vague", "missing"]  # from easiest to hardest
@@ -28,6 +28,7 @@ class Answer(Row):
     family_id: str
     pair_kind: str  # "changed" or "same"
     hardest_link: str  # hardest link type among the notices published by known_at
+    link_matters: bool  # misreading an unclear correction or withdrawal changes the answer
     expected_value: str
     expected_doc_id: str
 
@@ -89,6 +90,7 @@ def make_pairs(
                     family_id=family.family_id,
                     pair_kind=kind,
                     hardest_link=max(seen, key=LINK_ORDER.index),
+                    link_matters=link_matters(family, valid_at, known_at, who),
                     expected_value=truth.value,
                     expected_doc_id=truth.doc_id,
                 )

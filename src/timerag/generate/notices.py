@@ -16,16 +16,18 @@ WORDINGS = {
         "exception": ["{group} are exempt from the {topic}."],
         "correct_start": ["the date of effect shall be read as {day}."],
         "correct_value": ["the {topic} shall be read as {value}."],
+        "withdraw": ["{ref} is withdrawn and shall be treated as never issued."],
     },
     "test": {
         "refer": ["Further to {ref}, ", "In amendment of {ref}, "],
-        "vague": ["our last communication in this matter", "the orders already in circulation"],
+        "vague": ["a previous communication in this matter", "the orders already in circulation"],
         "rule": ["the {topic} stands revised to {value}.", "the {topic} will now be {value}."],
         "start": ["The effective date is {day}.", "It is applicable from {day}."],
         "end": ["This arrangement will last until the end of {day}."],
         "exception": ["the {topic} does not apply to {group}."],
         "correct_start": ["the effective date was misprinted; the correct date is {day}."],
         "correct_value": ["the {topic} was misprinted; the correct figure is {value}."],
+        "withdraw": ["{ref} stands cancelled, as if it had never been made."],
     },
 }  # fmt: skip
 
@@ -40,7 +42,16 @@ def write_notice(rng: random.Random, split: str, family: Family, event: Event) -
     def pick(name: str, **values) -> str:
         return rng.choice(wordings[name]).format(topic=family.topic, **values)
 
-    if event.kind == "exception":
+    reference = ""
+    if event.link_type == "clear":
+        old = family.events[event.acts_on]
+        reference = f"Notice No. {old.number} dated {write_day(old.published_on)}"
+    elif event.link_type == "vague":
+        reference = pick("vague")
+
+    if event.kind == "withdrawal":
+        main = pick("withdraw", ref=reference)
+    elif event.kind == "exception":
         main = pick("exception", group=event.group)
     elif event.kind == "correction" and event.starts_on:
         main = pick("correct_start", day=write_day(event.starts_on))
@@ -48,17 +59,12 @@ def write_notice(rng: random.Random, split: str, family: Family, event: Event) -
         main = pick("correct_value", value=event.value)
     else:
         main = pick("rule", value=event.value)
-
-    if event.link_type == "clear":
-        old = family.events[event.acts_on]
-        reference = f"Notice No. {old.number} dated {write_day(old.published_on)}"
+    if reference and event.kind != "withdrawal":
         main = pick("refer", ref=reference) + main
-    elif event.link_type == "vague":
-        main = pick("refer", ref=pick("vague")) + main
     # For a missing link nothing is added: the notice stays silent about the earlier one.
 
     paragraphs = [main[0].upper() + main[1:]]
-    if event.kind != "correction":
+    if event.kind not in ("correction", "withdrawal"):
         paragraphs.append(pick("start", day=write_day(event.starts_on)))
     if event.ends_on:
         paragraphs.append(pick("end", day=write_day(event.ends_on - timedelta(days=1))))

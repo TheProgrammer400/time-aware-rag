@@ -1,6 +1,6 @@
 """Decides which version of a rule applied, for one set of links (PLAN.md section 5).
 
-Three steps: put corrections in place, keep the notices whose dates and scope fit,
+Three steps: apply corrections and withdrawals, keep the notices whose dates and scope fit,
 then let the links decide which one wins. If the links cannot decide, say "not sure".
 """
 
@@ -70,24 +70,32 @@ def merge(old: Amendment, correction: Amendment) -> Amendment:
     return merged
 
 
-def put_corrections_in_place(rows: dict[str, Amendment], graph: Graph) -> None:
-    """Replace each corrected notice by its corrected version. Changes both arguments."""
-    corrections = [
-        row for row in rows.values() if row.relation == "correct" and graph[row.amendment_id]
-    ]
-    # Oldest first, so a correction of a correction builds on the earlier one.
-    for correction in sorted(corrections, key=lambda row: (row.published_on, row.amendment_id)):
-        new_id = correction.amendment_id
-        old_ids = graph[new_id]
-        old_id = sorted(old_ids)[0]
-        if len(old_ids) > 1 or old_id not in rows:
-            continue  # it is unclear what is being corrected, so it stays unplaced
-        rows[new_id] = merge(rows.pop(old_id), correction)
-        graph[new_id] = graph.pop(old_id)  # it now acts on what the old version acted on
-        for targets in graph.values():  # and whatever acted on the old version acts on it
-            if old_id in targets:
-                targets.remove(old_id)
-                targets.add(new_id)
+def apply_fixes(rows: dict[str, Amendment], graph: Graph) -> None:
+    """Put corrections in place and take withdrawn notices out. Changes both arguments.
+
+    A fix whose target is unclear is left in `rows`, so that resolve() can notice it.
+    """
+    fixes = [row for row in rows.values() if row.relation in ("correct", "withdraw")]
+    # Oldest first, so a fix of an already corrected notice builds on the earlier fix.
+    for fix in sorted(fixes, key=lambda row: (row.published_on, row.amendment_id)):
+        new_id = fix.amendment_id
+        targets = graph[new_id] & rows.keys()
+        if len(targets) != 1:
+            continue
+        old_id = targets.pop()
+        old = rows.pop(old_id)
+        old_targets = graph.pop(old_id)
+        if fix.relation == "correct":
+            rows[new_id] = merge(old, fix)
+            graph[new_id] = old_targets  # it now acts on what the old version acted on
+            replacement = {new_id}
+        else:
+            del rows[new_id], graph[new_id]
+            replacement = old_targets  # the chain closes over the gap
+        for others in graph.values():
+            if old_id in others:
+                others.remove(old_id)
+                others |= replacement
 
 
 def resolve(
@@ -106,15 +114,15 @@ def resolve(
     if any(name in reachable(graph, name) for name in graph):
         return Result("not_sure", reason="the links form a loop")
 
-    put_corrections_in_place(rows, graph)
+    apply_fixes(rows, graph)
     relevant = [
         row
         for row in rows.values()
         if scope_matches(row, who) and in_force(row, valid_at, known_at)
     ]
-    lost = [row.amendment_id for row in relevant if row.relation == "correct"]
+    lost = [row.amendment_id for row in relevant if row.relation in ("correct", "withdraw")]
     if lost:
-        return Result("not_sure", reason=f"unclear what this corrects: {', '.join(lost)}")
+        return Result("not_sure", reason=f"unclear which notice this acts on: {', '.join(lost)}")
 
     # A notice with no known start date stays in the running, because it might apply.
     candidates = [row for row in relevant if covers(row, valid_at) or row.applies_from is None]

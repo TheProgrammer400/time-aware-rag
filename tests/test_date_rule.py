@@ -136,3 +136,29 @@ def test_day_before_any_rule_and_removed_rule_give_no_rule():
     removed = row("R", "2026-02-01", "2026-02-01", relation="omit")
     assert ask([D1], [], "2025-12-31", "2026-06-01").status == "no_rule"
     assert ask([D1, removed], [("R", "D1")], "2026-02-15", "2026-02-15").status == "no_rule"
+
+
+def test_withdrawn_notice_counts_as_never_issued_once_that_is_published():
+    withdrawal = row("W", "2026-04-01", None, relation="withdraw")
+    rows, links = [D1, D2, withdrawal], [("D2", "D1"), ("W", "D2")]
+    assert ask(rows, links, "2026-03-15", "2026-03-20").value == "80%"
+    assert ask(rows, links, "2026-03-15", "2026-04-01").value == "75%"
+
+
+def test_chain_survives_when_its_middle_notice_is_withdrawn():
+    newer = row("N", "2026-03-20", "2026-03-20", "90%")
+    withdrawal = row("W", "2026-04-01", None, relation="withdraw")
+    links = [("D2", "D1"), ("N", "D2"), ("W", "D2")]
+    assert ask([D1, D2, newer, withdrawal], links, "2026-04-15", "2026-04-15").value == "90%"
+
+
+def test_withdrawing_a_corrected_notice_removes_the_correction_too():
+    withdrawal = row("W", "2026-05-01", None, relation="withdraw")
+    links = [*LINKS[:2], ("W", "D2")]
+    assert ask([D1, D2, D3, withdrawal], links, "2026-05-15", "2026-05-15").value == "75%"
+
+
+def test_withdrawal_without_a_target_is_not_sure():
+    withdrawal = row("W", "2026-04-01", None, relation="withdraw")
+    result = ask([D1, D2, withdrawal], [("D2", "D1")], "2026-03-15", "2026-04-15")
+    assert result.status == "not_sure" and "W" in result.reason

@@ -8,7 +8,15 @@ import pytest
 from timerag.config import load_config
 from timerag.evaluate.true_rows import true_rows
 from timerag.generate.run import build
-from timerag.generate.timeline import EVERYONE_ELSE, Event, Family, make_families, true_answer
+from timerag.generate.timeline import (
+    EVERYONE_ELSE,
+    Event,
+    Family,
+    link_matters,
+    make_families,
+    possible_targets,
+    true_answer,
+)
 from timerag.resolve.date_rule import resolve
 
 SETTINGS = load_config()["generate"]
@@ -69,6 +77,35 @@ def test_date_rule_with_true_links_agrees_with_the_answer_key(dev):
             assert (result.value, result.amendment_id) == (truth.value, truth.doc_id), (
                 family.family_id, valid_at, known_at, who, result.reason,
             )  # fmt: skip
+
+
+def test_unclear_fixes_could_mean_several_notices(dev):
+    """The puzzle must be real: at least two targets are possible, and not always the latest."""
+    unclear, not_latest = 0, 0
+    for family in dev[0]:
+        for position, event in enumerate(family.events):
+            if event.kind in ("correction", "withdrawal"):
+                possible = possible_targets(family.events[:position])
+                assert event.acts_on in possible and len(possible) >= 2
+                if event.link_type != "clear":
+                    unclear += 1
+                    not_latest += event.acts_on != possible[-1]
+    assert unclear >= 15 and not_latest >= 5
+
+
+def test_link_matters_only_when_another_target_changes_the_answer():
+    jan, mar, may, jun = (date(2026, month, 1) for month in (1, 3, 5, 6))
+    events = [
+        Event(kind="first", published_on=jan, starts_on=jan, value="75%", doc_id="D1"),
+        Event(kind="change", published_on=mar, starts_on=mar, value="80%", acts_on=0, doc_id="D2"),
+        Event(kind="change", published_on=may, starts_on=may, value="85%", acts_on=1, doc_id="D3"),
+        Event(kind="withdrawal", published_on=jun, acts_on=1, link_type="vague", doc_id="W"),
+    ]
+    family = Family(family_id="f", organisation="College", topic="attendance", events=events)
+    # March: 75% if D2 was withdrawn, 80% if D3 was. January: 75% either way.
+    assert link_matters(family, date(2026, 3, 15), jun, EVERYONE_ELSE)
+    assert not link_matters(family, date(2026, 1, 15), jun, EVERYONE_ELSE)
+    assert not link_matters(family, date(2026, 3, 15), may, EVERYONE_ELSE)  # not yet published
 
 
 def test_pairs_share_valid_at_and_differ_in_known_at(dev):
