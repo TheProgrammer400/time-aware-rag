@@ -9,6 +9,9 @@ from pydantic import BaseModel, ConfigDict, field_validator
 
 Relation = Literal["insert", "substitute", "omit", "correct", "supersede", "exempt", "withdraw"]
 
+# applies_from of a withdrawal that says "from the start": earlier than any real day.
+FROM_THE_START = date.min
+
 
 class Row(BaseModel):
     """Base for anything stored as a CSV row. An empty cell means null."""

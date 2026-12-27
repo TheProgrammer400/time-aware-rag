@@ -7,6 +7,7 @@ import pytest
 
 from timerag.config import load_config
 from timerag.evaluate.true_rows import true_rows
+from timerag.generate.notices import write_day
 from timerag.generate.run import build
 from timerag.generate.timeline import (
     EVERYONE_ELSE,
@@ -17,6 +18,7 @@ from timerag.generate.timeline import (
     possible_targets,
     true_answer,
 )
+from timerag.models import FROM_THE_START
 from timerag.resolve.date_rule import resolve
 
 SETTINGS = load_config()["generate"]
@@ -51,6 +53,62 @@ def test_answer_key_on_a_history_worked_out_by_hand():
         days = date.fromisoformat(valid_at), date.fromisoformat(known_at)
         truth = true_answer(family, *days, who)
         assert (truth.value, truth.doc_id) == (value, doc_id)
+
+
+def fine_answers(withdrawn_from, questions):
+    """The library fine: Rs 5, then Rs 10 from February, withdrawn by a notice of 1 March."""
+    jan, feb, mar = (date(2026, month, 1) for month in (1, 2, 3))
+    events = [
+        Event(kind="first", published_on=jan, starts_on=jan, value="Rs 5", doc_id="F5"),
+        Event(kind="change", published_on=feb, starts_on=feb, value="Rs 10", acts_on=0,
+              doc_id="F10"),
+        Event(kind="withdrawal", published_on=mar, starts_on=withdrawn_from, acts_on=1,
+              doc_id="W"),
+    ]  # fmt: skip
+    family = Family(family_id="f", organisation="College", topic="library fine", events=events)
+    return [
+        true_answer(family, date.fromisoformat(valid), date.fromisoformat(known), "anyone").value
+        for valid, known in questions
+    ]
+
+
+def test_answer_key_for_a_plain_withdrawal():
+    questions = [("2026-02-15", "2026-06-01"), ("2026-02-28", "2026-06-01"),
+                 ("2026-03-01", "2026-06-01")]  # fmt: skip
+    assert fine_answers(date(2026, 3, 1), questions) == ["Rs 10", "Rs 10", "Rs 5"]
+
+
+def test_answer_key_for_a_withdrawal_with_a_later_date():
+    questions = [("2026-03-31", "2026-06-01"), ("2026-04-01", "2026-06-01")]
+    assert fine_answers(date(2026, 4, 1), questions) == ["Rs 10", "Rs 5"]
+
+
+def test_answer_key_for_a_withdrawal_that_reaches_back():
+    # The same February day, asked before and after the withdrawal was published.
+    questions = [("2026-02-15", "2026-02-28"), ("2026-02-15", "2026-03-01")]
+    assert fine_answers(FROM_THE_START, questions) == ["Rs 10", "Rs 5"]
+    assert fine_answers(date(2026, 2, 10), questions) == ["Rs 10", "Rs 5"]
+    assert fine_answers(date(2026, 2, 10), [("2026-02-09", "2026-06-01")]) == ["Rs 10"]
+
+
+def test_every_kind_of_withdrawal_is_generated_and_worded_correctly(dev):
+    families, texts, *_ = dev
+    seen = set()
+    for event in (event for family in families for event in family.events):
+        if event.kind != "withdrawal":
+            continue
+        text = texts[event.doc_id]
+        from_start = "from the start" in text or "never issued" in text
+        assert from_start == (event.starts_on == FROM_THE_START)
+        if from_start:
+            seen.add("from the start")
+        elif event.starts_on == event.published_on:
+            seen.add("plain")
+            assert "with effect from" not in text
+        else:
+            seen.add("later" if event.starts_on > event.published_on else "earlier")
+            assert f"with effect from {write_day(event.starts_on)}" in text
+    assert seen == {"plain", "later", "earlier", "from the start"}
 
 
 def test_same_seed_gives_the_same_data_and_another_seed_does_not(dev):
@@ -99,8 +157,9 @@ def test_link_matters_only_when_another_target_changes_the_answer():
         Event(kind="first", published_on=jan, starts_on=jan, value="75%", doc_id="D1"),
         Event(kind="change", published_on=mar, starts_on=mar, value="80%", acts_on=0, doc_id="D2"),
         Event(kind="change", published_on=may, starts_on=may, value="85%", acts_on=1, doc_id="D3"),
-        Event(kind="withdrawal", published_on=jun, acts_on=1, link_type="vague", doc_id="W"),
-    ]
+        Event(kind="withdrawal", published_on=jun, starts_on=FROM_THE_START, acts_on=1,
+              link_type="vague", doc_id="W"),
+    ]  # fmt: skip
     family = Family(family_id="f", organisation="College", topic="attendance", events=events)
     # March: 75% if D2 was withdrawn, 80% if D3 was. January: 75% either way.
     assert link_matters(family, date(2026, 3, 15), jun, EVERYONE_ELSE)

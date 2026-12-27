@@ -25,8 +25,8 @@
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
-    "number": "16/2021",
-    "doc_id": "sunrise-training-academy-16-2021"
+    "number": "18/2021",
+    "doc_id": "sunrise-training-academy-18-2021"
    },
    {
     "kind": "change",
@@ -37,8 +37,8 @@
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "1/2022",
-    "doc_id": "sunrise-training-academy-1-2022"
+    "number": "2/2022",
+    "doc_id": "sunrise-training-academy-2-2022"
    },
    {
     "kind": "change",
@@ -61,8 +61,8 @@
     "group": null,
     "acts_on": 3,
     "link_type": "vague",
-    "number": "6/2022",
-    "doc_id": "sunrise-training-academy-6-2022"
+    "number": "8/2022",
+    "doc_id": "sunrise-training-academy-8-2022"
    },
    {
     "kind": "correction",
@@ -73,8 +73,8 @@
     "group": null,
     "acts_on": 2,
     "link_type": "missing",
-    "number": "7/2022",
-    "doc_id": "sunrise-training-academy-7-2022"
+    "number": "10/2022",
+    "doc_id": "sunrise-training-academy-10-2022"
    }
   ]
  },
@@ -92,8 +92,8 @@
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "13/2020",
-    "doc_id": "sunrise-training-academy-13-2020"
+    "number": "12/2020",
+    "doc_id": "sunrise-training-academy-12-2020"
    },
    {
     "kind": "change",
@@ -104,8 +104,8 @@
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
-    "number": "4/2021",
-    "doc_id": "sunrise-training-academy-4-2021"
+    "number": "5/2021",
+    "doc_id": "sunrise-training-academy-5-2021"
    },
    {
     "kind": "change",
@@ -116,8 +116,8 @@
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "9/2021",
-    "doc_id": "sunrise-training-academy-9-2021"
+    "number": "8/2021",
+    "doc_id": "sunrise-training-academy-8-2021"
    },
    {
     "kind": "exception",
@@ -134,14 +134,14 @@
    {
     "kind": "withdrawal",
     "published_on": "2021-10-31",
-    "starts_on": null,
+    "starts_on": "2021-11-05",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 1,
     "link_type": "vague",
-    "number": "18/2021",
-    "doc_id": "sunrise-training-academy-18-2021"
+    "number": "19/2021",
+    "doc_id": "sunrise-training-academy-19-2021"
    }
   ]
  },
@@ -152,63 +152,63 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2021-11-23",
-    "starts_on": "2021-11-23",
-    "ends_on": null,
-    "value": "Rs 3500 per month",
-    "group": null,
-    "acts_on": null,
-    "link_type": "none",
-    "number": "11/2021",
-    "doc_id": "riverside-polytechnic-11-2021"
-   },
-   {
-    "kind": "change",
-    "published_on": "2022-02-22",
-    "starts_on": "2021-12-02",
+    "published_on": "2022-08-14",
+    "starts_on": "2022-08-14",
     "ends_on": null,
     "value": "Rs 4000 per month",
     "group": null,
-    "acts_on": 0,
-    "link_type": "clear",
-    "number": "2/2022",
-    "doc_id": "riverside-polytechnic-2-2022"
-   },
-   {
-    "kind": "change",
-    "published_on": "2022-05-19",
-    "starts_on": "2022-03-21",
-    "ends_on": null,
-    "value": "Rs 6000 per month",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "missing",
-    "number": "5/2022",
-    "doc_id": "riverside-polytechnic-5-2022"
-   },
-   {
-    "kind": "exception",
-    "published_on": "2022-07-24",
-    "starts_on": "2022-08-27",
-    "ends_on": null,
-    "value": null,
-    "group": "part-time staff",
-    "acts_on": 2,
-    "link_type": "vague",
+    "acts_on": null,
+    "link_type": "none",
     "number": "7/2022",
     "doc_id": "riverside-polytechnic-7-2022"
    },
    {
-    "kind": "correction",
-    "published_on": "2022-12-14",
-    "starts_on": null,
+    "kind": "change",
+    "published_on": "2022-10-26",
+    "starts_on": "2022-11-08",
     "ends_on": null,
-    "value": "Rs 5500 per month",
+    "value": "Rs 7000 per month",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "10/2022",
+    "doc_id": "riverside-polytechnic-10-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2023-01-02",
+    "starts_on": "2022-10-23",
+    "ends_on": null,
+    "value": "Rs 4500 per month",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "vague",
+    "number": "1/2023",
+    "doc_id": "riverside-polytechnic-1-2023"
+   },
+   {
+    "kind": "withdrawal",
+    "published_on": "2023-02-11",
+    "starts_on": "2023-01-14",
+    "ends_on": null,
+    "value": null,
     "group": null,
     "acts_on": 2,
     "link_type": "vague",
-    "number": "12/2022",
-    "doc_id": "riverside-polytechnic-12-2022"
+    "number": "3/2023",
+    "doc_id": "riverside-polytechnic-3-2023"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2023-05-13",
+    "starts_on": "2023-05-16",
+    "ends_on": null,
+    "value": null,
+    "group": "research scholars",
+    "acts_on": 1,
+    "link_type": "vague",
+    "number": "6/2023",
+    "doc_id": "riverside-polytechnic-6-2023"
    }
   ]
  },
@@ -219,99 +219,75 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2019-09-06",
-    "starts_on": "2019-09-06",
-    "ends_on": null,
-    "value": "75 days",
-    "group": null,
-    "acts_on": null,
-    "link_type": "none",
-    "number": "1/2019",
-    "doc_id": "hilltop-research-centre-1-2019"
-   },
-   {
-    "kind": "change",
-    "published_on": "2019-10-31",
-    "starts_on": "2019-09-07",
+    "published_on": "2020-03-29",
+    "starts_on": "2020-03-29",
     "ends_on": null,
     "value": "35 days",
     "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "3/2020",
+    "doc_id": "hilltop-research-centre-3-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-08-27",
+    "starts_on": "2020-07-20",
+    "ends_on": null,
+    "value": "55 days",
+    "group": null,
     "acts_on": 0,
-    "link_type": "vague",
-    "number": "2/2019",
-    "doc_id": "hilltop-research-centre-2-2019"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-02-13",
-    "starts_on": "2019-12-31",
-    "ends_on": null,
-    "value": "85 days",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "1/2020",
-    "doc_id": "hilltop-research-centre-1-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-07-13",
-    "starts_on": "2020-06-05",
-    "ends_on": null,
-    "value": "15 days",
-    "group": null,
-    "acts_on": 2,
-    "link_type": "clear",
-    "number": "6/2020",
-    "doc_id": "hilltop-research-centre-6-2020"
-   },
-   {
-    "kind": "temporary",
-    "published_on": "2020-11-07",
-    "starts_on": "2020-12-09",
-    "ends_on": "2021-02-23",
-    "value": "45 days",
-    "group": null,
-    "acts_on": 3,
     "link_type": "clear",
     "number": "9/2020",
     "doc_id": "hilltop-research-centre-9-2020"
    },
    {
-    "kind": "exception",
-    "published_on": "2021-01-15",
-    "starts_on": "2021-02-12",
+    "kind": "change",
+    "published_on": "2020-12-22",
+    "starts_on": "2020-09-28",
     "ends_on": null,
-    "value": null,
-    "group": "trainees",
-    "acts_on": 4,
+    "value": "25 days",
+    "group": null,
+    "acts_on": 1,
     "link_type": "clear",
-    "number": "3/2021",
-    "doc_id": "hilltop-research-centre-3-2021"
+    "number": "15/2020",
+    "doc_id": "hilltop-research-centre-15-2020"
    },
    {
-    "kind": "withdrawal",
-    "published_on": "2021-04-26",
-    "starts_on": null,
+    "kind": "correction",
+    "published_on": "2021-03-04",
+    "starts_on": "2020-08-13",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
+    "number": "3/2021",
+    "doc_id": "hilltop-research-centre-3-2021"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2021-06-20",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "45 days",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "vague",
     "number": "7/2021",
     "doc_id": "hilltop-research-centre-7-2021"
    },
    {
-    "kind": "withdrawal",
-    "published_on": "2021-08-05",
+    "kind": "correction",
+    "published_on": "2021-08-15",
     "starts_on": null,
     "ends_on": null,
-    "value": null,
+    "value": "95 days",
     "group": null,
-    "acts_on": 3,
+    "acts_on": 1,
     "link_type": "vague",
-    "number": "15/2021",
-    "doc_id": "hilltop-research-centre-15-2021"
+    "number": "12/2021",
+    "doc_id": "hilltop-research-centre-12-2021"
    }
   ]
  },
@@ -322,87 +298,63 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2020-02-04",
-    "starts_on": "2020-02-04",
+    "published_on": "2021-02-06",
+    "starts_on": "2021-02-06",
     "ends_on": null,
-    "value": "Rs 600",
+    "value": "Rs 800",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "2/2020",
-    "doc_id": "riverside-polytechnic-2-2020"
+    "number": "1/2021",
+    "doc_id": "riverside-polytechnic-1-2021"
    },
    {
     "kind": "change",
-    "published_on": "2020-05-05",
-    "starts_on": "2020-05-18",
+    "published_on": "2021-04-02",
+    "starts_on": "2021-05-04",
     "ends_on": null,
-    "value": "Rs 900",
+    "value": "Rs 600",
     "group": null,
     "acts_on": 0,
-    "link_type": "clear",
-    "number": "4/2020",
-    "doc_id": "riverside-polytechnic-4-2020"
+    "link_type": "vague",
+    "number": "2/2021",
+    "doc_id": "riverside-polytechnic-2-2021"
    },
    {
     "kind": "change",
-    "published_on": "2020-10-03",
-    "starts_on": "2020-07-25",
-    "ends_on": null,
-    "value": "Rs 200",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "6/2020",
-    "doc_id": "riverside-polytechnic-6-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-12-22",
-    "starts_on": "2020-09-17",
+    "published_on": "2021-06-28",
+    "starts_on": "2021-06-04",
     "ends_on": null,
     "value": "Rs 700",
     "group": null,
-    "acts_on": 2,
+    "acts_on": 1,
     "link_type": "clear",
-    "number": "8/2020",
-    "doc_id": "riverside-polytechnic-8-2020"
+    "number": "5/2021",
+    "doc_id": "riverside-polytechnic-5-2021"
    },
    {
     "kind": "withdrawal",
-    "published_on": "2021-04-06",
-    "starts_on": null,
+    "published_on": "2021-10-22",
+    "starts_on": "2021-10-02",
     "ends_on": null,
     "value": null,
     "group": null,
-    "acts_on": 1,
-    "link_type": "vague",
-    "number": "4/2021",
-    "doc_id": "riverside-polytechnic-4-2021"
-   },
-   {
-    "kind": "exception",
-    "published_on": "2021-06-06",
-    "starts_on": "2021-06-13",
-    "ends_on": null,
-    "value": null,
-    "group": "visiting members",
-    "acts_on": 3,
-    "link_type": "clear",
-    "number": "6/2021",
-    "doc_id": "riverside-polytechnic-6-2021"
-   },
-   {
-    "kind": "correction",
-    "published_on": "2021-09-30",
-    "starts_on": null,
-    "ends_on": null,
-    "value": "Rs 500",
-    "group": null,
-    "acts_on": 3,
+    "acts_on": 2,
     "link_type": "vague",
     "number": "9/2021",
     "doc_id": "riverside-polytechnic-9-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-01-11",
+    "starts_on": "2022-01-21",
+    "ends_on": null,
+    "value": "Rs 500",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "1/2022",
+    "doc_id": "riverside-polytechnic-1-2022"
    }
   ]
  },
@@ -413,63 +365,99 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2022-03-13",
-    "starts_on": "2022-03-13",
+    "published_on": "2022-07-24",
+    "starts_on": "2022-07-24",
     "ends_on": null,
-    "value": "Rs 20 per km",
+    "value": "Rs 22 per km",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "3/2022",
-    "doc_id": "meadow-public-works-3-2022"
+    "number": "9/2022",
+    "doc_id": "meadow-public-works-9-2022"
    },
    {
     "kind": "change",
-    "published_on": "2022-05-10",
-    "starts_on": "2022-03-14",
+    "published_on": "2022-10-09",
+    "starts_on": "2022-07-25",
     "ends_on": null,
-    "value": "Rs 24 per km",
+    "value": "Rs 12 per km",
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
-    "number": "5/2022",
-    "doc_id": "meadow-public-works-5-2022"
+    "number": "13/2022",
+    "doc_id": "meadow-public-works-13-2022"
    },
    {
     "kind": "change",
-    "published_on": "2022-09-24",
-    "starts_on": "2022-07-31",
+    "published_on": "2023-03-09",
+    "starts_on": "2022-11-14",
     "ends_on": null,
     "value": "Rs 8 per km",
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "11/2022",
-    "doc_id": "meadow-public-works-11-2022"
-   },
-   {
-    "kind": "exception",
-    "published_on": "2022-11-23",
-    "starts_on": "2022-12-28",
-    "ends_on": null,
-    "value": null,
-    "group": "part-time staff",
-    "acts_on": 2,
-    "link_type": "vague",
-    "number": "14/2022",
-    "doc_id": "meadow-public-works-14-2022"
+    "number": "1/2023",
+    "doc_id": "meadow-public-works-1-2023"
    },
    {
     "kind": "correction",
-    "published_on": "2023-02-23",
-    "starts_on": "2022-07-13",
+    "published_on": "2023-07-30",
+    "starts_on": "2022-11-30",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 2,
     "link_type": "missing",
-    "number": "4/2023",
-    "doc_id": "meadow-public-works-4-2023"
+    "number": "6/2023",
+    "doc_id": "meadow-public-works-6-2023"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2023-09-17",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "Rs 16 per km",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "9/2023",
+    "doc_id": "meadow-public-works-9-2023"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2023-12-09",
+    "starts_on": "2024-01-21",
+    "ends_on": "2024-03-29",
+    "value": "Rs 20 per km",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "vague",
+    "number": "11/2023",
+    "doc_id": "meadow-public-works-11-2023"
+   },
+   {
+    "kind": "withdrawal",
+    "published_on": "2024-03-31",
+    "starts_on": "2024-03-31",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 2,
+    "link_type": "vague",
+    "number": "4/2024",
+    "doc_id": "meadow-public-works-4-2024"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2024-06-21",
+    "starts_on": "2024-06-24",
+    "ends_on": null,
+    "value": null,
+    "group": "visiting members",
+    "acts_on": 5,
+    "link_type": "clear",
+    "number": "7/2024",
+    "doc_id": "meadow-public-works-7-2024"
    }
   ]
  },
@@ -480,34 +468,34 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2021-12-17",
-    "starts_on": "2021-12-17",
+    "published_on": "2021-10-09",
+    "starts_on": "2021-10-09",
     "ends_on": null,
     "value": "Rs 800",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "16/2021",
-    "doc_id": "eastgate-university-16-2021"
+    "number": "11/2021",
+    "doc_id": "eastgate-university-11-2021"
    },
    {
     "kind": "change",
-    "published_on": "2022-05-17",
-    "starts_on": "2022-05-31",
+    "published_on": "2022-03-15",
+    "starts_on": "2021-12-17",
     "ends_on": null,
-    "value": "Rs 900",
+    "value": "Rs 400",
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
-    "number": "3/2022",
-    "doc_id": "eastgate-university-3-2022"
+    "number": "2/2022",
+    "doc_id": "eastgate-university-2-2022"
    },
    {
     "kind": "change",
-    "published_on": "2022-08-17",
-    "starts_on": "2022-08-20",
+    "published_on": "2022-07-01",
+    "starts_on": "2022-05-31",
     "ends_on": null,
-    "value": "Rs 700",
+    "value": "Rs 1000",
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
@@ -516,63 +504,39 @@
    },
    {
     "kind": "withdrawal",
-    "published_on": "2022-12-30",
-    "starts_on": null,
+    "published_on": "2022-11-09",
+    "starts_on": "2022-10-21",
     "ends_on": null,
     "value": null,
     "group": null,
-    "acts_on": 2,
+    "acts_on": 1,
     "link_type": "vague",
     "number": "9/2022",
     "doc_id": "eastgate-university-9-2022"
    },
    {
     "kind": "change",
-    "published_on": "2023-06-01",
-    "starts_on": "2023-05-09",
+    "published_on": "2023-01-23",
+    "starts_on": "2023-01-29",
     "ends_on": null,
     "value": "Rs 200",
     "group": null,
-    "acts_on": 1,
-    "link_type": "vague",
-    "number": "4/2023",
-    "doc_id": "eastgate-university-4-2023"
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "1/2023",
+    "doc_id": "eastgate-university-1-2023"
    },
    {
-    "kind": "change",
-    "published_on": "2023-08-04",
-    "starts_on": "2023-04-15",
+    "kind": "exception",
+    "published_on": "2023-04-07",
+    "starts_on": "2023-04-24",
     "ends_on": null,
-    "value": "Rs 300",
-    "group": null,
+    "value": null,
+    "group": "part-time staff",
     "acts_on": 4,
-    "link_type": "clear",
-    "number": "5/2023",
-    "doc_id": "eastgate-university-5-2023"
-   },
-   {
-    "kind": "temporary",
-    "published_on": "2023-11-04",
-    "starts_on": "2023-11-15",
-    "ends_on": "2023-12-19",
-    "value": "Rs 600",
-    "group": null,
-    "acts_on": 5,
-    "link_type": "clear",
-    "number": "7/2023",
-    "doc_id": "eastgate-university-7-2023"
-   },
-   {
-    "kind": "correction",
-    "published_on": "2024-02-21",
-    "starts_on": null,
-    "ends_on": null,
-    "value": "Rs 1000",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "1/2024",
-    "doc_id": "eastgate-university-1-2024"
+    "link_type": "vague",
+    "number": "2/2023",
+    "doc_id": "eastgate-university-2-2023"
    }
   ]
  },
@@ -583,51 +547,75 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2021-03-19",
-    "starts_on": "2021-03-19",
-    "ends_on": null,
-    "value": "Rs 8 per day",
-    "group": null,
-    "acts_on": null,
-    "link_type": "none",
-    "number": "5/2021",
-    "doc_id": "hilltop-research-centre-5-2021"
-   },
-   {
-    "kind": "change",
-    "published_on": "2021-05-04",
-    "starts_on": "2021-03-20",
+    "published_on": "2021-07-31",
+    "starts_on": "2021-07-31",
     "ends_on": null,
     "value": "Rs 10 per day",
     "group": null,
-    "acts_on": 0,
-    "link_type": "missing",
-    "number": "8/2021",
-    "doc_id": "hilltop-research-centre-8-2021"
+    "acts_on": null,
+    "link_type": "none",
+    "number": "11/2021",
+    "doc_id": "hilltop-research-centre-11-2021"
    },
    {
     "kind": "change",
-    "published_on": "2021-07-06",
-    "starts_on": "2021-08-02",
+    "published_on": "2022-01-04",
+    "starts_on": "2021-09-06",
     "ends_on": null,
     "value": "Rs 2 per day",
     "group": null,
-    "acts_on": 1,
+    "acts_on": 0,
     "link_type": "clear",
-    "number": "13/2021",
-    "doc_id": "hilltop-research-centre-13-2021"
+    "number": "1/2022",
+    "doc_id": "hilltop-research-centre-1-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-03-28",
+    "starts_on": "2021-12-04",
+    "ends_on": null,
+    "value": "Rs 16 per day",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "missing",
+    "number": "2/2022",
+    "doc_id": "hilltop-research-centre-2-2022"
    },
    {
     "kind": "withdrawal",
-    "published_on": "2021-08-31",
-    "starts_on": null,
+    "published_on": "2022-06-14",
+    "starts_on": "2022-06-14",
     "ends_on": null,
     "value": null,
     "group": null,
-    "acts_on": 2,
+    "acts_on": 1,
     "link_type": "vague",
-    "number": "17/2021",
-    "doc_id": "hilltop-research-centre-17-2021"
+    "number": "3/2022",
+    "doc_id": "hilltop-research-centre-3-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-10-13",
+    "starts_on": "2022-07-04",
+    "ends_on": null,
+    "value": "Rs 18 per day",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "4/2022",
+    "doc_id": "hilltop-research-centre-4-2022"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2023-02-27",
+    "starts_on": "2023-03-09",
+    "ends_on": null,
+    "value": null,
+    "group": "part-time staff",
+    "acts_on": 4,
+    "link_type": "clear",
+    "number": "1/2023",
+    "doc_id": "hilltop-research-centre-1-2023"
    }
   ]
  },
@@ -638,99 +626,63 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2021-01-25",
-    "starts_on": "2021-01-25",
+    "published_on": "2020-04-13",
+    "starts_on": "2020-04-13",
     "ends_on": null,
-    "value": "Rs 450 per month",
+    "value": "Rs 350 per month",
     "group": null,
     "acts_on": null,
     "link_type": "none",
+    "number": "4/2020",
+    "doc_id": "hilltop-research-centre-4-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-06-18",
+    "starts_on": "2020-05-02",
+    "ends_on": null,
+    "value": "Rs 500 per month",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "8/2020",
+    "doc_id": "hilltop-research-centre-8-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-11-12",
+    "starts_on": "2020-09-20",
+    "ends_on": null,
+    "value": "Rs 150 per month",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "14/2020",
+    "doc_id": "hilltop-research-centre-14-2020"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2021-03-14",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "Rs 250 per month",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "vague",
     "number": "4/2021",
     "doc_id": "hilltop-research-centre-4-2021"
    },
    {
-    "kind": "change",
-    "published_on": "2021-06-24",
-    "starts_on": "2021-05-31",
-    "ends_on": null,
-    "value": "Rs 400 per month",
-    "group": null,
-    "acts_on": 0,
-    "link_type": "clear",
-    "number": "12/2021",
-    "doc_id": "hilltop-research-centre-12-2021"
-   },
-   {
-    "kind": "change",
-    "published_on": "2021-09-04",
-    "starts_on": "2021-06-20",
-    "ends_on": null,
-    "value": "Rs 500 per month",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "vague",
-    "number": "18/2021",
-    "doc_id": "hilltop-research-centre-18-2021"
-   },
-   {
-    "kind": "change",
-    "published_on": "2021-10-28",
-    "starts_on": "2021-09-08",
-    "ends_on": null,
-    "value": "Rs 200 per month",
-    "group": null,
-    "acts_on": 2,
-    "link_type": "clear",
-    "number": "19/2021",
-    "doc_id": "hilltop-research-centre-19-2021"
-   },
-   {
-    "kind": "correction",
-    "published_on": "2022-01-02",
-    "starts_on": null,
-    "ends_on": null,
-    "value": "Rs 300 per month",
-    "group": null,
-    "acts_on": 3,
-    "link_type": "vague",
-    "number": "1/2022",
-    "doc_id": "hilltop-research-centre-1-2022"
-   },
-   {
-    "kind": "withdrawal",
-    "published_on": "2022-05-29",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
-    "group": null,
-    "acts_on": 1,
-    "link_type": "vague",
-    "number": "3/2022",
-    "doc_id": "hilltop-research-centre-3-2022"
-   },
-   {
     "kind": "exception",
-    "published_on": "2022-08-08",
-    "starts_on": "2022-08-20",
+    "published_on": "2021-07-26",
+    "starts_on": "2021-08-16",
     "ends_on": null,
     "value": null,
     "group": "visiting members",
-    "acts_on": 3,
-    "link_type": "clear",
-    "number": "5/2022",
-    "doc_id": "hilltop-research-centre-5-2022"
-   },
-   {
-    "kind": "withdrawal",
-    "published_on": "2022-12-20",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
-    "group": null,
     "acts_on": 2,
-    "link_type": "vague",
-    "number": "6/2022",
-    "doc_id": "hilltop-research-centre-6-2022"
+    "link_type": "clear",
+    "number": "10/2021",
+    "doc_id": "hilltop-research-centre-10-2021"
    }
   ]
  },
@@ -741,10 +693,10 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2019-01-31",
-    "starts_on": "2019-01-31",
+    "published_on": "2019-02-24",
+    "starts_on": "2019-02-24",
     "ends_on": null,
-    "value": "Rs 6 per day",
+    "value": "Rs 12 per day",
     "group": null,
     "acts_on": null,
     "link_type": "none",
@@ -753,51 +705,87 @@
    },
    {
     "kind": "change",
-    "published_on": "2019-03-29",
-    "starts_on": "2019-04-20",
+    "published_on": "2019-05-10",
+    "starts_on": "2019-02-25",
     "ends_on": null,
-    "value": "Rs 14 per day",
+    "value": "Rs 16 per day",
     "group": null,
     "acts_on": 0,
-    "link_type": "clear",
+    "link_type": "vague",
     "number": "2/2019",
     "doc_id": "eastgate-university-2-2019"
    },
    {
     "kind": "change",
-    "published_on": "2019-06-12",
-    "starts_on": "2019-02-23",
+    "published_on": "2019-08-13",
+    "starts_on": "2019-08-17",
     "ends_on": null,
-    "value": "Rs 16 per day",
+    "value": "Rs 2 per day",
     "group": null,
     "acts_on": 1,
-    "link_type": "vague",
-    "number": "3/2019",
-    "doc_id": "eastgate-university-3-2019"
-   },
-   {
-    "kind": "temporary",
-    "published_on": "2019-09-15",
-    "starts_on": "2019-09-19",
-    "ends_on": "2019-11-03",
-    "value": "Rs 8 per day",
-    "group": null,
-    "acts_on": 2,
     "link_type": "clear",
     "number": "4/2019",
     "doc_id": "eastgate-university-4-2019"
    },
    {
+    "kind": "change",
+    "published_on": "2019-11-30",
+    "starts_on": "2019-09-17",
+    "ends_on": null,
+    "value": "Rs 6 per day",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "8/2019",
+    "doc_id": "eastgate-university-8-2019"
+   },
+   {
     "kind": "withdrawal",
-    "published_on": "2020-02-21",
-    "starts_on": null,
+    "published_on": "2020-01-11",
+    "starts_on": "0001-01-01",
     "ends_on": null,
     "value": null,
     "group": null,
-    "acts_on": 3,
+    "acts_on": 1,
     "link_type": "vague",
     "number": "2/2020",
     "doc_id": "eastgate-university-2-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-03-18",
+    "starts_on": "2020-02-07",
+    "ends_on": null,
+    "value": "Rs 18 per day",
+    "group": null,
+    "acts_on": 3,
+    "link_type": "clear",
+    "number": "4/2020",
+    "doc_id": "eastgate-university-4-2020"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2020-05-11",
+    "starts_on": "2020-06-06",
+    "ends_on": "2020-07-19",
+    "value": "Rs 14 per day",
+    "group": null,
+    "acts_on": 5,
+    "link_type": "clear",
+    "number": "8/2020",
+    "doc_id": "eastgate-university-8-2020"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2020-10-07",
+    "starts_on": "2020-11-09",
+    "ends_on": null,
+    "value": null,
+    "group": "part-time staff",
+    "acts_on": 6,
+    "link_type": "clear",
+    "number": "13/2020",
+    "doc_id": "eastgate-university-13-2020"
    }
   ]
  },
@@ -808,111 +796,87 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2022-04-15",
-    "starts_on": "2022-04-15",
-    "ends_on": null,
-    "value": "Rs 12 per km",
-    "group": null,
-    "acts_on": null,
-    "link_type": "none",
-    "number": "4/2022",
-    "doc_id": "riverside-polytechnic-4-2022"
-   },
-   {
-    "kind": "change",
-    "published_on": "2022-09-21",
-    "starts_on": "2022-10-21",
-    "ends_on": null,
-    "value": "Rs 14 per km",
-    "group": null,
-    "acts_on": 0,
-    "link_type": "clear",
-    "number": "10/2022",
-    "doc_id": "riverside-polytechnic-10-2022"
-   },
-   {
-    "kind": "change",
-    "published_on": "2022-12-24",
-    "starts_on": "2022-08-28",
-    "ends_on": null,
-    "value": "Rs 24 per km",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "missing",
-    "number": "14/2022",
-    "doc_id": "riverside-polytechnic-14-2022"
-   },
-   {
-    "kind": "change",
-    "published_on": "2023-05-23",
-    "starts_on": "2023-02-12",
-    "ends_on": null,
-    "value": "Rs 16 per km",
-    "group": null,
-    "acts_on": 2,
-    "link_type": "vague",
-    "number": "2/2023",
-    "doc_id": "riverside-polytechnic-2-2023"
-   },
-   {
-    "kind": "change",
-    "published_on": "2023-10-29",
-    "starts_on": "2023-08-16",
+    "published_on": "2022-11-22",
+    "starts_on": "2022-11-22",
     "ends_on": null,
     "value": "Rs 18 per km",
     "group": null,
-    "acts_on": 3,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "11/2022",
+    "doc_id": "riverside-polytechnic-11-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2023-03-01",
+    "starts_on": "2023-01-08",
+    "ends_on": null,
+    "value": "Rs 20 per km",
+    "group": null,
+    "acts_on": 0,
     "link_type": "clear",
+    "number": "4/2023",
+    "doc_id": "riverside-polytechnic-4-2023"
+   },
+   {
+    "kind": "change",
+    "published_on": "2023-04-24",
+    "starts_on": "2023-06-03",
+    "ends_on": null,
+    "value": "Rs 22 per km",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "vague",
     "number": "5/2023",
     "doc_id": "riverside-polytechnic-5-2023"
    },
    {
+    "kind": "change",
+    "published_on": "2023-06-23",
+    "starts_on": "2023-07-28",
+    "ends_on": null,
+    "value": "Rs 8 per km",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "vague",
+    "number": "8/2023",
+    "doc_id": "riverside-polytechnic-8-2023"
+   },
+   {
     "kind": "withdrawal",
-    "published_on": "2023-12-26",
-    "starts_on": null,
+    "published_on": "2023-10-08",
+    "starts_on": "2023-10-08",
     "ends_on": null,
     "value": null,
     "group": null,
-    "acts_on": 3,
+    "acts_on": 2,
     "link_type": "clear",
-    "number": "6/2023",
-    "doc_id": "riverside-polytechnic-6-2023"
+    "number": "9/2023",
+    "doc_id": "riverside-polytechnic-9-2023"
    },
    {
-    "kind": "exception",
-    "published_on": "2024-03-07",
-    "starts_on": "2024-04-04",
+    "kind": "change",
+    "published_on": "2024-01-26",
+    "starts_on": "2024-02-06",
     "ends_on": null,
-    "value": null,
-    "group": "research scholars",
-    "acts_on": 4,
+    "value": "Rs 10 per km",
+    "group": null,
+    "acts_on": 3,
     "link_type": "vague",
     "number": "1/2024",
     "doc_id": "riverside-polytechnic-1-2024"
    },
    {
     "kind": "withdrawal",
-    "published_on": "2024-05-06",
-    "starts_on": null,
+    "published_on": "2024-06-26",
+    "starts_on": "2024-06-07",
     "ends_on": null,
     "value": null,
     "group": null,
-    "acts_on": 4,
+    "acts_on": 5,
     "link_type": "vague",
     "number": "2/2024",
     "doc_id": "riverside-polytechnic-2-2024"
-   },
-   {
-    "kind": "withdrawal",
-    "published_on": "2024-08-21",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
-    "group": null,
-    "acts_on": 2,
-    "link_type": "clear",
-    "number": "3/2024",
-    "doc_id": "riverside-polytechnic-3-2024"
    }
   ]
  },
@@ -923,87 +887,75 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2022-02-19",
-    "starts_on": "2022-02-19",
+    "published_on": "2021-09-12",
+    "starts_on": "2021-09-12",
     "ends_on": null,
-    "value": "Rs 8 per day",
+    "value": "Rs 12 per day",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "1/2022",
-    "doc_id": "riverside-polytechnic-1-2022"
+    "number": "7/2021",
+    "doc_id": "riverside-polytechnic-7-2021"
    },
    {
     "kind": "change",
-    "published_on": "2022-07-12",
-    "starts_on": "2022-05-25",
+    "published_on": "2021-11-26",
+    "starts_on": "2021-10-09",
     "ends_on": null,
-    "value": "Rs 2 per day",
+    "value": "Rs 10 per day",
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
+    "number": "10/2021",
+    "doc_id": "riverside-polytechnic-10-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-02-16",
+    "starts_on": "2022-03-18",
+    "ends_on": null,
+    "value": "Rs 4 per day",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "4/2022",
+    "doc_id": "riverside-polytechnic-4-2022"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2022-07-11",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "Rs 6 per day",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "vague",
     "number": "6/2022",
     "doc_id": "riverside-polytechnic-6-2022"
    },
    {
     "kind": "change",
-    "published_on": "2022-08-25",
-    "starts_on": "2022-09-16",
-    "ends_on": null,
-    "value": "Rs 14 per day",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "9/2022",
-    "doc_id": "riverside-polytechnic-9-2022"
-   },
-   {
-    "kind": "withdrawal",
-    "published_on": "2022-11-21",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
-    "group": null,
-    "acts_on": 2,
-    "link_type": "clear",
-    "number": "11/2022",
-    "doc_id": "riverside-polytechnic-11-2022"
-   },
-   {
-    "kind": "change",
-    "published_on": "2023-03-02",
-    "starts_on": "2022-12-25",
+    "published_on": "2022-09-05",
+    "starts_on": "2022-05-30",
     "ends_on": null,
     "value": "Rs 18 per day",
     "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "1/2023",
-    "doc_id": "riverside-polytechnic-1-2023"
+    "acts_on": 2,
+    "link_type": "vague",
+    "number": "8/2022",
+    "doc_id": "riverside-polytechnic-8-2022"
    },
    {
     "kind": "temporary",
-    "published_on": "2023-05-31",
-    "starts_on": "2023-06-11",
-    "ends_on": "2023-09-01",
+    "published_on": "2022-11-25",
+    "starts_on": "2023-01-01",
+    "ends_on": "2023-02-23",
     "value": "Rs 16 per day",
     "group": null,
     "acts_on": 4,
     "link_type": "clear",
-    "number": "3/2023",
-    "doc_id": "riverside-polytechnic-3-2023"
-   },
-   {
-    "kind": "withdrawal",
-    "published_on": "2023-09-26",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
-    "group": null,
-    "acts_on": 5,
-    "link_type": "clear",
-    "number": "4/2023",
-    "doc_id": "riverside-polytechnic-4-2023"
+    "number": "12/2022",
+    "doc_id": "riverside-polytechnic-12-2022"
    }
   ]
  },
@@ -1014,75 +966,99 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2020-04-21",
-    "starts_on": "2020-04-21",
-    "ends_on": null,
-    "value": "80%",
-    "group": null,
-    "acts_on": null,
-    "link_type": "none",
-    "number": "3/2020",
-    "doc_id": "meadow-public-works-3-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-07-15",
-    "starts_on": "2020-06-07",
-    "ends_on": null,
-    "value": "65%",
-    "group": null,
-    "acts_on": 0,
-    "link_type": "missing",
-    "number": "4/2020",
-    "doc_id": "meadow-public-works-4-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-08-30",
-    "starts_on": "2020-10-14",
+    "published_on": "2022-07-18",
+    "starts_on": "2022-07-18",
     "ends_on": null,
     "value": "90%",
     "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "6/2020",
-    "doc_id": "meadow-public-works-6-2020"
+    "acts_on": null,
+    "link_type": "none",
+    "number": "8/2022",
+    "doc_id": "meadow-public-works-8-2022"
    },
    {
-    "kind": "temporary",
-    "published_on": "2020-10-23",
-    "starts_on": "2020-11-12",
-    "ends_on": "2021-01-18",
+    "kind": "change",
+    "published_on": "2022-10-06",
+    "starts_on": "2022-11-12",
+    "ends_on": null,
+    "value": "85%",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "12/2022",
+    "doc_id": "meadow-public-works-12-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-12-17",
+    "starts_on": "2023-01-10",
+    "ends_on": null,
+    "value": "70%",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "17/2022",
+    "doc_id": "meadow-public-works-17-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2023-04-30",
+    "starts_on": "2023-05-18",
+    "ends_on": null,
     "value": "55%",
     "group": null,
     "acts_on": 2,
     "link_type": "clear",
-    "number": "8/2020",
-    "doc_id": "meadow-public-works-8-2020"
+    "number": "4/2023",
+    "doc_id": "meadow-public-works-4-2023"
    },
    {
-    "kind": "correction",
-    "published_on": "2020-12-24",
-    "starts_on": null,
+    "kind": "change",
+    "published_on": "2023-07-26",
+    "starts_on": "2023-06-08",
     "ends_on": null,
-    "value": "85%",
+    "value": "80%",
     "group": null,
     "acts_on": 3,
-    "link_type": "missing",
-    "number": "9/2020",
-    "doc_id": "meadow-public-works-9-2020"
+    "link_type": "clear",
+    "number": "5/2023",
+    "doc_id": "meadow-public-works-5-2023"
    },
    {
-    "kind": "correction",
-    "published_on": "2021-02-10",
-    "starts_on": "2020-05-12",
+    "kind": "withdrawal",
+    "published_on": "2023-10-04",
+    "starts_on": "0001-01-01",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 1,
     "link_type": "vague",
-    "number": "2/2021",
-    "doc_id": "meadow-public-works-2-2021"
+    "number": "10/2023",
+    "doc_id": "meadow-public-works-10-2023"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2024-01-22",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "65%",
+    "group": null,
+    "acts_on": 4,
+    "link_type": "missing",
+    "number": "1/2024",
+    "doc_id": "meadow-public-works-1-2024"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2024-04-20",
+    "starts_on": "2024-05-17",
+    "ends_on": null,
+    "value": null,
+    "group": "trainees",
+    "acts_on": 4,
+    "link_type": "missing",
+    "number": "5/2024",
+    "doc_id": "meadow-public-works-5-2024"
    }
   ]
  },
@@ -1093,75 +1069,51 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2021-02-19",
-    "starts_on": "2021-02-19",
+    "published_on": "2021-05-22",
+    "starts_on": "2021-05-22",
     "ends_on": null,
-    "value": "50%",
+    "value": "55%",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "2/2021",
-    "doc_id": "riverside-polytechnic-2-2021"
+    "number": "4/2021",
+    "doc_id": "riverside-polytechnic-4-2021"
    },
    {
     "kind": "change",
-    "published_on": "2021-06-11",
-    "starts_on": "2021-06-15",
+    "published_on": "2021-10-11",
+    "starts_on": "2021-06-21",
     "ends_on": null,
     "value": "60%",
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
-    "number": "7/2021",
-    "doc_id": "riverside-polytechnic-7-2021"
+    "number": "8/2021",
+    "doc_id": "riverside-polytechnic-8-2021"
    },
    {
     "kind": "change",
-    "published_on": "2021-10-29",
-    "starts_on": "2021-08-07",
+    "published_on": "2021-12-20",
+    "starts_on": "2021-11-03",
     "ends_on": null,
-    "value": "55%",
+    "value": "75%",
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "10/2021",
-    "doc_id": "riverside-polytechnic-10-2021"
+    "number": "11/2021",
+    "doc_id": "riverside-polytechnic-11-2021"
    },
    {
-    "kind": "correction",
-    "published_on": "2022-03-30",
-    "starts_on": "2021-08-30",
+    "kind": "withdrawal",
+    "published_on": "2022-02-08",
+    "starts_on": "2022-01-27",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 2,
-    "link_type": "clear",
+    "link_type": "vague",
     "number": "3/2022",
     "doc_id": "riverside-polytechnic-3-2022"
-   },
-   {
-    "kind": "temporary",
-    "published_on": "2022-08-08",
-    "starts_on": "2022-09-06",
-    "ends_on": "2022-11-07",
-    "value": "75%",
-    "group": null,
-    "acts_on": 2,
-    "link_type": "clear",
-    "number": "8/2022",
-    "doc_id": "riverside-polytechnic-8-2022"
-   },
-   {
-    "kind": "exception",
-    "published_on": "2022-12-17",
-    "starts_on": "2023-01-08",
-    "ends_on": null,
-    "value": null,
-    "group": "research scholars",
-    "acts_on": 4,
-    "link_type": "clear",
-    "number": "13/2022",
-    "doc_id": "riverside-polytechnic-13-2022"
    }
   ]
  },
@@ -1179,8 +1131,8 @@
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "3/2021",
-    "doc_id": "eastgate-university-3-2021"
+    "number": "1/2021",
+    "doc_id": "eastgate-university-1-2021"
    },
    {
     "kind": "change",
@@ -1191,8 +1143,8 @@
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
-    "number": "6/2021",
-    "doc_id": "eastgate-university-6-2021"
+    "number": "5/2021",
+    "doc_id": "eastgate-university-5-2021"
    },
    {
     "kind": "change",
@@ -1203,8 +1155,8 @@
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "12/2021",
-    "doc_id": "eastgate-university-12-2021"
+    "number": "9/2021",
+    "doc_id": "eastgate-university-9-2021"
    },
    {
     "kind": "correction",
@@ -1227,13 +1179,13 @@
     "group": "visiting members",
     "acts_on": 2,
     "link_type": "clear",
-    "number": "4/2022",
-    "doc_id": "eastgate-university-4-2022"
+    "number": "5/2022",
+    "doc_id": "eastgate-university-5-2022"
    },
    {
     "kind": "withdrawal",
     "published_on": "2022-08-19",
-    "starts_on": null,
+    "starts_on": "2022-07-30",
     "ends_on": null,
     "value": null,
     "group": null,
@@ -1258,8 +1210,8 @@
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "3/2020",
-    "doc_id": "sunrise-training-academy-3-2020"
+    "number": "1/2020",
+    "doc_id": "sunrise-training-academy-1-2020"
    },
    {
     "kind": "change",
@@ -1270,37 +1222,37 @@
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
-    "number": "5/2020",
-    "doc_id": "sunrise-training-academy-5-2020"
+    "number": "4/2020",
+    "doc_id": "sunrise-training-academy-4-2020"
    },
    {
     "kind": "change",
     "published_on": "2020-10-02",
     "starts_on": "2020-10-15",
     "ends_on": null,
-    "value": "Rs 6000 per month",
+    "value": "Rs 4000 per month",
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "11/2020",
-    "doc_id": "sunrise-training-academy-11-2020"
+    "number": "10/2020",
+    "doc_id": "sunrise-training-academy-10-2020"
    },
    {
     "kind": "change",
     "published_on": "2021-01-14",
     "starts_on": "2020-10-09",
     "ends_on": null,
-    "value": "Rs 4500 per month",
+    "value": "Rs 6500 per month",
     "group": null,
     "acts_on": 2,
     "link_type": "missing",
-    "number": "2/2021",
-    "doc_id": "sunrise-training-academy-2-2021"
+    "number": "3/2021",
+    "doc_id": "sunrise-training-academy-3-2021"
    },
    {
     "kind": "withdrawal",
     "published_on": "2021-03-11",
-    "starts_on": null,
+    "starts_on": "2021-03-11",
     "ends_on": null,
     "value": null,
     "group": null,
@@ -1311,27 +1263,27 @@
    },
    {
     "kind": "correction",
-    "published_on": "2021-06-11",
+    "published_on": "2021-06-14",
     "starts_on": null,
     "ends_on": null,
-    "value": "Rs 3500 per month",
+    "value": "Rs 4500 per month",
     "group": null,
-    "acts_on": 1,
+    "acts_on": 2,
     "link_type": "vague",
-    "number": "11/2021",
-    "doc_id": "sunrise-training-academy-11-2021"
+    "number": "10/2021",
+    "doc_id": "sunrise-training-academy-10-2021"
    },
    {
     "kind": "withdrawal",
-    "published_on": "2021-09-03",
-    "starts_on": null,
+    "published_on": "2021-09-09",
+    "starts_on": "2021-07-16",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 2,
     "link_type": "vague",
-    "number": "15/2021",
-    "doc_id": "sunrise-training-academy-15-2021"
+    "number": "16/2021",
+    "doc_id": "sunrise-training-academy-16-2021"
    }
   ]
  },
@@ -1342,22 +1294,22 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2021-02-13",
-    "starts_on": "2021-02-13",
+    "published_on": "2020-12-01",
+    "starts_on": "2020-12-01",
     "ends_on": null,
-    "value": "15 days",
+    "value": "55 days",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "1/2021",
-    "doc_id": "riverside-polytechnic-1-2021"
+    "number": "5/2020",
+    "doc_id": "riverside-polytechnic-5-2020"
    },
    {
     "kind": "change",
-    "published_on": "2021-04-01",
-    "starts_on": "2021-04-23",
+    "published_on": "2021-04-30",
+    "starts_on": "2021-05-26",
     "ends_on": null,
-    "value": "25 days",
+    "value": "85 days",
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
@@ -1366,39 +1318,75 @@
    },
    {
     "kind": "change",
-    "published_on": "2021-05-24",
-    "starts_on": "2021-03-15",
+    "published_on": "2021-08-31",
+    "starts_on": "2021-07-19",
     "ends_on": null,
-    "value": "95 days",
+    "value": "15 days",
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "5/2021",
-    "doc_id": "riverside-polytechnic-5-2021"
+    "number": "6/2021",
+    "doc_id": "riverside-polytechnic-6-2021"
    },
    {
-    "kind": "correction",
-    "published_on": "2021-09-01",
-    "starts_on": "2021-03-31",
+    "kind": "withdrawal",
+    "published_on": "2022-01-14",
+    "starts_on": "2022-01-23",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 1,
     "link_type": "vague",
-    "number": "8/2021",
-    "doc_id": "riverside-polytechnic-8-2021"
+    "number": "2/2022",
+    "doc_id": "riverside-polytechnic-2-2022"
    },
    {
-    "kind": "withdrawal",
-    "published_on": "2021-11-28",
-    "starts_on": null,
+    "kind": "change",
+    "published_on": "2022-06-21",
+    "starts_on": "2022-04-15",
+    "ends_on": null,
+    "value": "35 days",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "5/2022",
+    "doc_id": "riverside-polytechnic-5-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-09-25",
+    "starts_on": "2022-10-13",
+    "ends_on": null,
+    "value": "25 days",
+    "group": null,
+    "acts_on": 4,
+    "link_type": "vague",
+    "number": "9/2022",
+    "doc_id": "riverside-polytechnic-9-2022"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2023-01-22",
+    "starts_on": "2023-01-30",
+    "ends_on": "2023-04-30",
+    "value": "45 days",
+    "group": null,
+    "acts_on": 5,
+    "link_type": "clear",
+    "number": "2/2023",
+    "doc_id": "riverside-polytechnic-2-2023"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2023-06-21",
+    "starts_on": "2023-08-03",
     "ends_on": null,
     "value": null,
-    "group": null,
-    "acts_on": 1,
+    "group": "visiting members",
+    "acts_on": 6,
     "link_type": "clear",
-    "number": "12/2021",
-    "doc_id": "riverside-polytechnic-12-2021"
+    "number": "7/2023",
+    "doc_id": "riverside-polytechnic-7-2023"
    }
   ]
  },
@@ -1409,63 +1397,87 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2020-03-05",
-    "starts_on": "2020-03-05",
+    "published_on": "2020-05-09",
+    "starts_on": "2020-05-09",
     "ends_on": null,
-    "value": "Rs 500",
+    "value": "Rs 900",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "2/2020",
-    "doc_id": "hilltop-research-centre-2-2020"
+    "number": "5/2020",
+    "doc_id": "hilltop-research-centre-5-2020"
    },
    {
     "kind": "change",
-    "published_on": "2020-04-20",
-    "starts_on": "2020-05-24",
+    "published_on": "2020-09-19",
+    "starts_on": "2020-10-08",
     "ends_on": null,
-    "value": "Rs 800",
+    "value": "Rs 200",
     "group": null,
     "acts_on": 0,
-    "link_type": "clear",
-    "number": "4/2020",
-    "doc_id": "hilltop-research-centre-4-2020"
+    "link_type": "missing",
+    "number": "11/2020",
+    "doc_id": "hilltop-research-centre-11-2020"
    },
    {
     "kind": "change",
-    "published_on": "2020-09-06",
-    "starts_on": "2020-06-19",
+    "published_on": "2021-01-05",
+    "starts_on": "2021-02-03",
     "ends_on": null,
-    "value": "Rs 1000",
+    "value": "Rs 600",
     "group": null,
     "acts_on": 1,
-    "link_type": "clear",
-    "number": "8/2020",
-    "doc_id": "hilltop-research-centre-8-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2021-01-02",
-    "starts_on": "2020-12-13",
-    "ends_on": null,
-    "value": "Rs 300",
-    "group": null,
-    "acts_on": 2,
-    "link_type": "missing",
+    "link_type": "vague",
     "number": "1/2021",
     "doc_id": "hilltop-research-centre-1-2021"
    },
    {
-    "kind": "withdrawal",
-    "published_on": "2021-05-08",
+    "kind": "change",
+    "published_on": "2021-05-15",
+    "starts_on": "2021-03-21",
+    "ends_on": null,
+    "value": "Rs 700",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "6/2021",
+    "doc_id": "hilltop-research-centre-6-2021"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2021-07-09",
     "starts_on": null,
     "ends_on": null,
-    "value": null,
+    "value": "Rs 800",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "8/2021",
+    "doc_id": "hilltop-research-centre-8-2021"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2021-09-26",
+    "starts_on": "2021-11-04",
+    "ends_on": "2022-01-15",
+    "value": "Rs 400",
     "group": null,
     "acts_on": 3,
-    "link_type": "vague",
-    "number": "9/2021",
-    "doc_id": "hilltop-research-centre-9-2021"
+    "link_type": "clear",
+    "number": "13/2021",
+    "doc_id": "hilltop-research-centre-13-2021"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2021-11-08",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "Rs 300",
+    "group": null,
+    "acts_on": 3,
+    "link_type": "missing",
+    "number": "15/2021",
+    "doc_id": "hilltop-research-centre-15-2021"
    }
   ]
  },
@@ -1476,87 +1488,99 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2022-06-25",
-    "starts_on": "2022-06-25",
+    "published_on": "2019-10-21",
+    "starts_on": "2019-10-21",
     "ends_on": null,
-    "value": "Rs 8 per km",
+    "value": "Rs 10 per km",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "5/2022",
-    "doc_id": "eastgate-university-5-2022"
+    "number": "6/2019",
+    "doc_id": "eastgate-university-6-2019"
    },
    {
     "kind": "change",
-    "published_on": "2022-09-26",
-    "starts_on": "2022-06-26",
+    "published_on": "2020-01-07",
+    "starts_on": "2020-01-18",
     "ends_on": null,
-    "value": "Rs 24 per km",
+    "value": "Rs 12 per km",
     "group": null,
     "acts_on": 0,
-    "link_type": "vague",
-    "number": "8/2022",
-    "doc_id": "eastgate-university-8-2022"
+    "link_type": "clear",
+    "number": "1/2020",
+    "doc_id": "eastgate-university-1-2020"
    },
    {
     "kind": "change",
-    "published_on": "2023-02-04",
-    "starts_on": "2023-01-12",
+    "published_on": "2020-03-10",
+    "starts_on": "2020-02-16",
     "ends_on": null,
-    "value": "Rs 20 per km",
+    "value": "Rs 8 per km",
     "group": null,
     "acts_on": 1,
-    "link_type": "clear",
-    "number": "1/2023",
-    "doc_id": "eastgate-university-1-2023"
+    "link_type": "missing",
+    "number": "3/2020",
+    "doc_id": "eastgate-university-3-2020"
    },
    {
     "kind": "correction",
-    "published_on": "2023-04-05",
-    "starts_on": "2023-01-25",
+    "published_on": "2020-05-02",
+    "starts_on": "2020-01-23",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 2,
-    "link_type": "vague",
-    "number": "2/2023",
-    "doc_id": "eastgate-university-2-2023"
+    "link_type": "missing",
+    "number": "7/2020",
+    "doc_id": "eastgate-university-7-2020"
    },
    {
     "kind": "change",
-    "published_on": "2023-05-24",
-    "starts_on": "2023-04-03",
+    "published_on": "2020-08-21",
+    "starts_on": "2020-05-02",
     "ends_on": null,
-    "value": "Rs 14 per km",
+    "value": "Rs 16 per km",
     "group": null,
     "acts_on": 2,
-    "link_type": "vague",
-    "number": "3/2023",
-    "doc_id": "eastgate-university-3-2023"
-   },
-   {
-    "kind": "withdrawal",
-    "published_on": "2023-10-29",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
-    "group": null,
-    "acts_on": 1,
     "link_type": "clear",
-    "number": "6/2023",
-    "doc_id": "eastgate-university-6-2023"
+    "number": "11/2020",
+    "doc_id": "eastgate-university-11-2020"
    },
    {
-    "kind": "withdrawal",
-    "published_on": "2024-03-14",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
+    "kind": "temporary",
+    "published_on": "2020-11-22",
+    "starts_on": "2020-12-21",
+    "ends_on": "2021-02-09",
+    "value": "Rs 20 per km",
     "group": null,
     "acts_on": 4,
     "link_type": "clear",
-    "number": "2/2024",
-    "doc_id": "eastgate-university-2-2024"
+    "number": "14/2020",
+    "doc_id": "eastgate-university-14-2020"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2021-04-12",
+    "starts_on": "2020-03-10",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 2,
+    "link_type": "vague",
+    "number": "4/2021",
+    "doc_id": "eastgate-university-4-2021"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2021-09-11",
+    "starts_on": "2021-10-08",
+    "ends_on": null,
+    "value": null,
+    "group": "research scholars",
+    "acts_on": 5,
+    "link_type": "missing",
+    "number": "10/2021",
+    "doc_id": "eastgate-university-10-2021"
    }
   ]
  },
@@ -1567,178 +1591,99 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2019-08-16",
-    "starts_on": "2019-08-16",
-    "ends_on": null,
-    "value": "75 days",
-    "group": null,
-    "acts_on": null,
-    "link_type": "none",
-    "number": "1/2019",
-    "doc_id": "sunrise-training-academy-1-2019"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-01-14",
-    "starts_on": "2020-02-25",
-    "ends_on": null,
-    "value": "95 days",
-    "group": null,
-    "acts_on": 0,
-    "link_type": "vague",
-    "number": "1/2020",
-    "doc_id": "sunrise-training-academy-1-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-04-25",
-    "starts_on": "2020-01-11",
-    "ends_on": null,
-    "value": "15 days",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "missing",
-    "number": "4/2020",
-    "doc_id": "sunrise-training-academy-4-2020"
-   },
-   {
-    "kind": "temporary",
-    "published_on": "2020-09-29",
-    "starts_on": "2020-10-25",
-    "ends_on": "2021-01-19",
-    "value": "65 days",
-    "group": null,
-    "acts_on": 2,
-    "link_type": "clear",
-    "number": "9/2020",
-    "doc_id": "sunrise-training-academy-9-2020"
-   },
-   {
-    "kind": "withdrawal",
-    "published_on": "2021-01-18",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
-    "group": null,
-    "acts_on": 2,
-    "link_type": "vague",
-    "number": "3/2021",
-    "doc_id": "sunrise-training-academy-3-2021"
-   },
-   {
-    "kind": "withdrawal",
-    "published_on": "2021-03-13",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
-    "group": null,
-    "acts_on": 1,
-    "link_type": "vague",
-    "number": "7/2021",
-    "doc_id": "sunrise-training-academy-7-2021"
-   }
-  ]
- },
- {
-  "family_id": "test-21",
-  "organisation": "Meadow Public Works",
-  "topic": "daily allowance",
-  "events": [
-   {
-    "kind": "first",
     "published_on": "2022-01-18",
     "starts_on": "2022-01-18",
     "ends_on": null,
-    "value": "Rs 500 per day",
+    "value": "55 days",
     "group": null,
     "acts_on": null,
     "link_type": "none",
     "number": "1/2022",
-    "doc_id": "meadow-public-works-1-2022"
+    "doc_id": "sunrise-training-academy-1-2022"
    },
    {
     "kind": "change",
     "published_on": "2022-06-23",
     "starts_on": "2022-06-23",
     "ends_on": null,
-    "value": "Rs 700 per day",
+    "value": "65 days",
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
-    "number": "6/2022",
-    "doc_id": "meadow-public-works-6-2022"
+    "number": "5/2022",
+    "doc_id": "sunrise-training-academy-5-2022"
    },
    {
     "kind": "change",
     "published_on": "2022-08-02",
     "starts_on": "2022-04-19",
     "ends_on": null,
-    "value": "Rs 450 per day",
+    "value": "85 days",
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "9/2022",
-    "doc_id": "meadow-public-works-9-2022"
+    "number": "7/2022",
+    "doc_id": "sunrise-training-academy-7-2022"
    },
    {
     "kind": "withdrawal",
     "published_on": "2023-01-07",
-    "starts_on": null,
+    "starts_on": "2023-01-07",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 2,
     "link_type": "vague",
     "number": "1/2023",
-    "doc_id": "meadow-public-works-1-2023"
+    "doc_id": "sunrise-training-academy-1-2023"
    },
    {
     "kind": "change",
     "published_on": "2023-02-28",
-    "starts_on": "2022-11-09",
+    "starts_on": "2023-01-07",
     "ends_on": null,
-    "value": "Rs 350 per day",
+    "value": "95 days",
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "5/2023",
-    "doc_id": "meadow-public-works-5-2023"
+    "number": "3/2023",
+    "doc_id": "sunrise-training-academy-3-2023"
    },
    {
     "kind": "change",
     "published_on": "2023-05-31",
     "starts_on": "2023-07-02",
     "ends_on": null,
-    "value": "Rs 300 per day",
+    "value": "15 days",
     "group": null,
     "acts_on": 4,
     "link_type": "vague",
-    "number": "8/2023",
-    "doc_id": "meadow-public-works-8-2023"
+    "number": "5/2023",
+    "doc_id": "sunrise-training-academy-5-2023"
    },
    {
     "kind": "correction",
     "published_on": "2023-07-29",
     "starts_on": null,
     "ends_on": null,
-    "value": "Rs 550 per day",
+    "value": "35 days",
     "group": null,
     "acts_on": 5,
     "link_type": "vague",
-    "number": "10/2023",
-    "doc_id": "meadow-public-works-10-2023"
+    "number": "6/2023",
+    "doc_id": "sunrise-training-academy-6-2023"
    },
    {
     "kind": "temporary",
     "published_on": "2023-09-09",
     "starts_on": "2023-10-01",
     "ends_on": "2023-12-19",
-    "value": "Rs 400 per day",
+    "value": "45 days",
     "group": null,
     "acts_on": 5,
     "link_type": "clear",
-    "number": "12/2023",
-    "doc_id": "meadow-public-works-12-2023"
+    "number": "8/2023",
+    "doc_id": "sunrise-training-academy-8-2023"
    },
    {
     "kind": "exception",
@@ -1750,50 +1695,50 @@
     "acts_on": 7,
     "link_type": "missing",
     "number": "1/2024",
-    "doc_id": "meadow-public-works-1-2024"
+    "doc_id": "sunrise-training-academy-1-2024"
    }
   ]
  },
  {
-  "family_id": "test-22",
-  "organisation": "Sunrise Training Academy",
-  "topic": "parking charge",
+  "family_id": "test-21",
+  "organisation": "Meadow Public Works",
+  "topic": "daily allowance",
   "events": [
    {
     "kind": "first",
     "published_on": "2022-07-08",
     "starts_on": "2022-07-08",
     "ends_on": null,
-    "value": "Rs 150 per month",
+    "value": "Rs 350 per day",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "5/2022",
-    "doc_id": "sunrise-training-academy-5-2022"
+    "number": "7/2022",
+    "doc_id": "meadow-public-works-7-2022"
    },
    {
     "kind": "change",
     "published_on": "2022-12-02",
     "starts_on": "2022-09-26",
     "ends_on": null,
-    "value": "Rs 400 per month",
+    "value": "Rs 600 per day",
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
-    "number": "9/2022",
-    "doc_id": "sunrise-training-academy-9-2022"
+    "number": "16/2022",
+    "doc_id": "meadow-public-works-16-2022"
    },
    {
     "kind": "change",
     "published_on": "2023-03-28",
     "starts_on": "2023-01-05",
     "ends_on": null,
-    "value": "Rs 250 per month",
+    "value": "Rs 450 per day",
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
     "number": "2/2023",
-    "doc_id": "sunrise-training-academy-2-2023"
+    "doc_id": "meadow-public-works-2-2023"
    },
    {
     "kind": "correction",
@@ -1804,8 +1749,8 @@
     "group": null,
     "acts_on": 1,
     "link_type": "vague",
-    "number": "3/2023",
-    "doc_id": "sunrise-training-academy-3-2023"
+    "number": "7/2023",
+    "doc_id": "meadow-public-works-7-2023"
    },
    {
     "kind": "exception",
@@ -1816,8 +1761,8 @@
     "group": "research scholars",
     "acts_on": 2,
     "link_type": "vague",
-    "number": "4/2023",
-    "doc_id": "sunrise-training-academy-4-2023"
+    "number": "12/2023",
+    "doc_id": "meadow-public-works-12-2023"
    },
    {
     "kind": "correction",
@@ -1828,75 +1773,75 @@
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "1/2024",
-    "doc_id": "sunrise-training-academy-1-2024"
+    "number": "3/2024",
+    "doc_id": "meadow-public-works-3-2024"
    }
   ]
  },
  {
-  "family_id": "test-23",
-  "organisation": "Hilltop Research Centre",
-  "topic": "daily allowance",
+  "family_id": "test-22",
+  "organisation": "Sunrise Training Academy",
+  "topic": "parking charge",
   "events": [
    {
     "kind": "first",
     "published_on": "2019-12-23",
     "starts_on": "2019-12-23",
     "ends_on": null,
-    "value": "Rs 700 per day",
+    "value": "Rs 500 per month",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "3/2019",
-    "doc_id": "hilltop-research-centre-3-2019"
+    "number": "2/2019",
+    "doc_id": "sunrise-training-academy-2-2019"
    },
    {
     "kind": "change",
     "published_on": "2020-04-12",
     "starts_on": "2020-01-05",
     "ends_on": null,
-    "value": "Rs 350 per day",
+    "value": "Rs 150 per month",
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
     "number": "3/2020",
-    "doc_id": "hilltop-research-centre-3-2020"
+    "doc_id": "sunrise-training-academy-3-2020"
    },
    {
     "kind": "change",
     "published_on": "2020-06-11",
     "starts_on": "2020-04-27",
     "ends_on": null,
-    "value": "Rs 300 per day",
+    "value": "Rs 100 per month",
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "5/2020",
-    "doc_id": "hilltop-research-centre-5-2020"
+    "number": "6/2020",
+    "doc_id": "sunrise-training-academy-6-2020"
    },
    {
     "kind": "change",
     "published_on": "2020-08-08",
     "starts_on": "2020-08-11",
     "ends_on": null,
-    "value": "Rs 550 per day",
+    "value": "Rs 350 per month",
     "group": null,
     "acts_on": 2,
     "link_type": "vague",
     "number": "7/2020",
-    "doc_id": "hilltop-research-centre-7-2020"
+    "doc_id": "sunrise-training-academy-7-2020"
    },
    {
     "kind": "change",
     "published_on": "2021-01-02",
     "starts_on": "2020-11-29",
     "ends_on": null,
-    "value": "Rs 400 per day",
+    "value": "Rs 200 per month",
     "group": null,
     "acts_on": 3,
     "link_type": "clear",
     "number": "2/2021",
-    "doc_id": "hilltop-research-centre-2-2021"
+    "doc_id": "sunrise-training-academy-2-2021"
    },
    {
     "kind": "correction",
@@ -1907,8 +1852,8 @@
     "group": null,
     "acts_on": 1,
     "link_type": "vague",
-    "number": "10/2021",
-    "doc_id": "hilltop-research-centre-10-2021"
+    "number": "9/2021",
+    "doc_id": "sunrise-training-academy-9-2021"
    },
    {
     "kind": "exception",
@@ -1919,6 +1864,109 @@
     "group": "visiting members",
     "acts_on": 4,
     "link_type": "missing",
+    "number": "13/2021",
+    "doc_id": "sunrise-training-academy-13-2021"
+   }
+  ]
+ },
+ {
+  "family_id": "test-23",
+  "organisation": "Hilltop Research Centre",
+  "topic": "daily allowance",
+  "events": [
+   {
+    "kind": "first",
+    "published_on": "2020-01-15",
+    "starts_on": "2020-01-15",
+    "ends_on": null,
+    "value": "Rs 300 per day",
+    "group": null,
+    "acts_on": null,
+    "link_type": "none",
+    "number": "2/2020",
+    "doc_id": "hilltop-research-centre-2-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-05-10",
+    "starts_on": "2020-06-05",
+    "ends_on": null,
+    "value": "Rs 700 per day",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "6/2020",
+    "doc_id": "hilltop-research-centre-6-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-09-30",
+    "starts_on": "2020-08-03",
+    "ends_on": null,
+    "value": "Rs 450 per day",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "12/2020",
+    "doc_id": "hilltop-research-centre-12-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-11-11",
+    "starts_on": "2020-12-06",
+    "ends_on": null,
+    "value": "Rs 600 per day",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "13/2020",
+    "doc_id": "hilltop-research-centre-13-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-01-13",
+    "starts_on": "2020-09-30",
+    "ends_on": null,
+    "value": "Rs 400 per day",
+    "group": null,
+    "acts_on": 3,
+    "link_type": "clear",
+    "number": "2/2021",
+    "doc_id": "hilltop-research-centre-2-2021"
+   },
+   {
+    "kind": "withdrawal",
+    "published_on": "2021-03-30",
+    "starts_on": "2021-04-12",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 4,
+    "link_type": "vague",
+    "number": "5/2021",
+    "doc_id": "hilltop-research-centre-5-2021"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2021-07-18",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "Rs 500 per day",
+    "group": null,
+    "acts_on": 3,
+    "link_type": "vague",
+    "number": "9/2021",
+    "doc_id": "hilltop-research-centre-9-2021"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2021-10-29",
+    "starts_on": "2021-12-02",
+    "ends_on": null,
+    "value": null,
+    "group": "trainees",
+    "acts_on": 3,
+    "link_type": "vague",
     "number": "14/2021",
     "doc_id": "hilltop-research-centre-14-2021"
    }
@@ -1931,99 +1979,87 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2020-01-15",
-    "starts_on": "2020-01-15",
-    "ends_on": null,
-    "value": "Rs 8 per km",
-    "group": null,
-    "acts_on": null,
-    "link_type": "none",
-    "number": "2/2020",
-    "doc_id": "sunrise-training-academy-2-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-05-10",
-    "starts_on": "2020-06-05",
-    "ends_on": null,
-    "value": "Rs 24 per km",
-    "group": null,
-    "acts_on": 0,
-    "link_type": "clear",
-    "number": "6/2020",
-    "doc_id": "sunrise-training-academy-6-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-09-30",
-    "starts_on": "2020-08-03",
+    "published_on": "2022-07-11",
+    "starts_on": "2022-07-11",
     "ends_on": null,
     "value": "Rs 14 per km",
     "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "10/2020",
-    "doc_id": "sunrise-training-academy-10-2020"
+    "acts_on": null,
+    "link_type": "none",
+    "number": "6/2022",
+    "doc_id": "sunrise-training-academy-6-2022"
    },
    {
     "kind": "change",
-    "published_on": "2020-11-11",
-    "starts_on": "2020-12-06",
+    "published_on": "2022-10-10",
+    "starts_on": "2022-09-09",
     "ends_on": null,
     "value": "Rs 20 per km",
     "group": null,
-    "acts_on": 2,
-    "link_type": "clear",
-    "number": "12/2020",
-    "doc_id": "sunrise-training-academy-12-2020"
+    "acts_on": 0,
+    "link_type": "vague",
+    "number": "9/2022",
+    "doc_id": "sunrise-training-academy-9-2022"
    },
    {
     "kind": "change",
-    "published_on": "2021-01-13",
-    "starts_on": "2020-09-30",
+    "published_on": "2023-02-12",
+    "starts_on": "2022-11-12",
     "ends_on": null,
-    "value": "Rs 12 per km",
+    "value": "Rs 22 per km",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "vague",
+    "number": "2/2023",
+    "doc_id": "sunrise-training-academy-2-2023"
+   },
+   {
+    "kind": "change",
+    "published_on": "2023-05-30",
+    "starts_on": "2023-02-05",
+    "ends_on": null,
+    "value": "Rs 24 per km",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "4/2023",
+    "doc_id": "sunrise-training-academy-4-2023"
+   },
+   {
+    "kind": "change",
+    "published_on": "2023-08-16",
+    "starts_on": "2023-08-22",
+    "ends_on": null,
+    "value": "Rs 8 per km",
     "group": null,
     "acts_on": 3,
     "link_type": "clear",
-    "number": "1/2021",
-    "doc_id": "sunrise-training-academy-1-2021"
+    "number": "7/2023",
+    "doc_id": "sunrise-training-academy-7-2023"
    },
    {
     "kind": "withdrawal",
-    "published_on": "2021-03-30",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
-    "group": null,
-    "acts_on": 4,
-    "link_type": "vague",
-    "number": "8/2021",
-    "doc_id": "sunrise-training-academy-8-2021"
-   },
-   {
-    "kind": "correction",
-    "published_on": "2021-07-18",
-    "starts_on": "2020-05-26",
+    "published_on": "2024-01-22",
+    "starts_on": "2023-12-17",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 1,
     "link_type": "vague",
-    "number": "13/2021",
-    "doc_id": "sunrise-training-academy-13-2021"
+    "number": "2/2024",
+    "doc_id": "sunrise-training-academy-2-2024"
    },
    {
-    "kind": "exception",
-    "published_on": "2021-10-29",
-    "starts_on": "2021-12-02",
-    "ends_on": null,
-    "value": null,
-    "group": "trainees",
-    "acts_on": 3,
-    "link_type": "vague",
-    "number": "17/2021",
-    "doc_id": "sunrise-training-academy-17-2021"
+    "kind": "temporary",
+    "published_on": "2024-03-05",
+    "starts_on": "2024-04-10",
+    "ends_on": "2024-06-05",
+    "value": "Rs 12 per km",
+    "group": null,
+    "acts_on": 4,
+    "link_type": "clear",
+    "number": "3/2024",
+    "doc_id": "sunrise-training-academy-3-2024"
    }
   ]
  },
@@ -2034,87 +2070,123 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2022-07-11",
-    "starts_on": "2022-07-11",
+    "published_on": "2021-12-05",
+    "starts_on": "2021-12-05",
     "ends_on": null,
-    "value": "Rs 500",
+    "value": "Rs 400",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "8/2022",
-    "doc_id": "meadow-public-works-8-2022"
+    "number": "9/2021",
+    "doc_id": "meadow-public-works-9-2021"
    },
    {
     "kind": "change",
-    "published_on": "2022-10-10",
-    "starts_on": "2022-09-09",
+    "published_on": "2022-02-12",
+    "starts_on": "2022-03-26",
     "ends_on": null,
-    "value": "Rs 800",
+    "value": "Rs 500",
     "group": null,
     "acts_on": 0,
-    "link_type": "vague",
-    "number": "12/2022",
-    "doc_id": "meadow-public-works-12-2022"
+    "link_type": "clear",
+    "number": "3/2022",
+    "doc_id": "meadow-public-works-3-2022"
    },
    {
     "kind": "change",
-    "published_on": "2023-02-12",
-    "starts_on": "2022-11-12",
+    "published_on": "2022-05-18",
+    "starts_on": "2022-03-01",
     "ends_on": null,
     "value": "Rs 900",
     "group": null,
     "acts_on": 1,
-    "link_type": "vague",
-    "number": "3/2023",
-    "doc_id": "meadow-public-works-3-2023"
-   },
-   {
-    "kind": "change",
-    "published_on": "2023-05-30",
-    "starts_on": "2023-02-05",
-    "ends_on": null,
-    "value": "Rs 1000",
-    "group": null,
-    "acts_on": 2,
     "link_type": "clear",
-    "number": "7/2023",
-    "doc_id": "meadow-public-works-7-2023"
-   },
-   {
-    "kind": "change",
-    "published_on": "2023-08-16",
-    "starts_on": "2023-08-22",
-    "ends_on": null,
-    "value": "Rs 200",
-    "group": null,
-    "acts_on": 3,
-    "link_type": "clear",
-    "number": "11/2023",
-    "doc_id": "meadow-public-works-11-2023"
+    "number": "5/2022",
+    "doc_id": "meadow-public-works-5-2022"
    },
    {
     "kind": "withdrawal",
-    "published_on": "2024-01-22",
-    "starts_on": null,
+    "published_on": "2022-09-19",
+    "starts_on": "2022-07-23",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 1,
     "link_type": "vague",
+    "number": "10/2022",
+    "doc_id": "meadow-public-works-10-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-10-31",
+    "starts_on": "2022-10-04",
+    "ends_on": null,
+    "value": "Rs 200",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "14/2022",
+    "doc_id": "meadow-public-works-14-2022"
+   },
+   {
+    "kind": "withdrawal",
+    "published_on": "2022-12-21",
+    "starts_on": "2023-01-24",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 4,
+    "link_type": "vague",
+    "number": "18/2022",
+    "doc_id": "meadow-public-works-18-2022"
+   },
+   {
+    "kind": "change",
+    "published_on": "2023-04-13",
+    "starts_on": "2023-01-24",
+    "ends_on": null,
+    "value": "Rs 1000",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "3/2023",
+    "doc_id": "meadow-public-works-3-2023"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2023-09-10",
+    "starts_on": "2023-02-20",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 6,
+    "link_type": "missing",
+    "number": "8/2023",
+    "doc_id": "meadow-public-works-8-2023"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2024-01-26",
+    "starts_on": "2024-03-01",
+    "ends_on": "2024-05-24",
+    "value": "Rs 300",
+    "group": null,
+    "acts_on": 6,
+    "link_type": "clear",
     "number": "2/2024",
     "doc_id": "meadow-public-works-2-2024"
    },
    {
-    "kind": "temporary",
-    "published_on": "2024-04-13",
-    "starts_on": "2024-05-09",
-    "ends_on": "2024-06-30",
-    "value": "Rs 400",
-    "group": null,
-    "acts_on": 4,
-    "link_type": "vague",
-    "number": "3/2024",
-    "doc_id": "meadow-public-works-3-2024"
+    "kind": "exception",
+    "published_on": "2024-04-20",
+    "starts_on": "2024-05-17",
+    "ends_on": null,
+    "value": null,
+    "group": "visiting members",
+    "acts_on": 8,
+    "link_type": "missing",
+    "number": "6/2024",
+    "doc_id": "meadow-public-works-6-2024"
    }
   ]
  },
@@ -2125,99 +2197,87 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2020-06-24",
-    "starts_on": "2020-06-24",
-    "ends_on": null,
-    "value": "Rs 700 per day",
-    "group": null,
-    "acts_on": null,
-    "link_type": "none",
-    "number": "4/2020",
-    "doc_id": "eastgate-university-4-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-08-13",
-    "starts_on": "2020-09-10",
-    "ends_on": null,
-    "value": "Rs 550 per day",
-    "group": null,
-    "acts_on": 0,
-    "link_type": "clear",
-    "number": "5/2020",
-    "doc_id": "eastgate-university-5-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-10-21",
-    "starts_on": "2020-07-08",
+    "published_on": "2021-04-02",
+    "starts_on": "2021-04-02",
     "ends_on": null,
     "value": "Rs 650 per day",
     "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "7/2020",
-    "doc_id": "eastgate-university-7-2020"
-   },
-   {
-    "kind": "correction",
-    "published_on": "2021-02-22",
-    "starts_on": "2020-06-25",
-    "ends_on": null,
-    "value": null,
-    "group": null,
-    "acts_on": 2,
-    "link_type": "missing",
-    "number": "2/2021",
-    "doc_id": "eastgate-university-2-2021"
+    "acts_on": null,
+    "link_type": "none",
+    "number": "3/2021",
+    "doc_id": "eastgate-university-3-2021"
    },
    {
     "kind": "change",
-    "published_on": "2021-05-12",
-    "starts_on": "2021-01-15",
+    "published_on": "2021-07-21",
+    "starts_on": "2021-06-07",
     "ends_on": null,
-    "value": "Rs 600 per day",
+    "value": "Rs 350 per day",
     "group": null,
-    "acts_on": 2,
-    "link_type": "clear",
-    "number": "5/2021",
-    "doc_id": "eastgate-university-5-2021"
-   },
-   {
-    "kind": "temporary",
-    "published_on": "2021-06-23",
-    "starts_on": "2021-06-26",
-    "ends_on": "2021-08-17",
-    "value": "Rs 400 per day",
-    "group": null,
-    "acts_on": 4,
+    "acts_on": 0,
     "link_type": "clear",
     "number": "7/2021",
     "doc_id": "eastgate-university-7-2021"
    },
    {
-    "kind": "exception",
-    "published_on": "2021-08-13",
-    "starts_on": "2021-08-23",
+    "kind": "change",
+    "published_on": "2021-09-01",
+    "starts_on": "2021-09-09",
     "ends_on": null,
-    "value": null,
-    "group": "research scholars",
-    "acts_on": 5,
-    "link_type": "missing",
-    "number": "11/2021",
-    "doc_id": "eastgate-university-11-2021"
+    "value": "Rs 550 per day",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "8/2021",
+    "doc_id": "eastgate-university-8-2021"
    },
    {
-    "kind": "withdrawal",
-    "published_on": "2021-11-30",
+    "kind": "change",
+    "published_on": "2021-12-24",
+    "starts_on": "2021-10-14",
+    "ends_on": null,
+    "value": "Rs 700 per day",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "12/2021",
+    "doc_id": "eastgate-university-12-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-03-15",
+    "starts_on": "2022-02-16",
+    "ends_on": null,
+    "value": "Rs 300 per day",
+    "group": null,
+    "acts_on": 3,
+    "link_type": "vague",
+    "number": "3/2022",
+    "doc_id": "eastgate-university-3-2022"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2022-05-16",
     "starts_on": null,
     "ends_on": null,
-    "value": null,
+    "value": "Rs 400 per day",
     "group": null,
-    "acts_on": 5,
+    "acts_on": 1,
     "link_type": "vague",
-    "number": "15/2021",
-    "doc_id": "eastgate-university-15-2021"
+    "number": "4/2022",
+    "doc_id": "eastgate-university-4-2022"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2022-10-10",
+    "starts_on": "2022-11-01",
+    "ends_on": null,
+    "value": null,
+    "group": "visiting members",
+    "acts_on": 4,
+    "link_type": "clear",
+    "number": "8/2022",
+    "doc_id": "eastgate-university-8-2022"
    }
   ]
  },
@@ -2228,63 +2288,75 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2020-05-19",
-    "starts_on": "2020-05-19",
+    "published_on": "2020-09-25",
+    "starts_on": "2020-09-25",
     "ends_on": null,
-    "value": "Rs 12 per day",
+    "value": "Rs 14 per day",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "7/2020",
-    "doc_id": "sunrise-training-academy-7-2020"
+    "number": "9/2020",
+    "doc_id": "sunrise-training-academy-9-2020"
    },
    {
     "kind": "change",
-    "published_on": "2020-07-18",
-    "starts_on": "2020-05-23",
+    "published_on": "2021-01-01",
+    "starts_on": "2020-11-06",
+    "ends_on": null,
+    "value": "Rs 12 per day",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "1/2021",
+    "doc_id": "sunrise-training-academy-1-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-05-06",
+    "starts_on": "2021-06-15",
     "ends_on": null,
     "value": "Rs 18 per day",
     "group": null,
-    "acts_on": 0,
-    "link_type": "vague",
-    "number": "8/2020",
-    "doc_id": "sunrise-training-academy-8-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-12-16",
-    "starts_on": "2020-10-26",
-    "ends_on": null,
-    "value": "Rs 16 per day",
-    "group": null,
     "acts_on": 1,
     "link_type": "vague",
-    "number": "14/2020",
-    "doc_id": "sunrise-training-academy-14-2020"
-   },
-   {
-    "kind": "exception",
-    "published_on": "2021-02-18",
-    "starts_on": "2021-02-23",
-    "ends_on": null,
-    "value": null,
-    "group": "research scholars",
-    "acts_on": 2,
-    "link_type": "clear",
-    "number": "5/2021",
-    "doc_id": "sunrise-training-academy-5-2021"
+    "number": "7/2021",
+    "doc_id": "sunrise-training-academy-7-2021"
    },
    {
     "kind": "correction",
-    "published_on": "2021-06-08",
-    "starts_on": "2020-06-06",
+    "published_on": "2021-09-07",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "Rs 6 per day",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "15/2021",
+    "doc_id": "sunrise-training-academy-15-2021"
+   },
+   {
+    "kind": "withdrawal",
+    "published_on": "2021-12-26",
+    "starts_on": "0001-01-01",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 1,
+    "link_type": "vague",
+    "number": "20/2021",
+    "doc_id": "sunrise-training-academy-20-2021"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2022-03-15",
+    "starts_on": "2022-04-18",
+    "ends_on": "2022-06-07",
+    "value": "Rs 8 per day",
+    "group": null,
+    "acts_on": 2,
     "link_type": "missing",
-    "number": "10/2021",
-    "doc_id": "sunrise-training-academy-10-2021"
+    "number": "3/2022",
+    "doc_id": "sunrise-training-academy-3-2022"
    }
   ]
  },
@@ -2295,72 +2367,72 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2021-01-31",
-    "starts_on": "2021-01-31",
+    "published_on": "2020-12-18",
+    "starts_on": "2020-12-18",
     "ends_on": null,
-    "value": "Rs 400 per month",
+    "value": "Rs 250 per month",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "1/2021",
-    "doc_id": "meadow-public-works-1-2021"
+    "number": "4/2020",
+    "doc_id": "meadow-public-works-4-2020"
    },
    {
     "kind": "change",
-    "published_on": "2021-04-25",
-    "starts_on": "2021-02-01",
+    "published_on": "2021-02-22",
+    "starts_on": "2020-12-19",
     "ends_on": null,
-    "value": "Rs 350 per month",
+    "value": "Rs 150 per month",
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
-    "number": "3/2021",
-    "doc_id": "meadow-public-works-3-2021"
+    "number": "2/2021",
+    "doc_id": "meadow-public-works-2-2021"
    },
    {
     "kind": "change",
-    "published_on": "2021-07-24",
-    "starts_on": "2021-06-29",
+    "published_on": "2021-06-14",
+    "starts_on": "2021-06-26",
     "ends_on": null,
-    "value": "Rs 500 per month",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "vague",
-    "number": "4/2021",
-    "doc_id": "meadow-public-works-4-2021"
-   },
-   {
-    "kind": "temporary",
-    "published_on": "2021-09-20",
-    "starts_on": "2021-10-26",
-    "ends_on": "2021-12-18",
     "value": "Rs 200 per month",
     "group": null,
-    "acts_on": 2,
+    "acts_on": 1,
     "link_type": "clear",
     "number": "5/2021",
     "doc_id": "meadow-public-works-5-2021"
    },
    {
-    "kind": "correction",
-    "published_on": "2022-01-19",
-    "starts_on": null,
+    "kind": "change",
+    "published_on": "2021-10-29",
+    "starts_on": "2021-09-28",
     "ends_on": null,
-    "value": "Rs 450 per month",
+    "value": "Rs 300 per month",
     "group": null,
     "acts_on": 2,
-    "link_type": "vague",
-    "number": "2/2022",
-    "doc_id": "meadow-public-works-2-2022"
+    "link_type": "clear",
+    "number": "8/2021",
+    "doc_id": "meadow-public-works-8-2021"
    },
    {
     "kind": "withdrawal",
-    "published_on": "2022-04-28",
-    "starts_on": null,
+    "published_on": "2022-01-12",
+    "starts_on": "0001-01-01",
     "ends_on": null,
     "value": null,
     "group": null,
-    "acts_on": 1,
+    "acts_on": 3,
+    "link_type": "vague",
+    "number": "1/2022",
+    "doc_id": "meadow-public-works-1-2022"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2022-02-25",
+    "starts_on": "2022-02-27",
+    "ends_on": "2022-04-30",
+    "value": "Rs 350 per month",
+    "group": null,
+    "acts_on": 2,
     "link_type": "clear",
     "number": "4/2022",
     "doc_id": "meadow-public-works-4-2022"
@@ -2374,75 +2446,51 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2021-04-15",
-    "starts_on": "2021-04-15",
-    "ends_on": null,
-    "value": "Rs 4500 per month",
-    "group": null,
-    "acts_on": null,
-    "link_type": "none",
-    "number": "6/2021",
-    "doc_id": "hilltop-research-centre-6-2021"
-   },
-   {
-    "kind": "change",
-    "published_on": "2021-06-01",
-    "starts_on": "2021-04-16",
-    "ends_on": null,
-    "value": "Rs 6000 per month",
-    "group": null,
-    "acts_on": 0,
-    "link_type": "missing",
-    "number": "11/2021",
-    "doc_id": "hilltop-research-centre-11-2021"
-   },
-   {
-    "kind": "change",
-    "published_on": "2021-08-28",
-    "starts_on": "2021-07-31",
-    "ends_on": null,
-    "value": "Rs 3500 per month",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "16/2021",
-    "doc_id": "hilltop-research-centre-16-2021"
-   },
-   {
-    "kind": "change",
-    "published_on": "2021-12-07",
-    "starts_on": "2021-09-15",
+    "published_on": "2019-09-07",
+    "starts_on": "2019-09-07",
     "ends_on": null,
     "value": "Rs 3000 per month",
     "group": null,
-    "acts_on": 2,
-    "link_type": "clear",
-    "number": "20/2021",
-    "doc_id": "hilltop-research-centre-20-2021"
+    "acts_on": null,
+    "link_type": "none",
+    "number": "1/2019",
+    "doc_id": "hilltop-research-centre-1-2019"
    },
    {
-    "kind": "correction",
-    "published_on": "2022-04-15",
-    "starts_on": "2021-04-30",
+    "kind": "change",
+    "published_on": "2020-01-11",
+    "starts_on": "2020-02-01",
+    "ends_on": null,
+    "value": "Rs 3500 per month",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "1/2020",
+    "doc_id": "hilltop-research-centre-1-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-05-14",
+    "starts_on": "2020-04-05",
+    "ends_on": null,
+    "value": "Rs 6000 per month",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "7/2020",
+    "doc_id": "hilltop-research-centre-7-2020"
+   },
+   {
+    "kind": "withdrawal",
+    "published_on": "2020-08-28",
+    "starts_on": "2020-08-28",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "2/2022",
-    "doc_id": "hilltop-research-centre-2-2022"
-   },
-   {
-    "kind": "withdrawal",
-    "published_on": "2022-06-20",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
-    "group": null,
-    "acts_on": 2,
-    "link_type": "clear",
-    "number": "4/2022",
-    "doc_id": "hilltop-research-centre-4-2022"
+    "number": "10/2020",
+    "doc_id": "hilltop-research-centre-10-2020"
    }
   ]
  },
@@ -2453,10 +2501,10 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2019-01-17",
-    "starts_on": "2019-01-17",
+    "published_on": "2019-08-27",
+    "starts_on": "2019-08-27",
     "ends_on": null,
-    "value": "Rs 14 per day",
+    "value": "Rs 6 per day",
     "group": null,
     "acts_on": null,
     "link_type": "none",
@@ -2465,10 +2513,10 @@
    },
    {
     "kind": "change",
-    "published_on": "2019-06-12",
-    "starts_on": "2019-04-28",
+    "published_on": "2019-10-27",
+    "starts_on": "2019-09-18",
     "ends_on": null,
-    "value": "Rs 12 per day",
+    "value": "Rs 10 per day",
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
@@ -2477,63 +2525,63 @@
    },
    {
     "kind": "change",
-    "published_on": "2019-10-02",
-    "starts_on": "2019-06-18",
+    "published_on": "2020-04-04",
+    "starts_on": "2020-01-01",
     "ends_on": null,
     "value": "Rs 2 per day",
     "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "3/2019",
-    "doc_id": "meadow-public-works-3-2019"
+    "number": "1/2020",
+    "doc_id": "meadow-public-works-1-2020"
    },
    {
     "kind": "withdrawal",
-    "published_on": "2020-02-03",
-    "starts_on": null,
+    "published_on": "2020-09-02",
+    "starts_on": "0001-01-01",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "2/2020",
+    "doc_id": "meadow-public-works-2-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-12-14",
+    "starts_on": "2020-08-27",
+    "ends_on": null,
+    "value": "Rs 4 per day",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "3/2020",
+    "doc_id": "meadow-public-works-3-2020"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2021-05-05",
+    "starts_on": "2019-12-12",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 2,
     "link_type": "clear",
-    "number": "1/2020",
-    "doc_id": "meadow-public-works-1-2020"
+    "number": "4/2021",
+    "doc_id": "meadow-public-works-4-2021"
    },
    {
-    "kind": "temporary",
-    "published_on": "2020-04-05",
-    "starts_on": "2020-04-20",
-    "ends_on": "2020-06-19",
-    "value": "Rs 6 per day",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "missing",
-    "number": "2/2020",
-    "doc_id": "meadow-public-works-2-2020"
-   },
-   {
-    "kind": "correction",
-    "published_on": "2020-08-29",
-    "starts_on": "2019-05-18",
+    "kind": "withdrawal",
+    "published_on": "2021-08-02",
+    "starts_on": "2021-08-02",
     "ends_on": null,
     "value": null,
     "group": null,
-    "acts_on": 1,
-    "link_type": "vague",
-    "number": "5/2020",
-    "doc_id": "meadow-public-works-5-2020"
-   },
-   {
-    "kind": "exception",
-    "published_on": "2020-10-13",
-    "starts_on": "2020-11-11",
-    "ends_on": null,
-    "value": null,
-    "group": "trainees",
     "acts_on": 4,
-    "link_type": "clear",
-    "number": "7/2020",
-    "doc_id": "meadow-public-works-7-2020"
+    "link_type": "vague",
+    "number": "6/2021",
+    "doc_id": "meadow-public-works-6-2021"
    }
   ]
  },
@@ -2544,87 +2592,63 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2020-01-21",
-    "starts_on": "2020-01-21",
-    "ends_on": null,
-    "value": "Rs 150 per month",
-    "group": null,
-    "acts_on": null,
-    "link_type": "none",
-    "number": "1/2020",
-    "doc_id": "eastgate-university-1-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-05-16",
-    "starts_on": "2020-06-06",
-    "ends_on": null,
-    "value": "Rs 400 per month",
-    "group": null,
-    "acts_on": 0,
-    "link_type": "vague",
-    "number": "3/2020",
-    "doc_id": "eastgate-university-3-2020"
-   },
-   {
-    "kind": "change",
-    "published_on": "2020-10-16",
-    "starts_on": "2020-07-27",
+    "published_on": "2019-07-28",
+    "starts_on": "2019-07-28",
     "ends_on": null,
     "value": "Rs 250 per month",
     "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "6/2020",
-    "doc_id": "eastgate-university-6-2020"
+    "acts_on": null,
+    "link_type": "none",
+    "number": "3/2019",
+    "doc_id": "eastgate-university-3-2019"
    },
    {
     "kind": "change",
-    "published_on": "2021-01-13",
-    "starts_on": "2020-12-21",
+    "published_on": "2019-09-30",
+    "starts_on": "2019-08-09",
     "ends_on": null,
-    "value": "Rs 500 per month",
+    "value": "Rs 150 per month",
     "group": null,
-    "acts_on": 2,
-    "link_type": "missing",
-    "number": "1/2021",
-    "doc_id": "eastgate-university-1-2021"
+    "acts_on": 0,
+    "link_type": "clear",
+    "number": "5/2019",
+    "doc_id": "eastgate-university-5-2019"
    },
    {
-    "kind": "exception",
-    "published_on": "2021-04-26",
-    "starts_on": "2021-05-17",
+    "kind": "change",
+    "published_on": "2019-12-12",
+    "starts_on": "2020-01-23",
     "ends_on": null,
-    "value": null,
-    "group": "visiting members",
-    "acts_on": 3,
+    "value": "Rs 100 per month",
+    "group": null,
+    "acts_on": 1,
     "link_type": "missing",
-    "number": "4/2021",
-    "doc_id": "eastgate-university-4-2021"
+    "number": "9/2019",
+    "doc_id": "eastgate-university-9-2019"
    },
    {
     "kind": "withdrawal",
-    "published_on": "2021-06-30",
-    "starts_on": null,
+    "published_on": "2020-04-15",
+    "starts_on": "2020-03-17",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 2,
     "link_type": "vague",
-    "number": "9/2021",
-    "doc_id": "eastgate-university-9-2021"
+    "number": "5/2020",
+    "doc_id": "eastgate-university-5-2020"
    },
    {
-    "kind": "withdrawal",
-    "published_on": "2021-09-30",
-    "starts_on": null,
-    "ends_on": null,
-    "value": null,
+    "kind": "temporary",
+    "published_on": "2020-08-10",
+    "starts_on": "2020-08-11",
+    "ends_on": "2020-10-24",
+    "value": "Rs 300 per month",
     "group": null,
-    "acts_on": 3,
-    "link_type": "vague",
-    "number": "13/2021",
-    "doc_id": "eastgate-university-13-2021"
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "9/2020",
+    "doc_id": "eastgate-university-9-2020"
    }
   ]
  },
@@ -2635,63 +2659,99 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2022-04-06",
-    "starts_on": "2022-04-06",
+    "published_on": "2019-12-21",
+    "starts_on": "2019-12-21",
     "ends_on": null,
-    "value": "Rs 500 per day",
+    "value": "Rs 350 per day",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "2/2022",
-    "doc_id": "sunrise-training-academy-2-2022"
+    "number": "1/2019",
+    "doc_id": "sunrise-training-academy-1-2019"
    },
    {
     "kind": "change",
-    "published_on": "2022-05-21",
-    "starts_on": "2022-04-07",
+    "published_on": "2020-03-14",
+    "starts_on": "2020-01-14",
+    "ends_on": null,
+    "value": "Rs 650 per day",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "missing",
+    "number": "2/2020",
+    "doc_id": "sunrise-training-academy-2-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-05-05",
+    "starts_on": "2020-06-18",
     "ends_on": null,
     "value": "Rs 550 per day",
     "group": null,
-    "acts_on": 0,
-    "link_type": "clear",
-    "number": "3/2022",
-    "doc_id": "sunrise-training-academy-3-2022"
+    "acts_on": 1,
+    "link_type": "vague",
+    "number": "5/2020",
+    "doc_id": "sunrise-training-academy-5-2020"
    },
    {
     "kind": "change",
-    "published_on": "2022-10-14",
-    "starts_on": "2022-10-28",
+    "published_on": "2020-09-18",
+    "starts_on": "2020-10-20",
     "ends_on": null,
-    "value": "Rs 300 per day",
-    "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "8/2022",
-    "doc_id": "sunrise-training-academy-8-2022"
-   },
-   {
-    "kind": "correction",
-    "published_on": "2022-12-27",
-    "starts_on": "2022-10-01",
-    "ends_on": null,
-    "value": null,
+    "value": "Rs 450 per day",
     "group": null,
     "acts_on": 2,
+    "link_type": "clear",
+    "number": "8/2020",
+    "doc_id": "sunrise-training-academy-8-2020"
+   },
+   {
+    "kind": "temporary",
+    "published_on": "2020-11-24",
+    "starts_on": "2020-12-06",
+    "ends_on": "2021-01-24",
+    "value": "Rs 700 per day",
+    "group": null,
+    "acts_on": 3,
     "link_type": "missing",
-    "number": "10/2022",
-    "doc_id": "sunrise-training-academy-10-2022"
+    "number": "11/2020",
+    "doc_id": "sunrise-training-academy-11-2020"
    },
    {
     "kind": "withdrawal",
-    "published_on": "2023-03-14",
-    "starts_on": null,
+    "published_on": "2021-01-21",
+    "starts_on": "2021-01-21",
     "ends_on": null,
     "value": null,
     "group": null,
-    "acts_on": 2,
+    "acts_on": 1,
+    "link_type": "vague",
+    "number": "4/2021",
+    "doc_id": "sunrise-training-academy-4-2021"
+   },
+   {
+    "kind": "exception",
+    "published_on": "2021-06-20",
+    "starts_on": "2021-07-11",
+    "ends_on": null,
+    "value": null,
+    "group": "visiting members",
+    "acts_on": 4,
     "link_type": "clear",
-    "number": "1/2023",
-    "doc_id": "sunrise-training-academy-1-2023"
+    "number": "11/2021",
+    "doc_id": "sunrise-training-academy-11-2021"
+   },
+   {
+    "kind": "withdrawal",
+    "published_on": "2021-09-20",
+    "starts_on": "0001-01-01",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 4,
+    "link_type": "vague",
+    "number": "17/2021",
+    "doc_id": "sunrise-training-academy-17-2021"
    }
   ]
  },
@@ -2702,87 +2762,99 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2022-06-28",
-    "starts_on": "2022-06-28",
-    "ends_on": null,
-    "value": "Rs 3000 per month",
-    "group": null,
-    "acts_on": null,
-    "link_type": "none",
-    "number": "7/2022",
-    "doc_id": "meadow-public-works-7-2022"
-   },
-   {
-    "kind": "change",
-    "published_on": "2022-08-25",
-    "starts_on": "2022-09-28",
-    "ends_on": null,
-    "value": "Rs 7000 per month",
-    "group": null,
-    "acts_on": 0,
-    "link_type": "missing",
-    "number": "10/2022",
-    "doc_id": "meadow-public-works-10-2022"
-   },
-   {
-    "kind": "change",
-    "published_on": "2022-10-25",
-    "starts_on": "2022-08-24",
+    "published_on": "2021-01-10",
+    "starts_on": "2021-01-10",
     "ends_on": null,
     "value": "Rs 5000 per month",
     "group": null,
-    "acts_on": 1,
-    "link_type": "clear",
-    "number": "13/2022",
-    "doc_id": "meadow-public-works-13-2022"
-   },
-   {
-    "kind": "correction",
-    "published_on": "2023-02-04",
-    "starts_on": "2022-09-20",
-    "ends_on": null,
-    "value": null,
-    "group": null,
-    "acts_on": 2,
-    "link_type": "vague",
-    "number": "2/2023",
-    "doc_id": "meadow-public-works-2-2023"
+    "acts_on": null,
+    "link_type": "none",
+    "number": "1/2021",
+    "doc_id": "meadow-public-works-1-2021"
    },
    {
     "kind": "change",
-    "published_on": "2023-05-16",
-    "starts_on": "2023-03-10",
+    "published_on": "2021-04-21",
+    "starts_on": "2021-05-17",
     "ends_on": null,
-    "value": "Rs 6500 per month",
+    "value": "Rs 3000 per month",
+    "group": null,
+    "acts_on": 0,
+    "link_type": "vague",
+    "number": "3/2021",
+    "doc_id": "meadow-public-works-3-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-09-23",
+    "starts_on": "2021-08-01",
+    "ends_on": null,
+    "value": "Rs 4500 per month",
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "7/2021",
+    "doc_id": "meadow-public-works-7-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-12-06",
+    "starts_on": "2021-12-21",
+    "ends_on": null,
+    "value": "Rs 7000 per month",
     "group": null,
     "acts_on": 2,
-    "link_type": "vague",
-    "number": "6/2023",
-    "doc_id": "meadow-public-works-6-2023"
+    "link_type": "clear",
+    "number": "10/2021",
+    "doc_id": "meadow-public-works-10-2021"
+   },
+   {
+    "kind": "change",
+    "published_on": "2022-01-25",
+    "starts_on": "2022-02-24",
+    "ends_on": null,
+    "value": "Rs 5500 per month",
+    "group": null,
+    "acts_on": 3,
+    "link_type": "clear",
+    "number": "2/2022",
+    "doc_id": "meadow-public-works-2-2022"
    },
    {
     "kind": "correction",
-    "published_on": "2023-07-25",
+    "published_on": "2022-06-03",
     "starts_on": null,
     "ends_on": null,
-    "value": "Rs 6000 per month",
+    "value": "Rs 3500 per month",
     "group": null,
     "acts_on": 1,
-    "link_type": "missing",
-    "number": "9/2023",
-    "doc_id": "meadow-public-works-9-2023"
+    "link_type": "clear",
+    "number": "6/2022",
+    "doc_id": "meadow-public-works-6-2022"
    },
    {
-    "kind": "temporary",
-    "published_on": "2023-12-18",
-    "starts_on": "2024-01-10",
-    "ends_on": "2024-02-10",
-    "value": "Rs 5500 per month",
+    "kind": "correction",
+    "published_on": "2022-09-28",
+    "starts_on": "2021-04-25",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 1,
+    "link_type": "clear",
+    "number": "11/2022",
+    "doc_id": "meadow-public-works-11-2022"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2022-11-23",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "Rs 4000 per month",
     "group": null,
     "acts_on": 4,
-    "link_type": "clear",
-    "number": "13/2023",
-    "doc_id": "meadow-public-works-13-2023"
+    "link_type": "missing",
+    "number": "15/2022",
+    "doc_id": "meadow-public-works-15-2022"
    }
   ]
  },
@@ -2793,10 +2865,10 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2019-06-09",
-    "starts_on": "2019-06-09",
+    "published_on": "2019-05-24",
+    "starts_on": "2019-05-24",
     "ends_on": null,
-    "value": "Rs 150 per month",
+    "value": "Rs 200 per month",
     "group": null,
     "acts_on": null,
     "link_type": "none",
@@ -2805,63 +2877,63 @@
    },
    {
     "kind": "change",
-    "published_on": "2019-10-11",
-    "starts_on": "2019-07-08",
+    "published_on": "2019-10-31",
+    "starts_on": "2019-07-30",
     "ends_on": null,
-    "value": "Rs 300 per month",
+    "value": "Rs 250 per month",
     "group": null,
     "acts_on": 0,
-    "link_type": "clear",
+    "link_type": "vague",
     "number": "2/2019",
     "doc_id": "riverside-polytechnic-2-2019"
    },
    {
     "kind": "change",
-    "published_on": "2020-01-14",
-    "starts_on": "2020-02-01",
+    "published_on": "2020-02-14",
+    "starts_on": "2019-12-16",
     "ends_on": null,
-    "value": "Rs 350 per month",
+    "value": "Rs 450 per month",
     "group": null,
     "acts_on": 1,
-    "link_type": "clear",
+    "link_type": "vague",
     "number": "1/2020",
     "doc_id": "riverside-polytechnic-1-2020"
    },
    {
+    "kind": "change",
+    "published_on": "2020-03-27",
+    "starts_on": "2020-04-10",
+    "ends_on": null,
+    "value": "Rs 150 per month",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "2/2020",
+    "doc_id": "riverside-polytechnic-2-2020"
+   },
+   {
     "kind": "correction",
-    "published_on": "2020-04-02",
-    "starts_on": "2020-02-14",
+    "published_on": "2020-07-13",
+    "starts_on": "2019-07-19",
     "ends_on": null,
     "value": null,
     "group": null,
-    "acts_on": 2,
+    "acts_on": 1,
     "link_type": "clear",
     "number": "3/2020",
     "doc_id": "riverside-polytechnic-3-2020"
    },
    {
-    "kind": "exception",
-    "published_on": "2020-08-20",
-    "starts_on": "2020-09-19",
-    "ends_on": null,
-    "value": null,
-    "group": "trainees",
-    "acts_on": 2,
-    "link_type": "vague",
-    "number": "5/2020",
-    "doc_id": "riverside-polytechnic-5-2020"
-   },
-   {
     "kind": "correction",
-    "published_on": "2020-12-02",
-    "starts_on": "2020-02-15",
+    "published_on": "2020-10-30",
+    "starts_on": "2019-11-30",
     "ends_on": null,
     "value": null,
     "group": null,
     "acts_on": 2,
     "link_type": "missing",
-    "number": "7/2020",
-    "doc_id": "riverside-polytechnic-7-2020"
+    "number": "4/2020",
+    "doc_id": "riverside-polytechnic-4-2020"
    }
   ]
  },
@@ -2872,51 +2944,99 @@
   "events": [
    {
     "kind": "first",
-    "published_on": "2021-06-29",
-    "starts_on": "2021-06-29",
+    "published_on": "2019-10-22",
+    "starts_on": "2019-10-22",
     "ends_on": null,
-    "value": "95 days",
+    "value": "15 days",
     "group": null,
     "acts_on": null,
     "link_type": "none",
-    "number": "8/2021",
-    "doc_id": "eastgate-university-8-2021"
+    "number": "7/2019",
+    "doc_id": "eastgate-university-7-2019"
    },
    {
     "kind": "change",
-    "published_on": "2021-08-10",
-    "starts_on": "2021-06-30",
+    "published_on": "2019-12-30",
+    "starts_on": "2019-10-23",
     "ends_on": null,
-    "value": "65 days",
+    "value": "85 days",
     "group": null,
     "acts_on": 0,
     "link_type": "clear",
-    "number": "10/2021",
-    "doc_id": "eastgate-university-10-2021"
+    "number": "10/2019",
+    "doc_id": "eastgate-university-10-2019"
    },
    {
     "kind": "change",
-    "published_on": "2021-11-03",
-    "starts_on": "2021-11-05",
+    "published_on": "2020-04-29",
+    "starts_on": "2020-01-19",
     "ends_on": null,
     "value": "55 days",
     "group": null,
     "acts_on": 1,
-    "link_type": "clear",
-    "number": "14/2021",
-    "doc_id": "eastgate-university-14-2021"
+    "link_type": "missing",
+    "number": "6/2020",
+    "doc_id": "eastgate-university-6-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2020-08-20",
+    "starts_on": "2020-09-16",
+    "ends_on": null,
+    "value": "35 days",
+    "group": null,
+    "acts_on": 2,
+    "link_type": "missing",
+    "number": "10/2020",
+    "doc_id": "eastgate-university-10-2020"
    },
    {
     "kind": "withdrawal",
-    "published_on": "2022-02-19",
-    "starts_on": null,
+    "published_on": "2020-09-30",
+    "starts_on": "0001-01-01",
     "ends_on": null,
     "value": null,
     "group": null,
+    "acts_on": 2,
+    "link_type": "clear",
+    "number": "12/2020",
+    "doc_id": "eastgate-university-12-2020"
+   },
+   {
+    "kind": "correction",
+    "published_on": "2020-12-22",
+    "starts_on": null,
+    "ends_on": null,
+    "value": "65 days",
+    "group": null,
     "acts_on": 1,
     "link_type": "clear",
-    "number": "2/2022",
-    "doc_id": "eastgate-university-2-2022"
+    "number": "15/2020",
+    "doc_id": "eastgate-university-15-2020"
+   },
+   {
+    "kind": "change",
+    "published_on": "2021-03-20",
+    "starts_on": "2021-02-03",
+    "ends_on": null,
+    "value": "95 days",
+    "group": null,
+    "acts_on": 3,
+    "link_type": "clear",
+    "number": "2/2021",
+    "doc_id": "eastgate-university-2-2021"
+   },
+   {
+    "kind": "withdrawal",
+    "published_on": "2021-06-16",
+    "starts_on": "0001-01-01",
+    "ends_on": null,
+    "value": null,
+    "group": null,
+    "acts_on": 6,
+    "link_type": "vague",
+    "number": "6/2021",
+    "doc_id": "eastgate-university-6-2021"
    }
   ]
  }

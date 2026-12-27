@@ -6,7 +6,7 @@ import pytest
 
 from timerag.extract.links import link_choices, weigh
 from timerag.extract.notices import Notice, Reading, keep_copied, regex_reading, to_amendment
-from timerag.models import LinkChoice
+from timerag.models import FROM_THE_START, LinkChoice
 
 HEAD = "NORTHFIELD COLLEGE\n{kind}\nNo. {number}\nDated: 1 March 2022\nSubject: Library fine\n\n"
 
@@ -57,10 +57,24 @@ def test_corrections_of_a_date_and_of_a_value():
     assert (row.relation, row.new_text, row.applies_from) == ("correct", "Rs 8 per day", None)
 
 
-def test_withdrawal_has_no_value_and_no_dates():
-    row = read("1. The earlier notice on this subject is withdrawn and shall be treated as "
-               "never issued.\n")  # fmt: skip
-    assert (row.relation, row.new_text, row.applies_from) == ("withdraw", None, None)
+def test_withdrawal_dates():
+    published = date(2022, 3, 1)
+    for ending, in_force_on, applies_from in [
+        ("", published, published),  # no date given: from its publication
+        (" with effect from 1 April 2022", date(2022, 4, 1), date(2022, 4, 1)),
+        (" with effect from 1 February 2022", None, date(2022, 2, 1)),
+        (" from the start", None, FROM_THE_START),
+        (" and shall be treated as never issued", None, FROM_THE_START),
+    ]:
+        row = read(f"1. The earlier notice on this subject is withdrawn{ending}.\n")
+        assert (row.relation, row.new_text) == ("withdraw", None)
+        assert (row.in_force_on, row.applies_from) == (in_force_on, applies_from), ending
+
+
+def test_withdrawal_with_an_unreadable_date_stays_unknown():
+    this = notice("1. Notice No. 4/2021 is withdrawn from next term.\n")
+    reading = regex_reading(this).model_copy(update={"start_phrase": "from next term"})
+    assert to_amendment(this, reading, "regex", is_first=False).applies_from is None
 
 
 def test_words_that_are_not_in_the_notice_are_thrown_away():

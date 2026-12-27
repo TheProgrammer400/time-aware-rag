@@ -4,6 +4,8 @@ import re
 from dataclasses import dataclass
 from datetime import date, timedelta
 
+from timerag.models import FROM_THE_START
+
 MONTHS = [
     "january", "february", "march", "april", "may", "june",
     "july", "august", "september", "october", "november", "december",
@@ -103,3 +105,18 @@ def decide_dates(
         applies_until += timedelta(days=1)  # "till 31 May" still covers 31 May
 
     return DateDecision(in_force_on, applies_from, applies_until, "; ".join(notes) or None)
+
+
+WITHDRAWN_FROM_START = re.compile(
+    r"\bfrom the (?:very )?(?:start|beginning)\b|\bnever\b|\bab initio\b", re.IGNORECASE
+)
+
+
+def decide_withdrawal_dates(phrase: str | None, published_on: date | None) -> DateDecision:
+    """No date given: the withdrawal counts from its publication. An unreadable one stays null."""
+    if not phrase:
+        note = "applies_from: not stated, so the publication date is used"
+        return DateDecision(published_on, published_on, None, note)
+    if WITHDRAWN_FROM_START.search(phrase):
+        return DateDecision(None, FROM_THE_START, None, "applies_from: withdrawn from the start")
+    return decide_dates(phrase, None, published_on)

@@ -4,6 +4,7 @@ import random
 from datetime import date, timedelta
 
 from timerag.generate.timeline import Event, Family
+from timerag.models import FROM_THE_START
 
 # Test uses different sentences from dev, so patterns tuned on dev cannot simply be reused.
 WORDINGS = {
@@ -16,7 +17,10 @@ WORDINGS = {
         "exception": ["{group} are exempt from the {topic}."],
         "correct_start": ["the date of effect shall be read as {day}."],
         "correct_value": ["the {topic} shall be read as {value}."],
-        "withdraw": ["{ref} is withdrawn and shall be treated as never issued."],
+        "withdraw": ["{ref} is withdrawn."],
+        "withdraw_on": ["{ref} is withdrawn with effect from {day}."],
+        "withdraw_from_start": ["{ref} is withdrawn from the start.",
+                                "{ref} is withdrawn and shall be treated as never issued."],
     },
     "test": {
         "refer": ["Further to {ref}, ", "In amendment of {ref}, "],
@@ -27,7 +31,9 @@ WORDINGS = {
         "exception": ["the {topic} does not apply to {group}."],
         "correct_start": ["the effective date was misprinted; the correct date is {day}."],
         "correct_value": ["the {topic} was misprinted; the correct figure is {value}."],
-        "withdraw": ["{ref} stands cancelled, as if it had never been made."],
+        "withdraw": ["{ref} stands cancelled."],
+        "withdraw_on": ["{ref} stands cancelled as of {day}."],
+        "withdraw_from_start": ["{ref} stands cancelled, as if it had never been made."],
     },
 }  # fmt: skip
 
@@ -49,8 +55,12 @@ def write_notice(rng: random.Random, split: str, family: Family, event: Event) -
     elif event.link_type == "vague":
         reference = pick("vague")
 
-    if event.kind == "withdrawal":
-        main = pick("withdraw", ref=reference)
+    if event.kind == "withdrawal" and event.starts_on == FROM_THE_START:
+        main = pick("withdraw_from_start", ref=reference)
+    elif event.kind == "withdrawal" and event.starts_on == event.published_on:
+        main = pick("withdraw", ref=reference)  # no date: it counts from its publication
+    elif event.kind == "withdrawal":
+        main = pick("withdraw_on", ref=reference, day=write_day(event.starts_on))
     elif event.kind == "exception":
         main = pick("exception", group=event.group)
     elif event.kind == "correction" and event.starts_on:

@@ -10,6 +10,8 @@ from typing import Literal
 
 from pydantic import BaseModel
 
+from timerag.models import FROM_THE_START
+
 Kind = Literal["first", "change", "temporary", "exception", "correction", "withdrawal"]
 LinkType = Literal["none", "clear", "vague", "missing"]
 
@@ -39,7 +41,7 @@ class Event(BaseModel):
 
     kind: Kind
     published_on: date
-    starts_on: date | None = None  # null in a withdrawal, or if only the value is corrected
+    starts_on: date | None = None  # null if only the value is corrected
     ends_on: date | None = None  # first day no longer covered
     value: str | None = None  # null in a withdrawal, or if only the date is corrected
     group: str | None = None  # only for an exception
@@ -96,6 +98,27 @@ def _event_kinds(rng: random.Random) -> list[str]:
     return ["first", *changes]
 
 
+def _earliest_start(events: list[Event]) -> date:
+    """A new rule starts after the first one, and never before an earlier withdrawal counts.
+
+    Otherwise a new notice and a withdrawn one could cover the same day with no link between them.
+    """
+    days_after = [e.starts_on for e in events if e.kind == "withdrawal"]
+    return max([events[0].starts_on + timedelta(days=1), *days_after])
+
+
+def _withdrawal_day(rng: random.Random, published: date, target: Event) -> date:
+    """The day the withdrawn notice stops counting. The four kinds are equally common."""
+    kind = rng.choice(["plain", "later", "earlier", "from the start"])
+    if kind == "plain":
+        return published
+    if kind == "later":
+        return published + days(rng, 5, 35)  # before the next notice comes out
+    if kind == "earlier":
+        return max(target.starts_on, published - days(rng, 10, 60))
+    return FROM_THE_START
+
+
 def _make_fix(rng: random.Random, events: list[Event], kind: str, new_value: str) -> Event:
     """A correction or withdrawal of ANY earlier change, not only the latest one."""
     target = rng.choice(possible_targets(events))
@@ -104,8 +127,10 @@ def _make_fix(rng: random.Random, events: list[Event], kind: str, new_value: str
         fix.value = new_value
     elif kind == "correction":
         shift = days(rng, 10, 28) * rng.choice([-1, 1])  # shorter than any temporary rule
-        earliest = events[0].starts_on + timedelta(days=1)
-        fix.starts_on = max(earliest, events[target].starts_on + shift)
+        old_start = events[target].starts_on
+        if old_start + shift < _earliest_start(events[:target]):
+            shift = abs(shift)
+        fix.starts_on = old_start + shift
     return fix
 
 
@@ -139,9 +164,10 @@ def make_family(
         published += days(rng, 40, 160)
         event.published_on = published
 
+        if kind == "withdrawal":
+            event.starts_on = _withdrawal_day(rng, published, events[event.acts_on])
         if kind == "past change":
-            earliest = events[0].starts_on + timedelta(days=1)
-            event.starts_on = max(earliest, published - days(rng, 20, 120))
+            event.starts_on = max(_earliest_start(events), published - days(rng, 20, 120))
         elif kind in ("change", "temporary", "exception"):
             event.starts_on = published + days(rng, 0, 45)
         if kind == "temporary":
@@ -199,8 +225,10 @@ def true_answer(family: Family, valid_at: date, known_at: date, who: str) -> Tru
             if event.value:
                 changes["value"] = event.value
             layers[event.acts_on] = layers[event.acts_on].model_copy(update=changes)
-        elif event.kind == "withdrawal":  # scrape the layer off, for every day
-            del layers[event.acts_on]
+        elif event.kind == "withdrawal":  # scrape the layer off from that day on
+            old = layers[event.acts_on]
+            end = min(old.ends_on or date.max, event.starts_on)
+            layers[event.acts_on] = old.model_copy(update={"ends_on": end})
         else:
             layers[position] = event
 
