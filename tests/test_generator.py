@@ -172,7 +172,8 @@ def test_pairs_share_valid_at_and_differ_in_known_at(dev):
     by_id = {question.question_id: question for question in questions}
     pairs = {}
     for answer in answers:
-        pairs.setdefault(answer.pair_id, []).append(answer)
+        if answer.pair_kind != "exempt":
+            pairs.setdefault(answer.pair_id, []).append(answer)
     assert len(pairs) == 15 * 5
     for pair in pairs.values():
         a, b = (by_id[answer.question_id] for answer in pair)
@@ -180,6 +181,31 @@ def test_pairs_share_valid_at_and_differ_in_known_at(dev):
         assert a.known_at != b.known_at
         same = pair[0].expected_value == pair[1].expected_value
         assert same == (pair[0].pair_kind == "same")
+
+
+def test_exempt_pairs_ask_the_same_day_for_two_groups(dev):
+    families, _, _, questions, answers = dev
+    by_id = {question.question_id: question for question in questions}
+    pairs = {}
+    for answer in answers:
+        if answer.pair_kind == "exempt":
+            pairs.setdefault(answer.pair_id, []).append(answer)
+    exceptions = [e for f in families for e in f.events if e.kind == "exception"]
+    assert len(pairs) == len(exceptions) * SETTINGS["exempt_pairs_per_exception"] > 0
+    for pair in pairs.values():
+        a, b = (by_id[answer.question_id] for answer in pair)
+        assert (a.valid_at, a.known_at) == (b.valid_at, b.known_at)
+        assert a.valid_at <= a.known_at
+        values = {by_id[x.question_id].who: x.expected_value for x in pair}
+        assert values.pop(EVERYONE_ELSE) != "exempt"
+        assert list(values.values()) == ["exempt"]
+
+
+def test_exempt_questions_come_last_so_the_others_never_change(dev):
+    *_, questions, answers = dev
+    without = build("dev", SETTINGS | {"exempt_pairs_per_exception": 0})
+    assert questions[:150] == without[3] and answers[:150] == without[4]
+    assert all(answer.pair_kind == "exempt" for answer in answers[150:])
 
 
 def test_expected_notice_was_already_published(dev):

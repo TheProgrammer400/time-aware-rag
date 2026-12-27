@@ -57,3 +57,5 @@ change_links = { clear = 0.6, vague = 0.2, missing = 0.2 }
 fix_links = { clear = 0.3, vague = 0.4, missing = 0.3 }
 changed_pairs_per_family = 3
 same_pairs_per_family = 2
+# For each notice that exempts a group: one question for the group, one for everyone else.
+exempt_pairs_per_exception = 2

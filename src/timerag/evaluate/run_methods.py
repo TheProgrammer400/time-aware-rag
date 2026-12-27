@@ -8,6 +8,7 @@ How well llama reads these from the question text is scored separately, on the l
 
 import csv
 import json
+import re
 import shutil
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -22,6 +23,21 @@ from timerag.models import read_csv
 from timerag.resolve.date_rule import Result
 
 
+def same_value(said: str | None, expected: str) -> bool:
+    """The numbers must be equal. A unit may be left out, but a different unit is wrong."""
+
+    def parts(text: str | None) -> tuple[list[str], set[str]]:
+        text = (text or "").lower().replace(",", "").replace("₹", "rs ")
+        text = re.sub(r"per ?cent\b", "%", text)
+        return re.findall(r"\d+", text), set(re.findall(r"[a-z]+|%", text))
+
+    numbers, units = parts(said)
+    right_numbers, right_units = parts(expected)
+    if expected == "exempt":
+        return "exempt" in units and "not" not in units and not numbers
+    return numbers == right_numbers and units <= right_units
+
+
 def check(
     question: Question, key: Answer, result: Result, confidence: float | None, published: dict
 ) -> dict:
@@ -30,6 +46,7 @@ def check(
     return {
         "question_id": question.question_id,
         "pair_id": key.pair_id,
+        "pair_kind": key.pair_kind,
         "hardest_link": key.hardest_link,
         "link_matters": key.link_matters,
         "status": result.status,
@@ -39,7 +56,7 @@ def check(
         "value": result.value,
         "confidence": confidence,
         "right_notice": picked == key.expected_doc_id,
-        "right_value": normal(result.value) == normal(key.expected_value),
+        "right_value": same_value(result.value, key.expected_value),
         "leak": picked is not None and published[picked] > question.known_at,
         "reason": result.reason,
     }
@@ -53,7 +70,8 @@ def summarise(rows: list[dict]) -> dict[str, list[int]]:
 
     pairs = defaultdict(list)
     for row in rows:
-        pairs[row["pair_id"]].append(row["right_notice"])
+        if row["pair_kind"] != "exempt":  # those pairs differ in the group, not in known_at
+            pairs[row["pair_id"]].append(row["right_notice"])
     answered = [row for row in rows if row["status"] == "answer"]
     scores = {
         "right notice": count("right_notice", rows),
@@ -66,6 +84,10 @@ def summarise(rows: list[dict]) -> dict[str, list[int]]:
     for link in LINK_ORDER:
         group = [row for row in rows if row["hardest_link"] == link]
         scores[f"right notice, link {link}"] = count("right_notice", group)
+    exempt = [row for row in rows if row["pair_kind"] == "exempt"]
+    for name, wanted in [("exempt group", True), ("same day, others", False)]:
+        group = [row for row in exempt if (row["expected_value"] == "exempt") == wanted]
+        scores[f"right notice, {name}"] = count("right_notice", group)
     for matters in (True, False):
         group = [row for row in rows if row["link_matters"] == matters]
         name = "link matters" if matters else "link does not matter"
@@ -104,6 +126,10 @@ def main() -> None:
     answers = read_csv(folder(config, "hidden") / "dev" / "answers.csv", Answer)
     keys = {answer.question_id: answer for answer in answers}
     published = {n.doc_id: n.published_on for n in systems[llama].notices}
+
+    # All embeddings first: a small graphics card cannot hold both models at the same time.
+    for question in questions:
+        systems[llama].embedder.embed_question(question.text)
 
     outputs, metrics = {}, {}
     for name, (method, reader) in runs.items():

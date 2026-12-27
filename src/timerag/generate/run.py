@@ -29,7 +29,10 @@ def build(split: str, settings: dict):
     documents.sort(key=lambda document: (document.published_on, document.doc_id))
     wanted = {"changed": settings["changed_pairs_per_family"],
               "same": settings["same_pairs_per_family"]}  # fmt: skip
-    questions, answers = make_questions(rng, families, wanted)
+    exempt_rng = random.Random(f"{settings['seed']}-{split}-exempt")
+    questions, answers = make_questions(
+        rng, families, wanted, exempt_rng, settings["exempt_pairs_per_exception"]
+    )
     return families, texts, documents, questions, answers
 
 

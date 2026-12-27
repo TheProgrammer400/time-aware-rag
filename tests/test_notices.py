@@ -73,7 +73,7 @@ def test_withdrawal_dates():
 
 def test_withdrawal_with_an_unreadable_date_stays_unknown():
     this = notice("1. Notice No. 4/2021 is withdrawn from next term.\n")
-    reading = regex_reading(this).model_copy(update={"start_phrase": "from next term"})
+    reading = regex_reading(this).model_copy(update={"from_date": "from next term"})
     assert to_amendment(this, reading, "regex", is_first=False).applies_from is None
 
 
@@ -82,12 +82,28 @@ def test_words_that_are_not_in_the_notice_are_thrown_away():
         kind="sets",
         value="Rs 99 per day",
         group="",
-        start_phrase="from 5 MARCH 2022",
+        from_date="from 5 MARCH 2022",
         end_phrase="",
         earlier_notice="",
     )
     kept, rejected = keep_copied(reading, "The fine is Rs 4 per day from\n5 March 2022.")
-    assert (kept.value, kept.start_phrase, rejected) == ("", "from 5 MARCH 2022", 1)
+    assert (kept.value, kept.from_date, rejected) == ("", "from 5 MARCH 2022", 1)
+
+
+def test_words_from_the_letterhead_are_thrown_away():
+    this = notice("1. The library fine shall be read as Rs 8 per day.\n", "CORRIGENDUM")
+    reading = regex_reading(this).model_copy(update={"from_date": "1 March 2022"})  # "Dated:"
+    kept, rejected = keep_copied(reading, this.text)
+    assert (kept.value, kept.from_date, rejected) == ("Rs 8 per day", "", 1)
+
+
+def test_a_corrected_date_is_not_also_a_value():
+    this = notice("1. The date of effect shall be read as 5 May 2022.\n", "CORRIGENDUM")
+    reading = regex_reading(this).model_copy(
+        update={"value": "5 May 2022", "from_date": "5 May 2022"}
+    )
+    row = to_amendment(this, reading, "llama", is_first=False)
+    assert (row.new_text, row.applies_from) == (None, date(2022, 5, 5))
 
 
 # --- links -------------------------------------------------------------------------------

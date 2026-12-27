@@ -9,7 +9,7 @@ from timerag.answer.pick import build_prompt, pick
 from timerag.answer.question import read_question
 from timerag.answer.write import write_answer
 from timerag.db import connect
-from timerag.evaluate.run_methods import check, summarise
+from timerag.evaluate.run_methods import check, same_value, summarise
 from timerag.extract.llm import LLM
 from timerag.extract.notices import Notice
 from timerag.generate.questions import Answer, Question
@@ -162,6 +162,30 @@ def test_not_sure_gives_the_reason_and_never_asks_llama():
 
 
 # --- Scoring. ---------------------------------------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    ("said", "expected", "right"),
+    [
+        ("Rs 400 per month", "Rs 400 per month", True),
+        ("400", "Rs 400 per month", True),
+        ("16 per km", "Rs 16 per km", True),
+        ("₹5,000", "Rs 5000 per month", True),
+        ("75 percent", "75%", True),
+        ("500", "Rs 400 per month", False),
+        ("40", "Rs 400 per month", False),
+        ("Rs 400 per day", "Rs 400 per month", False),  # a wrong unit is a wrong answer
+        ("Rs 400 or Rs 500", "Rs 400", False),
+        ("Rs per month", "Rs 400 per month", False),
+        ("Trainees are exempt", "exempt", True),
+        ("not exempt", "exempt", False),
+        ("Rs 400", "exempt", False),
+        ("exempt", "Rs 400", False),
+        (None, "Rs 400", False),
+    ],
+)
+def test_a_value_may_leave_out_its_unit_but_not_change_it(said, expected, right):
+    assert same_value(said, expected) == right
 
 
 def test_refusals_are_counted_apart_from_mistakes():

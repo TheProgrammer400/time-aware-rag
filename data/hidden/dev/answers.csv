@@ -149,3 +149,31 @@ q0147,dev-06-changed-1,dev-06,changed,none,False,55 days,lakeview-institute-3-20
 q0148,dev-08-changed-3,dev-08,changed,vague,True,Rs 4000 per month,harbour-transport-office-9-2020
 q0149,dev-07-same-1,dev-07,same,none,False,85%,lakeview-institute-1-2019
 q0150,dev-13-same-2,dev-13,same,missing,True,Rs 4 per day,lakeview-institute-7-2020
+q0151,dev-08-exempt-2,dev-08,exempt,vague,False,exempt,harbour-transport-office-3-2021
+q0152,dev-13-exempt-1,dev-13,exempt,missing,False,exempt,lakeview-institute-6-2021
+q0153,dev-07-exempt-1,dev-07,exempt,missing,False,exempt,lakeview-institute-13-2020
+q0154,dev-04-exempt-1,dev-04,exempt,vague,False,Rs 18 per km,harbour-transport-office-1-2022
+q0155,dev-15-exempt-1,dev-15,exempt,vague,True,Rs 500 per day,harbour-transport-office-3-2022
+q0156,dev-10-exempt-1,dev-10,exempt,missing,False,exempt,lakeview-institute-11-2023
+q0157,dev-08-exempt-1,dev-08,exempt,vague,True,Rs 4000 per month,harbour-transport-office-9-2020
+q0158,dev-10-exempt-2,dev-10,exempt,missing,False,Rs 100 per month,lakeview-institute-8-2023
+q0159,dev-10-exempt-2,dev-10,exempt,missing,False,exempt,lakeview-institute-11-2023
+q0160,dev-04-exempt-1,dev-04,exempt,vague,False,exempt,harbour-transport-office-4-2022
+q0161,dev-04-exempt-2,dev-04,exempt,vague,False,Rs 18 per km,harbour-transport-office-1-2022
+q0162,dev-07-exempt-1,dev-07,exempt,missing,False,65%,lakeview-institute-8-2020
+q0163,dev-04-exempt-2,dev-04,exempt,vague,False,exempt,harbour-transport-office-4-2022
+q0164,dev-09-exempt-1,dev-09,exempt,clear,False,Rs 6000 per month,lakeview-institute-5-2022
+q0165,dev-13-exempt-2,dev-13,exempt,missing,True,Rs 10 per day,lakeview-institute-4-2021
+q0166,dev-08-exempt-2,dev-08,exempt,vague,False,Rs 4500 per month,harbour-transport-office-1-2021
+q0167,dev-15-exempt-2,dev-15,exempt,vague,True,Rs 500 per day,harbour-transport-office-3-2022
+q0168,dev-10-exempt-1,dev-10,exempt,missing,False,Rs 100 per month,lakeview-institute-8-2023
+q0169,dev-07-exempt-2,dev-07,exempt,missing,False,65%,lakeview-institute-8-2020
+q0170,dev-09-exempt-2,dev-09,exempt,clear,False,exempt,lakeview-institute-9-2023
+q0171,dev-07-exempt-2,dev-07,exempt,missing,False,exempt,lakeview-institute-13-2020
+q0172,dev-08-exempt-1,dev-08,exempt,vague,False,exempt,harbour-transport-office-3-2021
+q0173,dev-15-exempt-1,dev-15,exempt,vague,False,exempt,harbour-transport-office-6-2022
+q0174,dev-09-exempt-1,dev-09,exempt,clear,False,exempt,lakeview-institute-9-2023
+q0175,dev-09-exempt-2,dev-09,exempt,clear,False,Rs 6000 per month,lakeview-institute-5-2022
+q0176,dev-13-exempt-1,dev-13,exempt,missing,True,Rs 10 per day,lakeview-institute-4-2021
+q0177,dev-13-exempt-2,dev-13,exempt,missing,False,exempt,lakeview-institute-6-2021
+q0178,dev-15-exempt-2,dev-15,exempt,vague,False,exempt,harbour-transport-office-6-2022
