@@ -1,4 +1,4 @@
-"""The two simple methods from PLAN.md section 7. Both take the best search hit as the rule."""
+"""The search half of M1 and M2 (PLAN.md section 7): with and without the date filter."""
 
 from datetime import date
 

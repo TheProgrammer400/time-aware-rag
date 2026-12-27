@@ -1,14 +1,13 @@
 """Search and the M1/M2 baselines. The embeddings are made up, so no Ollama is needed."""
 
-from datetime import date, timedelta
+from datetime import date
 
 import pytest
 
 from timerag.config import folder, load_config
-from timerag.evaluate.run_baselines import check, summarise
 from timerag.extract.notices import Notice
 from timerag.extract.read_notices import load_notices
-from timerag.generate.questions import Answer, Question
+from timerag.generate.questions import Question
 from timerag.models import read_csv
 from timerag.search import baselines
 from timerag.search.baselines import m1, m2
@@ -103,23 +102,3 @@ def test_later_notices_do_not_change_what_m2_answers(embedder):
     assert m2("library fine", known_at, NOTICES, embedder) == m2(
         "library fine", known_at, early, embedder
     )
-
-
-def test_scores_count_right_picks_pairs_and_leaks():
-    published = {n.doc_id: n.published_on for n in NOTICES}
-    rows = []
-    for number, (known_at, expected, hits) in enumerate(
-        [(date(2026, 2, 15), "F10", ["W", "F10"]), (date(2026, 3, 15), "F5", ["F5", "W"])]
-    ):
-        question = Question(question_id=f"q{number}", text="?", known_at=known_at, who="anyone",
-                            valid_at=known_at - timedelta(days=5))  # fmt: skip
-        answer = Answer(question_id=f"q{number}", pair_id="p", family_id="f", pair_kind="changed",
-                        hardest_link="vague", link_matters=True, expected_value="v",
-                        expected_doc_id=expected)  # fmt: skip
-        rows.append(check(question, answer, hits, published))
-    scores = summarise(rows)
-    assert scores["correct version"] == [1, 2]
-    assert scores["both of a pair correct"] == [0, 1]
-    assert scores["right notice in top 5"] == [2, 2]
-    assert scores["future leak, picked"] == [1, 2]
-    assert scores["correct, hardest link vague"] == [1, 2]

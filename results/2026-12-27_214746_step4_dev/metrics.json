@@ -1,0 +1,216 @@
+{
+ "M1": {
+  "right notice": [
+   53,
+   150
+  ],
+  "right value": [
+   45,
+   150
+  ],
+  "both of a pair right": [
+   13,
+   75
+  ],
+  "answered": [
+   150,
+   150
+  ],
+  "right notice, of those answered": [
+   53,
+   150
+  ],
+  "used a future notice": [
+   18,
+   150
+  ],
+  "right notice, link none": [
+   11,
+   20
+  ],
+  "right notice, link clear": [
+   13,
+   35
+  ],
+  "right notice, link vague": [
+   16,
+   57
+  ],
+  "right notice, link missing": [
+   13,
+   38
+  ],
+  "right notice, link matters": [
+   5,
+   44
+  ],
+  "right notice, link does not matter": [
+   48,
+   106
+  ]
+ },
+ "M2": {
+  "right notice": [
+   59,
+   150
+  ],
+  "right value": [
+   33,
+   150
+  ],
+  "both of a pair right": [
+   13,
+   75
+  ],
+  "answered": [
+   150,
+   150
+  ],
+  "right notice, of those answered": [
+   59,
+   150
+  ],
+  "used a future notice": [
+   0,
+   150
+  ],
+  "right notice, link none": [
+   20,
+   20
+  ],
+  "right notice, link clear": [
+   9,
+   35
+  ],
+  "right notice, link vague": [
+   17,
+   57
+  ],
+  "right notice, link missing": [
+   13,
+   38
+  ],
+  "right notice, link matters": [
+   7,
+   44
+  ],
+  "right notice, link does not matter": [
+   52,
+   106
+  ]
+ },
+ "M3": {
+  "right notice": [
+   80,
+   150
+  ],
+  "right value": [
+   76,
+   150
+  ],
+  "both of a pair right": [
+   23,
+   75
+  ],
+  "answered": [
+   92,
+   150
+  ],
+  "right notice, of those answered": [
+   80,
+   92
+  ],
+  "used a future notice": [
+   0,
+   150
+  ],
+  "right notice, link none": [
+   16,
+   20
+  ],
+  "right notice, link clear": [
+   27,
+   35
+  ],
+  "right notice, link vague": [
+   21,
+   57
+  ],
+  "right notice, link missing": [
+   16,
+   38
+  ],
+  "right notice, link matters": [
+   7,
+   44
+  ],
+  "right notice, link does not matter": [
+   73,
+   106
+  ]
+ },
+ "M3 (regex)": {
+  "right notice": [
+   131,
+   150
+  ],
+  "right value": [
+   129,
+   150
+  ],
+  "both of a pair right": [
+   59,
+   75
+  ],
+  "answered": [
+   149,
+   150
+  ],
+  "right notice, of those answered": [
+   131,
+   149
+  ],
+  "used a future notice": [
+   0,
+   150
+  ],
+  "right notice, link none": [
+   20,
+   20
+  ],
+  "right notice, link clear": [
+   32,
+   35
+  ],
+  "right notice, link vague": [
+   44,
+   57
+  ],
+  "right notice, link missing": [
+   35,
+   38
+  ],
+  "right notice, link matters": [
+   31,
+   44
+  ],
+  "right notice, link does not matter": [
+   100,
+   106
+  ]
+ },
+ "question reader": {
+  "valid_at": [
+   150,
+   150
+  ],
+  "known_at": [
+   150,
+   150
+  ],
+  "who": [
+   150,
+   150
+  ]
+ }
+}

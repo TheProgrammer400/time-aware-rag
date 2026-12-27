@@ -30,6 +30,10 @@ document_label = "search_document: "
 question_label = "search_query: "
 timeout_seconds = 120
 
+[answer]
+# M3 says "not sure" below this confidence. 0 means never. It will be tuned on dev in Step 5.
+min_confidence = 0.0
+
 [evaluate]
 # The extractors were written while looking at these files, so their scores are
 # too optimistic. compare.py reports them separately from the other documents.

@@ -1,0 +1,94 @@
+{
+ "M1": {
+  "correct version": [
+   22,
+   150
+  ],
+  "both of a pair correct": [
+   0,
+   75
+  ],
+  "right notice in top 5": [
+   115,
+   150
+  ],
+  "future leak, picked": [
+   60,
+   150
+  ],
+  "future leak, in top 5": [
+   128,
+   150
+  ],
+  "correct, hardest link none": [
+   4,
+   20
+  ],
+  "correct, hardest link clear": [
+   7,
+   35
+  ],
+  "correct, hardest link vague": [
+   6,
+   57
+  ],
+  "correct, hardest link missing": [
+   5,
+   38
+  ],
+  "correct, link matters": [
+   1,
+   44
+  ],
+  "correct, link does not matter": [
+   21,
+   106
+  ]
+ },
+ "M2": {
+  "correct version": [
+   49,
+   150
+  ],
+  "both of a pair correct": [
+   4,
+   75
+  ],
+  "right notice in top 5": [
+   138,
+   150
+  ],
+  "future leak, picked": [
+   0,
+   150
+  ],
+  "future leak, in top 5": [
+   0,
+   150
+  ],
+  "correct, hardest link none": [
+   20,
+   20
+  ],
+  "correct, hardest link clear": [
+   13,
+   35
+  ],
+  "correct, hardest link vague": [
+   8,
+   57
+  ],
+  "correct, hardest link missing": [
+   8,
+   38
+  ],
+  "correct, link matters": [
+   4,
+   44
+  ],
+  "correct, link does not matter": [
+   45,
+   106
+  ]
+ }
+}
