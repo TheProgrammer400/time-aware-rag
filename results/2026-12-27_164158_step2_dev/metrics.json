@@ -1,0 +1,538 @@
+{
+ "regex": {
+  "fields": {
+   "all": {
+    "relation": {
+     "correct": 108,
+     "total": 108,
+     "stated_correct": 108,
+     "stated_total": 108
+    },
+    "new_text": {
+     "correct": 108,
+     "total": 108,
+     "stated_correct": 80,
+     "stated_total": 80
+    },
+    "scope": {
+     "correct": 108,
+     "total": 108,
+     "stated_correct": 7,
+     "stated_total": 7
+    },
+    "in_force_on": {
+     "correct": 108,
+     "total": 108,
+     "stated_correct": 50,
+     "stated_total": 50
+    },
+    "applies_from": {
+     "correct": 108,
+     "total": 108,
+     "stated_correct": 99,
+     "stated_total": 99
+    },
+    "applies_until": {
+     "correct": 108,
+     "total": 108,
+     "stated_correct": 7,
+     "stated_total": 7
+    }
+   },
+   "none": {
+    "relation": {
+     "correct": 15,
+     "total": 15,
+     "stated_correct": 15,
+     "stated_total": 15
+    },
+    "new_text": {
+     "correct": 15,
+     "total": 15,
+     "stated_correct": 15,
+     "stated_total": 15
+    },
+    "scope": {
+     "correct": 15,
+     "total": 15,
+     "stated_correct": 0,
+     "stated_total": 0
+    },
+    "in_force_on": {
+     "correct": 15,
+     "total": 15,
+     "stated_correct": 15,
+     "stated_total": 15
+    },
+    "applies_from": {
+     "correct": 15,
+     "total": 15,
+     "stated_correct": 15,
+     "stated_total": 15
+    },
+    "applies_until": {
+     "correct": 15,
+     "total": 15,
+     "stated_correct": 0,
+     "stated_total": 0
+    }
+   },
+   "clear": {
+    "relation": {
+     "correct": 49,
+     "total": 49,
+     "stated_correct": 49,
+     "stated_total": 49
+    },
+    "new_text": {
+     "correct": 49,
+     "total": 49,
+     "stated_correct": 42,
+     "stated_total": 42
+    },
+    "scope": {
+     "correct": 49,
+     "total": 49,
+     "stated_correct": 3,
+     "stated_total": 3
+    },
+    "in_force_on": {
+     "correct": 49,
+     "total": 49,
+     "stated_correct": 17,
+     "stated_total": 17
+    },
+    "applies_from": {
+     "correct": 49,
+     "total": 49,
+     "stated_correct": 46,
+     "stated_total": 46
+    },
+    "applies_until": {
+     "correct": 49,
+     "total": 49,
+     "stated_correct": 2,
+     "stated_total": 2
+    }
+   },
+   "vague": {
+    "relation": {
+     "correct": 34,
+     "total": 34,
+     "stated_correct": 34,
+     "stated_total": 34
+    },
+    "new_text": {
+     "correct": 34,
+     "total": 34,
+     "stated_correct": 15,
+     "stated_total": 15
+    },
+    "scope": {
+     "correct": 34,
+     "total": 34,
+     "stated_correct": 3,
+     "stated_total": 3
+    },
+    "in_force_on": {
+     "correct": 34,
+     "total": 34,
+     "stated_correct": 15,
+     "stated_total": 15
+    },
+    "applies_from": {
+     "correct": 34,
+     "total": 34,
+     "stated_correct": 30,
+     "stated_total": 30
+    },
+    "applies_until": {
+     "correct": 34,
+     "total": 34,
+     "stated_correct": 3,
+     "stated_total": 3
+    }
+   },
+   "missing": {
+    "relation": {
+     "correct": 10,
+     "total": 10,
+     "stated_correct": 10,
+     "stated_total": 10
+    },
+    "new_text": {
+     "correct": 10,
+     "total": 10,
+     "stated_correct": 8,
+     "stated_total": 8
+    },
+    "scope": {
+     "correct": 10,
+     "total": 10,
+     "stated_correct": 1,
+     "stated_total": 1
+    },
+    "in_force_on": {
+     "correct": 10,
+     "total": 10,
+     "stated_correct": 3,
+     "stated_total": 3
+    },
+    "applies_from": {
+     "correct": 10,
+     "total": 10,
+     "stated_correct": 8,
+     "stated_total": 8
+    },
+    "applies_until": {
+     "correct": 10,
+     "total": 10,
+     "stated_correct": 2,
+     "stated_total": 2
+    }
+   }
+  },
+  "links": {
+   "all": {
+    "right": [
+     92,
+     108
+    ],
+    "possible": [
+     108,
+     108
+    ]
+   },
+   "none": {
+    "right": [
+     15,
+     15
+    ],
+    "possible": [
+     15,
+     15
+    ]
+   },
+   "clear": {
+    "right": [
+     47,
+     49
+    ],
+    "possible": [
+     49,
+     49
+    ]
+   },
+   "vague": {
+    "right": [
+     24,
+     34
+    ],
+    "possible": [
+     34,
+     34
+    ]
+   },
+   "missing": {
+    "right": [
+     6,
+     10
+    ],
+    "possible": [
+     10,
+     10
+    ]
+   }
+  },
+  "confidence": {
+   "0-0.5": [
+    0.38786022496851036,
+    11,
+    22
+   ],
+   "0.5-0.7": [
+    0.5891116297566099,
+    1,
+    4
+   ],
+   "0.7-0.9": [
+    0.7906925954468884,
+    17,
+    19
+   ],
+   "0.9-1": [
+    0.9713172205910059,
+    48,
+    48
+   ]
+  }
+ },
+ "llama3.2": {
+  "fields": {
+   "all": {
+    "relation": {
+     "correct": 100,
+     "total": 108,
+     "stated_correct": 100,
+     "stated_total": 108
+    },
+    "new_text": {
+     "correct": 101,
+     "total": 108,
+     "stated_correct": 73,
+     "stated_total": 80
+    },
+    "scope": {
+     "correct": 107,
+     "total": 108,
+     "stated_correct": 6,
+     "stated_total": 7
+    },
+    "in_force_on": {
+     "correct": 89,
+     "total": 108,
+     "stated_correct": 31,
+     "stated_total": 50
+    },
+    "applies_from": {
+     "correct": 81,
+     "total": 108,
+     "stated_correct": 74,
+     "stated_total": 99
+    },
+    "applies_until": {
+     "correct": 105,
+     "total": 108,
+     "stated_correct": 7,
+     "stated_total": 7
+    }
+   },
+   "none": {
+    "relation": {
+     "correct": 15,
+     "total": 15,
+     "stated_correct": 15,
+     "stated_total": 15
+    },
+    "new_text": {
+     "correct": 15,
+     "total": 15,
+     "stated_correct": 15,
+     "stated_total": 15
+    },
+    "scope": {
+     "correct": 15,
+     "total": 15,
+     "stated_correct": 0,
+     "stated_total": 0
+    },
+    "in_force_on": {
+     "correct": 12,
+     "total": 15,
+     "stated_correct": 12,
+     "stated_total": 15
+    },
+    "applies_from": {
+     "correct": 12,
+     "total": 15,
+     "stated_correct": 12,
+     "stated_total": 15
+    },
+    "applies_until": {
+     "correct": 15,
+     "total": 15,
+     "stated_correct": 0,
+     "stated_total": 0
+    }
+   },
+   "clear": {
+    "relation": {
+     "correct": 46,
+     "total": 49,
+     "stated_correct": 46,
+     "stated_total": 49
+    },
+    "new_text": {
+     "correct": 46,
+     "total": 49,
+     "stated_correct": 39,
+     "stated_total": 42
+    },
+    "scope": {
+     "correct": 49,
+     "total": 49,
+     "stated_correct": 3,
+     "stated_total": 3
+    },
+    "in_force_on": {
+     "correct": 43,
+     "total": 49,
+     "stated_correct": 11,
+     "stated_total": 17
+    },
+    "applies_from": {
+     "correct": 37,
+     "total": 49,
+     "stated_correct": 36,
+     "stated_total": 46
+    },
+    "applies_until": {
+     "correct": 46,
+     "total": 49,
+     "stated_correct": 2,
+     "stated_total": 2
+    }
+   },
+   "vague": {
+    "relation": {
+     "correct": 31,
+     "total": 34,
+     "stated_correct": 31,
+     "stated_total": 34
+    },
+    "new_text": {
+     "correct": 30,
+     "total": 34,
+     "stated_correct": 11,
+     "stated_total": 15
+    },
+    "scope": {
+     "correct": 33,
+     "total": 34,
+     "stated_correct": 2,
+     "stated_total": 3
+    },
+    "in_force_on": {
+     "correct": 24,
+     "total": 34,
+     "stated_correct": 5,
+     "stated_total": 15
+    },
+    "applies_from": {
+     "correct": 22,
+     "total": 34,
+     "stated_correct": 18,
+     "stated_total": 30
+    },
+    "applies_until": {
+     "correct": 34,
+     "total": 34,
+     "stated_correct": 3,
+     "stated_total": 3
+    }
+   },
+   "missing": {
+    "relation": {
+     "correct": 8,
+     "total": 10,
+     "stated_correct": 8,
+     "stated_total": 10
+    },
+    "new_text": {
+     "correct": 10,
+     "total": 10,
+     "stated_correct": 8,
+     "stated_total": 8
+    },
+    "scope": {
+     "correct": 10,
+     "total": 10,
+     "stated_correct": 1,
+     "stated_total": 1
+    },
+    "in_force_on": {
+     "correct": 10,
+     "total": 10,
+     "stated_correct": 3,
+     "stated_total": 3
+    },
+    "applies_from": {
+     "correct": 10,
+     "total": 10,
+     "stated_correct": 8,
+     "stated_total": 8
+    },
+    "applies_until": {
+     "correct": 10,
+     "total": 10,
+     "stated_correct": 2,
+     "stated_total": 2
+    }
+   }
+  },
+  "links": {
+   "all": {
+    "right": [
+     92,
+     108
+    ],
+    "possible": [
+     108,
+     108
+    ]
+   },
+   "none": {
+    "right": [
+     15,
+     15
+    ],
+    "possible": [
+     15,
+     15
+    ]
+   },
+   "clear": {
+    "right": [
+     47,
+     49
+    ],
+    "possible": [
+     49,
+     49
+    ]
+   },
+   "vague": {
+    "right": [
+     24,
+     34
+    ],
+    "possible": [
+     34,
+     34
+    ]
+   },
+   "missing": {
+    "right": [
+     6,
+     10
+    ],
+    "possible": [
+     10,
+     10
+    ]
+   }
+  },
+  "confidence": {
+   "0-0.5": [
+    0.3726884896489566,
+    9,
+    21
+   ],
+   "0.5-0.7": [
+    0.6675111089817797,
+    8,
+    9
+   ],
+   "0.7-0.9": [
+    0.780871037420953,
+    9,
+    12
+   ],
+   "0.9-1": [
+    0.9729614146011433,
+    51,
+    51
+   ]
+  }
+ }
+}

@@ -22,6 +22,14 @@ timeout_seconds = 120
 samples = 5
 sample_temperature = 0.7
 
+[embedding]
+# Turns text into numbers for search by meaning. The labels are the ones this model expects.
+model = "nomic-embed-text"
+url = "http://localhost:11434/api/embed"
+document_label = "search_document: "
+question_label = "search_query: "
+timeout_seconds = 120
+
 [evaluate]
 # The extractors were written while looking at these files, so their scores are
 # too optimistic. compare.py reports them separately from the other documents.
