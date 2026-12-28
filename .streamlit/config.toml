@@ -1,0 +1,7 @@
+# The page is only for this computer, and Streamlit sends no usage data.
+[server]
+address = "localhost"
+headless = true
+
+[browser]
+gatherUsageStats = false

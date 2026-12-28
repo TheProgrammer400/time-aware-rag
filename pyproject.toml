@@ -7,6 +7,7 @@ dependencies = [
     "pydantic>=2.14.4",
     "pymupdf>=2.3",
     "rank-bm25>=0.2.2",
+    "streamlit>=1.69.0",
 ]
 
 [build-system]
