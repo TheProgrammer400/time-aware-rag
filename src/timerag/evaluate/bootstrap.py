@@ -58,8 +58,12 @@ def _middle_95(values: list[float]) -> tuple[float, float]:
     return cuts[0], cuts[-1]
 
 
-def interval(rows: Rows, metric: Metric, draws: list[list[str]]) -> tuple[float, float]:
-    return _middle_95([rate for rate in _rates(rows, metric, draws) if rate is not None])
+def interval(
+    rows: Rows, metric: Metric, draws: list[list[str]]
+) -> tuple[float, float] | tuple[None, None]:
+    """(None, None) if there is nothing to count, e.g. a method that never gave an answer."""
+    rates = [rate for rate in _rates(rows, metric, draws) if rate is not None]
+    return _middle_95(rates) if len(rates) > 1 else (None, None)
 
 
 def difference(

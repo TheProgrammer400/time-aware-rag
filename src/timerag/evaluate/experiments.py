@@ -150,12 +150,15 @@ def score_tables(outputs: dict, draws: list[list[str]]) -> tuple[list[dict], lis
     return scores, gaps
 
 
+def score_cell(row: dict) -> str:
+    text = percent(row["count"], row["total"])
+    return text if row["low"] is None else f"{text} [{row['low']:.0%} to {row['high']:.0%}]"
+
+
 def score_lines(scores: list[dict], gaps: list[dict]) -> list[str]:
     lines = ["", "SCORES, with 95% intervals", f"{'':<24}" + "".join(f"{t:<34}" for t in METRICS)]
     for name, group in groupby(scores, key=lambda row: row["run"]):
-        cells = [f"{percent(r['count'], r['total'])} [{r['low']:.0%} to {r['high']:.0%}]"
-                 for r in group]  # fmt: skip
-        lines.append(f"{name:<24}" + "".join(f"{cell:<34}" for cell in cells))
+        lines.append(f"{name:<24}" + "".join(f"{score_cell(row):<34}" for row in group))
     lines += ["", "DIFFERENCES in points (first minus second). * = not explained by luck alone"]
     lines.append(f"{'':<46}" + "".join(f"{title:<26}" for title in METRICS))
     for (first, second), group in groupby(gaps, key=lambda row: (row["first"], row["second"])):

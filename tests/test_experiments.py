@@ -3,7 +3,12 @@
 import pytest
 
 from timerag.evaluate.bootstrap import both_right, difference, draw_families, interval, right, wrong
-from timerag.evaluate.experiments import always_the_latest, check_test_is_unused, true_choices
+from timerag.evaluate.experiments import (
+    always_the_latest,
+    check_test_is_unused,
+    score_cell,
+    true_choices,
+)
 from timerag.models import Link, LinkChoice
 
 
@@ -39,6 +44,14 @@ def test_the_interval_is_around_the_score():
 def test_no_spread_when_all_families_are_alike():
     rows = [row(name, is_right) for name in "abc" for is_right in (True, False)]
     assert interval(rows, right, draw_families(list("abc"), seed=1)) == (0.5, 0.5)
+
+
+def test_a_method_that_never_answers_has_no_error_rate():
+    rows = [row(name, False, status="not_sure") for name in "abc"]
+    low, high = interval(rows, wrong, draw_families(list("abc"), seed=1))
+    assert (low, high) == (None, None)
+    count, total = wrong(rows)
+    assert score_cell({"count": count, "total": total, "low": low, "high": high}) == "n/a"
 
 
 def test_a_difference_compares_both_methods_on_the_same_families():
