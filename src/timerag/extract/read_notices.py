@@ -24,8 +24,8 @@ from timerag.models import Amendment, Document, LinkChoice, read_csv, write_csv
 
 
 def load_notices(config: dict, split: str) -> list[Notice]:
-    """All notices of a split, oldest first."""
-    source = folder(config, "generated") / split
+    """All notices of a split, oldest first. "da" means the real orders (ingest/orders.py)."""
+    source = folder(config, "processed" if split == "da" else "generated") / split
     documents = read_csv(source / "documents.csv", Document)
     documents.sort(key=lambda document: (document.published_on, document.doc_id))
     return [
@@ -80,7 +80,7 @@ def build_rows(
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("reader", choices=["regex", "llama"])
-    parser.add_argument("--split", choices=["dev", "test"], default="dev")
+    parser.add_argument("--split", choices=["dev", "test", "da"], default="dev")
     parser.add_argument("--limit", type=int, help="only the first N notices, for a quick try")
     arguments = parser.parse_args()
 
