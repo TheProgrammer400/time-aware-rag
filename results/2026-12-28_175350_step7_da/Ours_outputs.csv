@@ -1,0 +1,31 @@
+question_id,family_id,pair_id,pair_kind,hardest_link,link_matters,status,expected_notice,picked_notice,expected_value,value,confidence,right_notice,right_value,leak,reason
+da01,da,changed-1,changed,clear,False,answer,da-2021-10-25,da-2021-10-25,31% of the Basic Pay,31% of the Basic Pay,1.0,True,True,False,
+da02,da,changed-1,changed,clear,False,not_sure,da-2022-03-31,,34% of the Basic Pay,,1.0,False,False,False,"no link decides between: da-2021-10-25, da-2022-03-31"
+da03,da,changed-2,changed,clear,False,not_sure,da-2022-03-31,,34% of the Basic Pay,,1.0,False,False,False,"no link decides between: da-2021-10-25, da-2022-03-31"
+da04,da,changed-2,changed,clear,False,answer,da-2022-10-03,da-2022-10-03,38% of the Basic Pay,38% of the Basic Pay,0.8198674865341533,True,True,False,
+da05,da,changed-3,changed,clear,False,answer,da-2022-10-03,da-2022-10-03,38% of the Basic Pay,38% of the Basic Pay,0.8198674865341533,True,True,False,
+da06,da,changed-3,changed,clear,False,answer,da-2023-04-03,da-2023-04-03,42% of the Basic Pay,42% of the Basic Pay,0.7952362744923547,True,True,False,
+da07,da,changed-4,changed,clear,False,answer,da-2023-04-03,da-2023-04-03,42% of the Basic Pay,42% of the Basic Pay,0.7952362744923547,True,True,False,
+da08,da,changed-4,changed,clear,False,answer,da-2023-10-20,da-2023-10-20,46% of the Basic Pay,46% of the Basic Pay,0.5742260252421705,True,True,False,
+da09,da,changed-5,changed,clear,False,answer,da-2023-10-20,da-2023-10-20,46% of the Basic Pay,46% of the Basic Pay,0.5742260252421705,True,True,False,
+da10,da,changed-5,changed,clear,False,not_sure,da-2024-03-12,,50% of the Basic Pay,,0.3837096982970215,False,False,False,the possible histories may disagree: 50% of the Basic Pay (38%) or no clear rule (9%) or less likely histories that were not worked out (53%)
+da11,da,changed-6,changed,clear,False,not_sure,da-2024-03-12,,50% of the Basic Pay,,0.3837096982970215,False,False,False,the possible histories may disagree: 50% of the Basic Pay (38%) or no clear rule (9%) or less likely histories that were not worked out (53%)
+da12,da,changed-6,changed,clear,False,not_sure,da-2024-10-21,,53% of the Basic Pay,,0.23860472923748266,False,False,False,the possible histories may disagree: 53% of the Basic Pay (24%) or no clear rule (5%) or less likely histories that were not worked out (71%)
+da13,da,changed-7,changed,clear,False,not_sure,da-2024-10-21,,53% of the Basic Pay,,0.23860472923748266,False,False,False,the possible histories may disagree: 53% of the Basic Pay (24%) or no clear rule (5%) or less likely histories that were not worked out (71%)
+da14,da,changed-7,changed,clear,False,not_sure,da-2025-04-02,,55% of the Basic Pay,,0.16971749503572123,False,False,False,"no link decides between: da-2024-10-21, da-2025-04-02"
+da15,da,changed-8,changed,clear,False,not_sure,da-2025-04-02,,55% of the Basic Pay,,0.16971749503572123,False,False,False,"no link decides between: da-2024-10-21, da-2025-04-02"
+da16,da,changed-8,changed,clear,False,not_sure,da-2025-10-06,,58% of the Basic Pay,,0.09267114014648906,False,False,False,"no link decides between: da-2024-10-21, da-2025-04-02, da-2025-10-06"
+da17,da,changed-9,changed,clear,False,not_sure,da-2025-10-06,,58% of the Basic Pay,,0.09267114014648906,False,False,False,"no link decides between: da-2024-10-21, da-2025-04-02, da-2025-10-06"
+da18,da,changed-9,changed,clear,False,not_sure,da-2026-04-22,,60% of the Basic Pay,,0.047694303127456976,False,False,False,"no link decides between: da-2024-10-21, da-2025-04-02, da-2025-10-06, da-2026-04-22"
+da19,da,changed-10,changed,clear,False,not_sure,da-2026-04-22,,60% of the Basic Pay,,0.047694303127456976,False,False,False,"no link decides between: da-2024-10-21, da-2025-04-02, da-2025-10-06, da-2026-04-22"
+da20,da,changed-10,changed,clear,False,not_sure,da-2026-10-29,,63% of the Basic Pay,,0.018976281786850163,False,False,False,the possible histories may disagree: 63% of the Basic Pay (2%) or no clear rule (0%) or less likely histories that were not worked out (98%)
+da21,da,same-1,same,clear,False,answer,da-2021-10-25,da-2021-10-25,31% of the Basic Pay,31% of the Basic Pay,1.0,True,True,False,
+da22,da,same-1,same,clear,False,not_sure,da-2021-10-25,,31% of the Basic Pay,,1.0,False,False,False,"no link decides between: da-2021-10-25, da-2022-03-31"
+da23,da,same-2,same,clear,False,answer,da-2022-10-03,da-2022-10-03,38% of the Basic Pay,38% of the Basic Pay,0.8198674865341533,True,True,False,
+da24,da,same-2,same,clear,False,answer,da-2022-10-03,da-2022-10-03,38% of the Basic Pay,38% of the Basic Pay,0.7952362744923547,True,True,False,
+da25,da,same-3,same,clear,False,answer,da-2023-10-20,da-2023-10-20,46% of the Basic Pay,46% of the Basic Pay,0.5742260252421705,True,True,False,
+da26,da,same-3,same,clear,False,not_sure,da-2023-10-20,,46% of the Basic Pay,,0.3837096982970215,False,False,False,the possible histories may disagree: 46% of the Basic Pay (38%) or no clear rule (9%) or less likely histories that were not worked out (53%)
+da27,da,same-4,same,clear,False,not_sure,da-2024-10-21,,53% of the Basic Pay,,0.23860472923748266,False,False,False,the possible histories may disagree: 53% of the Basic Pay (24%) or no clear rule (5%) or less likely histories that were not worked out (71%)
+da28,da,same-4,same,clear,False,not_sure,da-2024-10-21,,53% of the Basic Pay,,0.16971749503572123,False,False,False,"no link decides between: da-2024-10-21, da-2025-04-02"
+da29,da,same-5,same,clear,False,not_sure,da-2025-10-06,,58% of the Basic Pay,,0.09267114014648906,False,False,False,"no link decides between: da-2024-10-21, da-2025-04-02, da-2025-10-06"
+da30,da,same-5,same,clear,False,not_sure,da-2025-10-06,,58% of the Basic Pay,,0.047694303127456976,False,False,False,"no link decides between: da-2024-10-21, da-2025-04-02, da-2025-10-06, da-2026-04-22"

@@ -1,0 +1,14 @@
+Real orders: 11 orders, 30 questions
+
+        right order     right rate      both of a pair    wrong, of given   used a future order
+M1      12 of 30        8 of 30         2 of 15           18 of 30          7 of 30
+M2      16 of 30        17 of 30        4 of 15           14 of 30          0 of 30
+M3      14 of 30        14 of 30        5 of 15           0 of 14           0 of 30
+Ours    11 of 30        11 of 30        3 of 15           0 of 11           0 of 30
+
+Reading the orders:
+rate_right    11 of 11
+start_right   7 of 11
+link_right    11 of 11
+
+The labels were drafted by an AI and checked by Shrey.

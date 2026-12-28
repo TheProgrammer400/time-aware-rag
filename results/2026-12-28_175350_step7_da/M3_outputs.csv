@@ -1,0 +1,31 @@
+question_id,family_id,pair_id,pair_kind,hardest_link,link_matters,status,expected_notice,picked_notice,expected_value,value,confidence,right_notice,right_value,leak,reason
+da01,da,changed-1,changed,clear,False,answer,da-2021-10-25,da-2021-10-25,31% of the Basic Pay,31% of the Basic Pay,1,True,True,False,
+da02,da,changed-1,changed,clear,False,not_sure,da-2022-03-31,,34% of the Basic Pay,,0.9523809523809524,False,False,False,"no link decides between: da-2021-10-25, da-2022-03-31"
+da03,da,changed-2,changed,clear,False,not_sure,da-2022-03-31,,34% of the Basic Pay,,0.9523809523809524,False,False,False,"no link decides between: da-2021-10-25, da-2022-03-31"
+da04,da,changed-2,changed,clear,False,answer,da-2022-10-03,da-2022-10-03,38% of the Basic Pay,38% of the Basic Pay,0.8198674865341533,True,True,False,
+da05,da,changed-3,changed,clear,False,answer,da-2022-10-03,da-2022-10-03,38% of the Basic Pay,38% of the Basic Pay,0.8198674865341533,True,True,False,
+da06,da,changed-3,changed,clear,False,answer,da-2023-04-03,da-2023-04-03,42% of the Basic Pay,42% of the Basic Pay,0.7952362744923547,True,True,False,
+da07,da,changed-4,changed,clear,False,answer,da-2023-04-03,da-2023-04-03,42% of the Basic Pay,42% of the Basic Pay,0.7952362744923547,True,True,False,
+da08,da,changed-4,changed,clear,False,answer,da-2023-10-20,da-2023-10-20,46% of the Basic Pay,46% of the Basic Pay,0.5742260252421705,True,True,False,
+da09,da,changed-5,changed,clear,False,answer,da-2023-10-20,da-2023-10-20,46% of the Basic Pay,46% of the Basic Pay,0.5742260252421705,True,True,False,
+da10,da,changed-5,changed,clear,False,answer,da-2024-03-12,da-2024-03-12,50% of the Basic Pay,50% of the Basic Pay,0.3837096982970215,True,True,False,
+da11,da,changed-6,changed,clear,False,answer,da-2024-03-12,da-2024-03-12,50% of the Basic Pay,50% of the Basic Pay,0.3837096982970215,True,True,False,
+da12,da,changed-6,changed,clear,False,not_sure,da-2024-10-21,,53% of the Basic Pay,,0.23860472923748266,False,False,False,the links are only 24% likely to be right
+da13,da,changed-7,changed,clear,False,not_sure,da-2024-10-21,,53% of the Basic Pay,,0.23860472923748266,False,False,False,the links are only 24% likely to be right
+da14,da,changed-7,changed,clear,False,not_sure,da-2025-04-02,,55% of the Basic Pay,,0.13874243890752877,False,False,False,the links are only 14% likely to be right
+da15,da,changed-8,changed,clear,False,not_sure,da-2025-04-02,,55% of the Basic Pay,,0.13874243890752877,False,False,False,the links are only 14% likely to be right
+da16,da,changed-8,changed,clear,False,not_sure,da-2025-10-06,,58% of the Basic Pay,,0.07575777616538079,False,False,False,the links are only 8% likely to be right
+da17,da,changed-9,changed,clear,False,not_sure,da-2025-10-06,,58% of the Basic Pay,,0.07575777616538079,False,False,False,the links are only 8% likely to be right
+da18,da,changed-9,changed,clear,False,not_sure,da-2026-04-22,,60% of the Basic Pay,,0.038989639438795624,False,False,False,the links are only 4% likely to be right
+da19,da,changed-10,changed,clear,False,not_sure,da-2026-04-22,,60% of the Basic Pay,,0.038989639438795624,False,False,False,the links are only 4% likely to be right
+da20,da,changed-10,changed,clear,False,not_sure,da-2026-10-29,,63% of the Basic Pay,,0.018976281786850163,False,False,False,the links are only 2% likely to be right
+da21,da,same-1,same,clear,False,answer,da-2021-10-25,da-2021-10-25,31% of the Basic Pay,31% of the Basic Pay,1,True,True,False,
+da22,da,same-1,same,clear,False,not_sure,da-2021-10-25,,31% of the Basic Pay,,0.9523809523809524,False,False,False,"no link decides between: da-2021-10-25, da-2022-03-31"
+da23,da,same-2,same,clear,False,answer,da-2022-10-03,da-2022-10-03,38% of the Basic Pay,38% of the Basic Pay,0.8198674865341533,True,True,False,
+da24,da,same-2,same,clear,False,answer,da-2022-10-03,da-2022-10-03,38% of the Basic Pay,38% of the Basic Pay,0.7952362744923547,True,True,False,
+da25,da,same-3,same,clear,False,answer,da-2023-10-20,da-2023-10-20,46% of the Basic Pay,46% of the Basic Pay,0.5742260252421705,True,True,False,
+da26,da,same-3,same,clear,False,answer,da-2023-10-20,da-2023-10-20,46% of the Basic Pay,46% of the Basic Pay,0.3837096982970215,True,True,False,
+da27,da,same-4,same,clear,False,not_sure,da-2024-10-21,,53% of the Basic Pay,,0.23860472923748266,False,False,False,the links are only 24% likely to be right
+da28,da,same-4,same,clear,False,not_sure,da-2024-10-21,,53% of the Basic Pay,,0.13874243890752877,False,False,False,the links are only 14% likely to be right
+da29,da,same-5,same,clear,False,not_sure,da-2025-10-06,,58% of the Basic Pay,,0.07575777616538079,False,False,False,the links are only 8% likely to be right
+da30,da,same-5,same,clear,False,not_sure,da-2025-10-06,,58% of the Basic Pay,,0.038989639438795624,False,False,False,the links are only 4% likely to be right

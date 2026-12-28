@@ -1,0 +1,12 @@
+order,rate,start_date,rate_right,start_right,link_right
+da-2021-10-25,31% of the Basic Pay,2021-07-01,True,True,True
+da-2022-03-31,34% of the Basic Pay,,True,False,True
+da-2022-10-03,38% of the Basic Pay,2022-07-01,True,True,True
+da-2023-04-03,42% of the Basic Pay,2023-01-01,True,True,True
+da-2023-10-20,46% of the Basic Pay,2023-07-01,True,True,True
+da-2024-03-12,50% of the Basic Pay,2024-01-01,True,True,True
+da-2024-10-21,53% of the Basic Pay,2024-07-01,True,True,True
+da-2025-04-02,55% of the Basic Pay,,True,False,True
+da-2025-10-06,58% of the Basic Pay,,True,False,True
+da-2026-04-22,60% of the Basic Pay,,True,False,True
+da-2026-10-29,63% of the Basic Pay,2026-07-01,True,True,True
