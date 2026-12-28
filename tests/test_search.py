@@ -1,5 +1,6 @@
 """Search and the M1/M2 baselines. The embeddings are made up, so no Ollama is needed."""
 
+from dataclasses import replace
 from datetime import date
 
 import pytest
@@ -10,7 +11,7 @@ from timerag.extract.read_notices import load_notices
 from timerag.generate.questions import Question
 from timerag.models import read_csv
 from timerag.search import baselines
-from timerag.search.baselines import m1, m2
+from timerag.search.baselines import find_rule, m1, m2
 from timerag.search.embed import Embedder
 from timerag.search.hybrid import fuse, rank_by_meaning, rank_by_words
 
@@ -102,3 +103,29 @@ def test_later_notices_do_not_change_what_m2_answers(embedder):
     assert m2("library fine", known_at, NOTICES, embedder) == m2(
         "library fine", known_at, early, embedder
     )
+
+
+# --- M3 and Ours look for the rule by its title. ---------------------------------------------
+
+FINE = replace(FINE_10, provision="city-library-fine")
+# This notice shares the date and the words "regular members" with the question below.
+FEE = replace(HOSTEL, provision="city-hostel-fee",
+              text="Hostel. From 3 February 2026 regular members pay Rs 9.")  # fmt: skip
+ASKED = "What was the library fine at City for regular members on 3 February 2026?"
+
+
+def test_the_rule_is_found_by_its_title_not_by_shared_dates(embedder):
+    assert rank_by_words(ASKED, [FINE, FEE])[0] == "H"  # the notice text misleads
+    assert find_rule(ASKED, date(2026, 3, 1), [FINE, FEE], embedder) == "city-library-fine"
+
+
+def test_a_rule_is_unknown_before_its_first_notice(embedder):
+    assert find_rule(ASKED, date(2026, 1, 10), [FINE, FEE], embedder) == "city-hostel-fee"
+    assert find_rule(ASKED, date(2025, 1, 1), [FINE, FEE], embedder) is None
+
+
+def test_the_rule_search_never_receives_a_later_notice(monkeypatch):
+    received = []
+    monkeypatch.setattr(baselines, "search", lambda q, given, e: received.append(given) or [])
+    find_rule(ASKED, date(2026, 1, 10), [FINE, FEE], None)
+    assert [n.doc_id for n in received[0]] == ["city-hostel-fee"]

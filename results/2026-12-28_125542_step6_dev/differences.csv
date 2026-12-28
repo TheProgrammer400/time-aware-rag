@@ -1,0 +1,31 @@
+first,second,score,difference,low,high,could_be_luck
+M2,M1,right notice,0.0449438202247191,-0.02808988764044945,0.11797752808988766,True
+M2,M1,both of a pair right,0.013333333333333336,-0.10666666666666666,0.13333333333333336,True
+M2,M1,"wrong, of given",-0.0449438202247191,-0.11797752808988768,0.0280898876404495,True
+M3,M2,right notice,0.1685393258426966,0.04496965000645744,0.3089563526361279,False
+M3,M2,both of a pair right,0.1733333333333333,0.0,0.36,True
+M3,M2,"wrong, of given",-0.5654017383930464,-0.6368286099865047,-0.495624332295394,False
+Ours,M2,right notice,0.1910112359550562,0.06989247311827956,0.3263039621525724,False
+Ours,M2,both of a pair right,0.28,0.10666666666666662,0.4666666666666666,False
+Ours,M2,"wrong, of given",-0.5572426358943212,-0.6294117647058823,-0.4897229994604551,False
+Ours,M3,right notice,0.022471910112359605,-0.05420553180463792,0.09411764705882353,True
+Ours,M3,both of a pair right,0.10666666666666669,0.0,0.24,True
+Ours,M3,"wrong, of given",0.008159102498725142,-0.002717160534091506,0.027516680567139285,True
+"Ours, never not sure","M3, never not sure",right notice,0.0,0.0,0.0,True
+"Ours, never not sure","M3, never not sure",both of a pair right,0.0,0.0,0.0,True
+"Ours, never not sure","M3, never not sure","wrong, of given",0.0,0.0,0.0,True
+"Ours, true links",Ours,right notice,0.3370786516853932,0.20430107526881724,0.46701444622792937,False
+"Ours, true links",Ours,both of a pair right,0.48,0.30666666666666664,0.6533333333333333,False
+"Ours, true links",Ours,"wrong, of given",-0.009483167377904222,-0.049929397342332385,0.018884111812950338,True
+Ours,"Ours, no known_at",right notice,0.4382022471910113,0.3505747126436781,0.5301027639971652,False
+Ours,"Ours, no known_at",both of a pair right,0.38666666666666666,0.2533333333333333,0.52,False
+Ours,"Ours, no known_at","wrong, of given",-0.25868725868725867,-0.3482752489331437,-0.20383301034093498,False
+Ours,"Ours, never not sure",right notice,-0.2528089887640449,-0.3789473684210526,-0.13258765398673344,False
+Ours,"Ours, never not sure",both of a pair right,-0.31999999999999995,-0.4933333333333333,-0.16000000000000003,False
+Ours,"Ours, never not sure","wrong, of given",-0.07823613086770981,-0.14974951911348922,-0.022515939472493633,False
+"Ours, never not sure","Ours, no links",right notice,0.005617977528089901,-0.03296703296703296,0.04942396313364049,True
+"Ours, never not sure","Ours, no links",both of a pair right,0.039999999999999925,0.0,0.12,True
+"Ours, never not sure","Ours, no links","wrong, of given",-0.026165413533834586,-0.06593406593406592,0.0,True
+"Ours, never not sure","Ours, neither",right notice,0.247191011235955,0.1823529411764706,0.31868131868131866,False
+"Ours, never not sure","Ours, neither",both of a pair right,0.48,0.36,0.5866666666666667,False
+"Ours, never not sure","Ours, neither","wrong, of given",-0.23010269576379977,-0.2839463675587713,-0.17327355670913952,False

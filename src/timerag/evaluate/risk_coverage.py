@@ -117,6 +117,7 @@ def draw(curves: dict[str, list[Point]], title: str, path: Path) -> None:
 
 
 def save_table(path: Path, rows: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=list(rows[0]))
         writer.writeheader()

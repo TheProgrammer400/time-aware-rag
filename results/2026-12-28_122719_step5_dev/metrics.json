@@ -1,0 +1,364 @@
+{
+ "M1": {
+  "right notice": [
+   66,
+   178
+  ],
+  "right value": [
+   67,
+   178
+  ],
+  "both of a pair right": [
+   13,
+   75
+  ],
+  "answered": [
+   178,
+   178
+  ],
+  "right notice, of those answered": [
+   66,
+   178
+  ],
+  "used a future notice": [
+   16,
+   178
+  ],
+  "right notice, link none": [
+   13,
+   20
+  ],
+  "right notice, link clear": [
+   15,
+   39
+  ],
+  "right notice, link vague": [
+   22,
+   69
+  ],
+  "right notice, link missing": [
+   16,
+   50
+  ],
+  "right notice, exempt group": [
+   9,
+   14
+  ],
+  "right notice, same day, others": [
+   3,
+   14
+  ],
+  "right notice, link matters": [
+   5,
+   49
+  ],
+  "right notice, link does not matter": [
+   61,
+   129
+  ]
+ },
+ "M2": {
+  "right notice": [
+   74,
+   178
+  ],
+  "right value": [
+   76,
+   178
+  ],
+  "both of a pair right": [
+   14,
+   75
+  ],
+  "answered": [
+   178,
+   178
+  ],
+  "right notice, of those answered": [
+   74,
+   178
+  ],
+  "used a future notice": [
+   0,
+   178
+  ],
+  "right notice, link none": [
+   19,
+   20
+  ],
+  "right notice, link clear": [
+   14,
+   39
+  ],
+  "right notice, link vague": [
+   22,
+   69
+  ],
+  "right notice, link missing": [
+   19,
+   50
+  ],
+  "right notice, exempt group": [
+   9,
+   14
+  ],
+  "right notice, same day, others": [
+   2,
+   14
+  ],
+  "right notice, link matters": [
+   10,
+   49
+  ],
+  "right notice, link does not matter": [
+   64,
+   129
+  ]
+ },
+ "M3": {
+  "right notice": [
+   101,
+   178
+  ],
+  "right value": [
+   101,
+   178
+  ],
+  "both of a pair right": [
+   26,
+   75
+  ],
+  "answered": [
+   105,
+   178
+  ],
+  "right notice, of those answered": [
+   101,
+   105
+  ],
+  "used a future notice": [
+   0,
+   178
+  ],
+  "right notice, link none": [
+   20,
+   20
+  ],
+  "right notice, link clear": [
+   36,
+   39
+  ],
+  "right notice, link vague": [
+   24,
+   69
+  ],
+  "right notice, link missing": [
+   21,
+   50
+  ],
+  "right notice, exempt group": [
+   3,
+   14
+  ],
+  "right notice, same day, others": [
+   3,
+   14
+  ],
+  "right notice, link matters": [
+   14,
+   49
+  ],
+  "right notice, link does not matter": [
+   87,
+   129
+  ]
+ },
+ "Ours": {
+  "right notice": [
+   105,
+   178
+  ],
+  "right value": [
+   105,
+   178
+  ],
+  "both of a pair right": [
+   34,
+   75
+  ],
+  "answered": [
+   109,
+   178
+  ],
+  "right notice, of those answered": [
+   105,
+   109
+  ],
+  "used a future notice": [
+   0,
+   178
+  ],
+  "right notice, link none": [
+   20,
+   20
+  ],
+  "right notice, link clear": [
+   36,
+   39
+  ],
+  "right notice, link vague": [
+   27,
+   69
+  ],
+  "right notice, link missing": [
+   22,
+   50
+  ],
+  "right notice, exempt group": [
+   4,
+   14
+  ],
+  "right notice, same day, others": [
+   3,
+   14
+  ],
+  "right notice, link matters": [
+   12,
+   49
+  ],
+  "right notice, link does not matter": [
+   93,
+   129
+  ]
+ },
+ "M3 (regex)": {
+  "right notice": [
+   98,
+   178
+  ],
+  "right value": [
+   98,
+   178
+  ],
+  "both of a pair right": [
+   23,
+   75
+  ],
+  "answered": [
+   102,
+   178
+  ],
+  "right notice, of those answered": [
+   98,
+   102
+  ],
+  "used a future notice": [
+   0,
+   178
+  ],
+  "right notice, link none": [
+   20,
+   20
+  ],
+  "right notice, link clear": [
+   36,
+   39
+  ],
+  "right notice, link vague": [
+   24,
+   69
+  ],
+  "right notice, link missing": [
+   18,
+   50
+  ],
+  "right notice, exempt group": [
+   3,
+   14
+  ],
+  "right notice, same day, others": [
+   3,
+   14
+  ],
+  "right notice, link matters": [
+   10,
+   49
+  ],
+  "right notice, link does not matter": [
+   88,
+   129
+  ]
+ },
+ "Ours (regex)": {
+  "right notice": [
+   105,
+   178
+  ],
+  "right value": [
+   105,
+   178
+  ],
+  "both of a pair right": [
+   33,
+   75
+  ],
+  "answered": [
+   109,
+   178
+  ],
+  "right notice, of those answered": [
+   105,
+   109
+  ],
+  "used a future notice": [
+   0,
+   178
+  ],
+  "right notice, link none": [
+   20,
+   20
+  ],
+  "right notice, link clear": [
+   36,
+   39
+  ],
+  "right notice, link vague": [
+   29,
+   69
+  ],
+  "right notice, link missing": [
+   20,
+   50
+  ],
+  "right notice, exempt group": [
+   6,
+   14
+  ],
+  "right notice, same day, others": [
+   3,
+   14
+  ],
+  "right notice, link matters": [
+   10,
+   49
+  ],
+  "right notice, link does not matter": [
+   95,
+   129
+  ]
+ },
+ "question reader": {
+  "valid_at": [
+   178,
+   178
+  ],
+  "known_at": [
+   178,
+   178
+  ],
+  "who": [
+   178,
+   178
+  ]
+ }
+}

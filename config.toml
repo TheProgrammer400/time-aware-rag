@@ -31,11 +31,11 @@ question_label = "search_query: "
 timeout_seconds = 120
 
 [answer]
-# M3 says "not sure" below this confidence. 0 means never. Chosen on dev in Step 5.
-min_confidence = 0.37
+# M3 says "not sure" below this confidence. 0 means never. Chosen on dev in Step 6.
+min_confidence = 0.24
 # Ours says "not sure" when the histories that disagree hold this share or more. 1 means never.
-# Histories that were not worked out count as disagreeing. Chosen on dev in Step 5.
-max_disagreement = 0.545
+# Histories that were not worked out count as disagreeing. Chosen on dev in Step 6.
+max_disagreement = 0.59
 
 [evaluate]
 # Both limits above are chosen on dev by one rule: answer as many questions as possible while

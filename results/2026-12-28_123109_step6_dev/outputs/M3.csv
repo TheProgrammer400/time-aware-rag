@@ -1,0 +1,179 @@
+question_id,family_id,pair_id,pair_kind,hardest_link,link_matters,status,expected_notice,picked_notice,expected_value,value,confidence,right_notice,right_value,leak,reason
+q0001,dev-04,dev-04-changed-2,changed,vague,True,not_sure,harbour-transport-office-12-2021,,Rs 24 per km,,0.23293560728119536,False,False,False,the links are only 23% likely to be right
+q0002,dev-03,dev-03-changed-2,changed,none,False,answer,northfield-college-2-2020,northfield-college-2-2020,Rs 24 per km,Rs 24 per km,1,True,True,False,
+q0003,dev-15,dev-15-changed-1,changed,clear,False,answer,harbour-transport-office-2-2022,harbour-transport-office-2-2022,Rs 400 per day,Rs 400 per day,0.8029679534978408,True,True,False,
+q0004,dev-14,dev-14-changed-2,changed,missing,True,answer,northfield-college-4-2022,northfield-college-4-2022,Rs 800,Rs 800,0.3754319605349873,True,True,False,
+q0005,dev-10,dev-10-same-1,same,vague,False,not_sure,lakeview-institute-4-2022,,Rs 300 per month,,0.33354537500655024,False,False,False,the links are only 33% likely to be right
+q0006,dev-08,dev-08-same-1,same,none,False,answer,harbour-transport-office-2-2020,harbour-transport-office-2-2020,Rs 6500 per month,Rs 6500 per month,1,True,True,False,
+q0007,dev-05,dev-05-changed-1,changed,vague,False,answer,lakeview-institute-6-2020,lakeview-institute-6-2020,Rs 550 per day,Rs 550 per day,0.45181287911497936,True,True,False,
+q0008,dev-12,dev-12-same-2,same,vague,True,not_sure,northfield-college-6-2022,,50%,,0.12194942845098432,False,False,False,the links are only 12% likely to be right
+q0009,dev-01,dev-01-changed-1,changed,vague,False,not_sure,northfield-college-10-2021,,Rs 400 per month,,0.35621547202135817,False,False,False,the links are only 36% likely to be right
+q0010,dev-14,dev-14-same-1,same,missing,False,answer,northfield-college-5-2021,northfield-college-5-2021,Rs 400,Rs 400,0.9353897094061779,True,True,False,
+q0011,dev-07,dev-07-changed-1,changed,clear,False,answer,lakeview-institute-2-2019,lakeview-institute-2-2019,50%,50%,0.9897810218978103,True,True,False,
+q0012,dev-04,dev-04-changed-2,changed,clear,False,answer,harbour-transport-office-5-2020,harbour-transport-office-1-2020,Rs 10 per km,Rs 4 per day,0.45119151672735813,False,False,False,
+q0013,dev-15,dev-15-same-1,same,clear,False,answer,harbour-transport-office-2-2022,harbour-transport-office-2-2022,Rs 400 per day,Rs 400 per day,0.8029679534978408,True,True,False,
+q0014,dev-06,dev-06-same-2,same,missing,False,answer,lakeview-institute-7-2022,lakeview-institute-7-2022,75 days,75 days,0.5670549204018138,True,True,False,
+q0015,dev-13,dev-13-same-2,same,missing,True,not_sure,lakeview-institute-7-2020,,Rs 4 per day,,0.26235972837514654,False,False,False,the links are only 26% likely to be right
+q0016,dev-11,dev-11-changed-1,changed,none,False,answer,northfield-college-1-2019,northfield-college-1-2019,85 days,85 days,1,True,True,False,
+q0017,dev-03,dev-03-changed-3,changed,vague,False,not_sure,northfield-college-4-2020,,Rs 16 per km,,0.3691566955042021,False,False,False,the links are only 37% likely to be right
+q0018,dev-14,dev-14-changed-2,changed,missing,False,answer,northfield-college-5-2021,northfield-college-5-2021,Rs 400,Rs 400,0.9523809523809524,True,True,False,
+q0019,dev-02,dev-02-same-2,same,vague,False,not_sure,harbour-transport-office-1-2019,,Rs 12 per day,,0.1757889026210486,False,False,False,the links are only 18% likely to be right
+q0020,dev-04,dev-04-same-1,same,vague,False,not_sure,harbour-transport-office-8-2021,,Rs 20 per km,,0.23293560728119536,False,False,False,the links are only 23% likely to be right
+q0021,dev-12,dev-12-changed-3,changed,vague,False,answer,northfield-college-1-2023,northfield-college-1-2023,65%,65%,0.49418162458168546,True,True,False,
+q0022,dev-11,dev-11-same-2,same,none,False,answer,northfield-college-1-2019,northfield-college-1-2019,85 days,85 days,1,True,True,False,
+q0023,dev-09,dev-09-same-2,same,clear,False,answer,lakeview-institute-1-2022,lakeview-institute-1-2022,Rs 5000 per month,Rs 5000 per month,0.9733190821139244,True,True,False,
+q0024,dev-05,dev-05-same-2,same,none,False,answer,lakeview-institute-3-2019,lakeview-institute-3-2019,Rs 350 per day,Rs 350 per day,1,True,True,False,
+q0025,dev-06,dev-06-changed-3,changed,missing,False,not_sure,lakeview-institute-6-2023,,25 days,,0.2559126949756297,False,False,False,the links are only 26% likely to be right
+q0026,dev-06,dev-06-changed-2,changed,missing,False,answer,lakeview-institute-3-2023,lakeview-institute-3-2023,35 days,35 days,0.9353897094061779,True,True,False,
+q0027,dev-03,dev-03-changed-3,changed,none,False,answer,northfield-college-2-2020,northfield-college-2-2020,Rs 24 per km,Rs 24 per km,1,True,True,False,
+q0028,dev-01,dev-01-changed-1,changed,clear,False,answer,northfield-college-7-2021,northfield-college-7-2021,Rs 250 per month,Rs 250 per month,0.9733190821139244,True,True,False,
+q0029,dev-01,dev-01-changed-3,changed,clear,False,answer,northfield-college-10-2021,northfield-college-10-2021,Rs 400 per month,Rs 400 per month,0.9475021851274522,True,True,False,
+q0030,dev-01,dev-01-changed-2,changed,clear,False,answer,northfield-college-7-2021,northfield-college-7-2021,Rs 250 per month,Rs 250 per month,0.9733190821139244,True,True,False,
+q0031,dev-05,dev-05-changed-3,changed,vague,True,not_sure,lakeview-institute-3-2019,,Rs 350 per day,,0.16535454914715556,False,False,False,the links are only 17% likely to be right
+q0032,dev-11,dev-11-same-2,same,missing,False,answer,northfield-college-1-2019,northfield-college-1-2019,85 days,85 days,0.9523809523809524,True,True,False,
+q0033,dev-15,dev-15-changed-3,changed,vague,True,not_sure,harbour-transport-office-5-2022,,Rs 450 per day,,0.35515890250866033,False,False,False,the links are only 36% likely to be right
+q0034,dev-14,dev-14-changed-1,changed,missing,True,answer,northfield-college-5-2021,northfield-college-5-2021,Rs 400,Rs 400,0.3754319605349873,True,True,False,
+q0035,dev-15,dev-15-changed-2,changed,clear,False,answer,harbour-transport-office-10-2021,harbour-transport-office-10-2021,Rs 600 per day,Rs 600 per day,0.9733190821139244,True,True,False,
+q0036,dev-12,dev-12-same-1,same,vague,False,answer,northfield-college-1-2023,northfield-college-1-2023,65%,65%,0.3881243809499995,True,True,False,
+q0037,dev-10,dev-10-changed-2,changed,vague,False,answer,lakeview-institute-2-2023,lakeview-institute-2-2023,Rs 400 per month,Rs 400 per month,0.9353897094061779,True,True,False,
+q0038,dev-04,dev-04-changed-3,changed,clear,False,answer,harbour-transport-office-5-2020,harbour-transport-office-5-2020,Rs 10 per km,Rs 10 per km,0.9909993076390492,True,True,False,
+q0039,dev-07,dev-07-same-2,same,clear,False,answer,lakeview-institute-2-2019,lakeview-institute-2-2019,50%,50%,0.9897810218978103,True,True,False,
+q0040,dev-13,dev-13-changed-3,changed,missing,True,not_sure,lakeview-institute-4-2021,,Rs 10 per day,,0.14878809879749444,False,False,False,the links are only 15% likely to be right
+q0041,dev-13,dev-13-changed-1,changed,none,False,answer,lakeview-institute-4-2020,lakeview-institute-4-2020,Rs 6 per day,Rs 6 per day,1,True,True,False,
+q0042,dev-08,dev-08-same-1,same,vague,False,not_sure,harbour-transport-office-2-2020,,Rs 6500 per month,,0.252711859059704,False,False,False,the links are only 25% likely to be right
+q0043,dev-01,dev-01-same-1,same,none,False,answer,northfield-college-2-2021,northfield-college-2-2021,Rs 500 per month,Rs 500 per month,1,True,True,False,
+q0044,dev-05,dev-05-changed-3,changed,vague,True,answer,lakeview-institute-1-2020,lakeview-institute-1-2020,Rs 700 per day,Rs 700 per day,0.45181287911497936,True,True,False,
+q0045,dev-01,dev-01-same-2,same,clear,False,answer,northfield-college-2-2021,northfield-college-2-2021,Rs 500 per month,Rs 500 per month,0.9909993076390492,True,True,False,
+q0046,dev-03,dev-03-same-1,same,vague,True,not_sure,northfield-college-1-2021,,Rs 10 per km,,0.10385513367581989,False,False,False,the links are only 10% likely to be right
+q0047,dev-08,dev-08-same-2,same,vague,False,answer,harbour-transport-office-2-2020,harbour-transport-office-2-2020,Rs 6500 per month,Rs 6500 per month,0.8304840508660524,True,True,False,
+q0048,dev-08,dev-08-changed-2,changed,vague,False,answer,harbour-transport-office-7-2020,harbour-transport-office-7-2020,Rs 7000 per month,Rs 7000 per month,0.853112517086669,True,True,False,
+q0049,dev-03,dev-03-same-2,same,vague,False,not_sure,northfield-college-4-2020,,Rs 16 per km,,0.10385513367581989,False,False,False,the links are only 10% likely to be right
+q0050,dev-04,dev-04-changed-3,changed,vague,True,not_sure,harbour-transport-office-12-2021,,Rs 24 per km,,0.23293560728119536,False,False,False,the links are only 23% likely to be right
+q0051,dev-07,dev-07-changed-1,changed,missing,True,not_sure,lakeview-institute-5-2020,,75%,,0.24606970735691783,False,False,False,the links are only 25% likely to be right
+q0052,dev-12,dev-12-changed-2,changed,vague,True,answer,northfield-college-1-2023,northfield-college-1-2023,65%,65%,0.3881243809499995,True,True,False,
+q0053,dev-04,dev-04-same-2,same,vague,True,answer,harbour-transport-office-8-2020,harbour-transport-office-8-2020,Rs 24 per km,Rs 24 per km,0.45181287911497936,True,True,False,
+q0054,dev-06,dev-06-changed-3,changed,missing,False,answer,lakeview-institute-3-2023,lakeview-institute-3-2023,35 days,35 days,0.9353897094061779,True,True,False,
+q0055,dev-15,dev-15-changed-1,changed,clear,False,answer,harbour-transport-office-10-2021,harbour-transport-office-10-2021,Rs 600 per day,Rs 600 per day,0.9909993076390492,True,True,False,
+q0056,dev-07,dev-07-same-1,same,missing,True,not_sure,lakeview-institute-1-2019,,85%,,0.38831362261346364,False,False,False,"no link decides between: lakeview-institute-2-2019, lakeview-institute-5-2020"
+q0057,dev-10,dev-10-changed-3,changed,vague,False,not_sure,lakeview-institute-8-2023,,Rs 100 per month,,0.33354537500655024,False,False,False,the links are only 33% likely to be right
+q0058,dev-03,dev-03-same-2,same,clear,False,answer,northfield-college-4-2020,northfield-college-1-2020,Rs 16 per km,55 days,0.41981975695359797,False,False,False,
+q0059,dev-02,dev-02-changed-1,changed,clear,False,answer,harbour-transport-office-1-2020,harbour-transport-office-1-2020,Rs 4 per day,Rs 4 per day,0.9733190821139244,True,True,False,
+q0060,dev-07,dev-07-changed-3,changed,missing,True,not_sure,lakeview-institute-5-2020,,75%,,0.24606970735691783,False,False,False,the links are only 25% likely to be right
+q0061,dev-04,dev-04-same-2,same,vague,True,not_sure,harbour-transport-office-12-2021,,Rs 24 per km,,0.23293560728119536,False,False,False,the links are only 23% likely to be right
+q0062,dev-11,dev-11-changed-1,changed,missing,False,answer,northfield-college-2-2019,northfield-college-2-2019,95 days,95 days,0.9353897094061779,True,True,False,
+q0063,dev-10,dev-10-changed-2,changed,vague,True,answer,lakeview-institute-6-2022,lakeview-institute-6-2022,Rs 450 per month,Rs 450 per month,0.445423671145799,True,True,False,
+q0064,dev-10,dev-10-same-1,same,none,False,answer,lakeview-institute-4-2022,lakeview-institute-4-2022,Rs 300 per month,Rs 300 per month,1,True,True,False,
+q0065,dev-13,dev-13-same-1,same,missing,True,not_sure,lakeview-institute-4-2021,,Rs 10 per day,,0.26235972837514654,False,False,False,the links are only 26% likely to be right
+q0066,dev-10,dev-10-changed-3,changed,vague,True,answer,lakeview-institute-6-2022,lakeview-institute-6-2022,Rs 450 per month,Rs 450 per month,0.445423671145799,True,True,False,
+q0067,dev-07,dev-07-changed-3,changed,clear,False,answer,lakeview-institute-2-2019,lakeview-institute-2-2019,50%,50%,0.9721225315711796,True,True,False,
+q0068,dev-06,dev-06-changed-2,changed,missing,False,not_sure,lakeview-institute-6-2023,,25 days,,0.08436682251943836,False,False,False,the links are only 8% likely to be right
+q0069,dev-10,dev-10-same-2,same,missing,False,not_sure,lakeview-institute-4-2022,,Rs 300 per month,,0.24084720613403293,False,False,False,the links are only 24% likely to be right
+q0070,dev-11,dev-11-changed-3,changed,missing,False,answer,northfield-college-2-2019,northfield-college-2-2019,95 days,95 days,0.9353897094061779,True,True,False,
+q0071,dev-03,dev-03-same-1,same,vague,True,not_sure,northfield-college-1-2021,,Rs 10 per km,,0.3691566955042021,False,False,False,the links are only 37% likely to be right
+q0072,dev-09,dev-09-same-1,same,clear,False,answer,lakeview-institute-1-2022,lakeview-institute-1-2022,Rs 5000 per month,Rs 5000 per month,0.7641146654253647,True,True,False,
+q0073,dev-10,dev-10-changed-1,changed,missing,False,not_sure,lakeview-institute-8-2023,,Rs 100 per month,,0.24084720613403293,False,False,False,the links are only 24% likely to be right
+q0074,dev-03,dev-03-changed-1,changed,none,False,answer,northfield-college-2-2020,northfield-college-2-2020,Rs 24 per km,Rs 24 per km,1,True,True,False,
+q0075,dev-05,dev-05-changed-2,changed,vague,True,not_sure,lakeview-institute-3-2019,,Rs 350 per day,,0.0545124887298315,False,False,False,the links are only 5% likely to be right
+q0076,dev-09,dev-09-changed-2,changed,clear,False,answer,lakeview-institute-5-2023,lakeview-institute-5-2023,Rs 3000 per month,Rs 3000 per month,0.7641146654253647,True,True,False,
+q0077,dev-09,dev-09-changed-3,changed,clear,False,answer,lakeview-institute-2-2022,lakeview-institute-2-2022,Rs 7000 per month,Rs 7000 per month,0.9733190821139244,True,True,False,
+q0078,dev-09,dev-09-changed-2,changed,clear,False,answer,lakeview-institute-2-2022,lakeview-institute-2-2022,Rs 7000 per month,Rs 7000 per month,0.9475021851274522,True,True,False,
+q0079,dev-10,dev-10-changed-1,changed,vague,False,answer,lakeview-institute-2-2023,lakeview-institute-2-2023,Rs 400 per month,Rs 400 per month,0.9353897094061779,True,True,False,
+q0080,dev-14,dev-14-changed-3,changed,none,False,answer,northfield-college-3-2021,northfield-college-3-2021,Rs 600,Rs 600,1,True,True,False,
+q0081,dev-05,dev-05-same-1,same,vague,False,answer,lakeview-institute-1-2020,lakeview-institute-1-2020,Rs 700 per day,Rs 700 per day,0.853112517086669,True,True,False,
+q0082,dev-08,dev-08-changed-3,changed,vague,False,answer,harbour-transport-office-7-2020,harbour-transport-office-7-2020,Rs 7000 per month,Rs 7000 per month,0.853112517086669,True,True,False,
+q0083,dev-04,dev-04-changed-1,changed,none,False,answer,harbour-transport-office-5-2020,harbour-transport-office-5-2020,Rs 10 per km,Rs 10 per km,1,True,True,False,
+q0084,dev-06,dev-06-same-2,same,missing,False,not_sure,lakeview-institute-7-2022,,75 days,,0.35440932525113367,False,False,False,the links are only 35% likely to be right
+q0085,dev-15,dev-15-same-2,same,none,False,answer,harbour-transport-office-9-2021,harbour-transport-office-9-2021,Rs 300 per day,Rs 300 per day,1,True,True,False,
+q0086,dev-02,dev-02-same-1,same,vague,True,not_sure,harbour-transport-office-1-2019,,Rs 12 per day,,0.037367431828045944,False,False,False,the links are only 4% likely to be right
+q0087,dev-12,dev-12-changed-3,changed,vague,False,not_sure,northfield-college-5-2023,,85%,,0.12194942845098432,False,False,False,the links are only 12% likely to be right
+q0088,dev-14,dev-14-changed-1,changed,none,False,answer,northfield-college-3-2021,northfield-college-3-2021,Rs 600,Rs 600,1,True,True,False,
+q0089,dev-05,dev-05-same-2,same,clear,False,answer,lakeview-institute-3-2019,lakeview-institute-3-2019,Rs 350 per day,Rs 350 per day,0.9909993076390492,True,True,False,
+q0090,dev-05,dev-05-changed-1,changed,vague,False,not_sure,lakeview-institute-9-2020,,Rs 650 per day,,0.17136184063922733,False,False,False,the links are only 17% likely to be right
+q0091,dev-05,dev-05-changed-2,changed,vague,True,answer,lakeview-institute-1-2020,lakeview-institute-1-2020,Rs 700 per day,Rs 700 per day,0.45181287911497936,True,True,False,
+q0092,dev-08,dev-08-same-2,same,vague,False,answer,harbour-transport-office-2-2020,harbour-transport-office-2-2020,Rs 6500 per month,Rs 6500 per month,0.8013704526783886,True,True,False,
+q0093,dev-02,dev-02-same-2,same,none,False,answer,harbour-transport-office-1-2019,harbour-transport-office-1-2019,Rs 12 per day,Rs 12 per day,1,True,True,False,
+q0094,dev-03,dev-03-changed-1,changed,vague,False,not_sure,northfield-college-4-2020,,Rs 16 per km,,0.10385513367581989,False,False,False,the links are only 10% likely to be right
+q0095,dev-07,dev-07-changed-2,changed,none,False,answer,lakeview-institute-1-2019,lakeview-institute-1-2019,85%,85%,1,True,True,False,
+q0096,dev-08,dev-08-changed-1,changed,clear,False,answer,harbour-transport-office-2-2020,harbour-transport-office-2-2020,Rs 6500 per month,Rs 6500 per month,0.9909993076390492,True,True,False,
+q0097,dev-11,dev-11-changed-2,changed,missing,True,answer,northfield-college-4-2019,northfield-college-2-2019,25 days,95 days,0.4953873132052456,False,False,False,
+q0098,dev-09,dev-09-changed-3,changed,clear,False,answer,lakeview-institute-5-2023,lakeview-institute-5-2023,Rs 3000 per month,Rs 3000 per month,0.7641146654253647,True,True,False,
+q0099,dev-14,dev-14-same-1,same,missing,True,answer,northfield-college-5-2021,northfield-college-5-2021,Rs 400,Rs 400,0.3754319605349873,True,True,False,
+q0100,dev-01,dev-01-changed-3,changed,vague,False,not_sure,northfield-college-5-2022,,Rs 450 per month,,0.35621547202135817,False,False,False,the links are only 36% likely to be right
+q0101,dev-13,dev-13-changed-2,changed,missing,False,answer,lakeview-institute-10-2020,lakeview-institute-10-2020,Rs 16 per day,Rs 16 per day,0.9353897094061779,True,True,False,
+q0102,dev-07,dev-07-changed-2,changed,clear,False,no_rule,lakeview-institute-2-2019,,50%,,0.9909993076390492,False,False,False,no published rule covers this day
+q0103,dev-12,dev-12-changed-1,changed,vague,False,not_sure,northfield-college-5-2023,,85%,,0.12194942845098432,False,False,False,the links are only 12% likely to be right
+q0104,dev-04,dev-04-changed-1,changed,vague,True,not_sure,harbour-transport-office-12-2021,,Rs 24 per km,,0.23293560728119536,False,False,False,the links are only 23% likely to be right
+q0105,dev-13,dev-13-same-1,same,missing,True,not_sure,lakeview-institute-4-2021,,Rs 10 per day,,0.20605421589280914,False,False,False,the links are only 21% likely to be right
+q0106,dev-09,dev-09-same-2,same,clear,False,answer,lakeview-institute-1-2022,lakeview-institute-1-2022,Rs 5000 per month,Rs 5000 per month,0.7641146654253647,True,True,False,
+q0107,dev-13,dev-13-changed-1,changed,missing,True,not_sure,lakeview-institute-7-2020,,Rs 4 per day,,0.14878809879749444,False,False,False,the links are only 15% likely to be right
+q0108,dev-02,dev-02-changed-2,changed,vague,True,not_sure,harbour-transport-office-1-2019,,Rs 12 per day,,0.05592079623569201,False,False,False,the links are only 6% likely to be right
+q0109,dev-08,dev-08-changed-2,changed,clear,False,answer,harbour-transport-office-2-2020,harbour-transport-office-2-2020,Rs 6500 per month,Rs 6500 per month,0.9909993076390492,True,True,False,
+q0110,dev-01,dev-01-same-2,same,vague,False,not_sure,northfield-college-2-2021,,Rs 500 per month,,0.35621547202135817,False,False,False,the links are only 36% likely to be right
+q0111,dev-06,dev-06-same-1,same,missing,False,answer,lakeview-institute-7-2022,lakeview-institute-7-2022,75 days,75 days,0.9523809523809524,True,True,False,
+q0112,dev-06,dev-06-same-1,same,missing,False,answer,lakeview-institute-7-2022,lakeview-institute-7-2022,75 days,75 days,0.5670549204018138,True,True,False,
+q0113,dev-13,dev-13-changed-2,changed,missing,True,not_sure,lakeview-institute-4-2021,,Rs 10 per day,,0.26235972837514654,False,False,False,the links are only 26% likely to be right
+q0114,dev-11,dev-11-same-1,same,none,False,answer,northfield-college-1-2019,northfield-college-1-2019,85 days,85 days,1,True,True,False,
+q0115,dev-02,dev-02-changed-1,changed,vague,True,not_sure,harbour-transport-office-1-2019,,Rs 12 per day,,0.16962641524826577,False,False,False,the links are only 17% likely to be right
+q0116,dev-14,dev-14-same-2,same,missing,True,answer,northfield-college-4-2022,northfield-college-4-2022,Rs 800,Rs 800,0.38907131448083215,True,True,False,
+q0117,dev-02,dev-02-changed-3,changed,vague,True,not_sure,harbour-transport-office-1-2019,,Rs 12 per day,,0.037367431828045944,False,False,False,the links are only 4% likely to be right
+q0118,dev-10,dev-10-same-2,same,none,False,answer,lakeview-institute-4-2022,lakeview-institute-4-2022,Rs 300 per month,Rs 300 per month,1,True,True,False,
+q0119,dev-11,dev-11-changed-2,changed,missing,False,answer,northfield-college-2-2019,northfield-college-2-2019,95 days,95 days,0.9523809523809524,True,True,False,
+q0120,dev-12,dev-12-same-1,same,vague,False,answer,northfield-college-7-2022,northfield-college-7-2022,65%,65%,0.9331131296449215,True,True,False,
+q0121,dev-03,dev-03-changed-2,changed,vague,False,not_sure,northfield-college-4-2020,,Rs 16 per km,,0.3691566955042021,False,False,False,the links are only 37% likely to be right
+q0122,dev-06,dev-06-changed-1,changed,missing,False,answer,lakeview-institute-7-2022,lakeview-institute-7-2022,75 days,75 days,0.9353897094061779,True,True,False,
+q0123,dev-08,dev-08-changed-1,changed,vague,False,answer,harbour-transport-office-7-2020,harbour-transport-office-7-2020,Rs 7000 per month,Rs 7000 per month,0.8304840508660524,True,True,False,
+q0124,dev-02,dev-02-changed-2,changed,vague,False,answer,harbour-transport-office-1-2020,harbour-transport-office-1-2020,Rs 4 per day,Rs 4 per day,0.45119151672735813,True,True,False,
+q0125,dev-09,dev-09-changed-1,changed,clear,False,answer,lakeview-institute-2-2022,lakeview-institute-2-2022,Rs 7000 per month,Rs 7000 per month,0.9909993076390492,True,True,False,
+q0126,dev-15,dev-15-same-2,same,clear,False,answer,harbour-transport-office-9-2021,harbour-transport-office-9-2021,Rs 300 per day,Rs 300 per day,0.9733190821139244,True,True,False,
+q0127,dev-14,dev-14-same-2,same,missing,True,not_sure,northfield-college-4-2022,,Rs 800,,0.25087139554008475,False,False,False,the links are only 25% likely to be right
+q0128,dev-01,dev-01-changed-2,changed,clear,False,answer,northfield-college-10-2021,northfield-college-10-2021,Rs 400 per month,Rs 400 per month,0.9475021851274522,True,True,False,
+q0129,dev-11,dev-11-changed-3,changed,missing,True,answer,northfield-college-4-2019,northfield-college-2-2019,25 days,95 days,0.4953873132052456,False,False,False,
+q0130,dev-09,dev-09-same-1,same,clear,False,answer,lakeview-institute-1-2022,lakeview-institute-1-2022,Rs 5000 per month,Rs 5000 per month,0.9909993076390492,True,True,False,
+q0131,dev-12,dev-12-same-2,same,vague,False,answer,northfield-college-6-2022,northfield-college-6-2022,50%,50%,0.9523809523809524,True,True,False,
+q0132,dev-13,dev-13-changed-3,changed,missing,True,answer,lakeview-institute-1-2021,lakeview-institute-1-2021,Rs 8 per day,Rs 8 per day,0.4953873132052456,True,True,False,
+q0133,dev-02,dev-02-changed-3,changed,clear,False,answer,harbour-transport-office-1-2020,harbour-transport-office-1-2020,Rs 4 per day,Rs 4 per day,0.9733190821139244,True,True,False,
+q0134,dev-07,dev-07-same-2,same,clear,False,answer,lakeview-institute-2-2019,lakeview-institute-2-2019,50%,50%,0.9721225315711796,True,True,False,
+q0135,dev-15,dev-15-changed-2,changed,clear,False,answer,harbour-transport-office-2-2022,harbour-transport-office-2-2022,Rs 400 per day,Rs 400 per day,0.8029679534978408,True,True,False,
+q0136,dev-15,dev-15-same-1,same,vague,True,not_sure,harbour-transport-office-2-2022,,Rs 400 per day,,0.35515890250866033,False,False,False,the links are only 36% likely to be right
+q0137,dev-02,dev-02-same-1,same,vague,True,not_sure,harbour-transport-office-1-2019,,Rs 12 per day,,0.1757889026210486,False,False,False,the links are only 18% likely to be right
+q0138,dev-11,dev-11-same-1,same,missing,False,answer,northfield-college-1-2019,northfield-college-1-2019,85 days,85 days,0.4953873132052456,True,True,False,
+q0139,dev-12,dev-12-changed-1,changed,vague,False,answer,northfield-college-1-2023,northfield-college-1-2023,65%,65%,0.3881243809499995,True,True,False,
+q0140,dev-01,dev-01-same-1,same,vague,False,not_sure,northfield-college-2-2021,,Rs 500 per month,,0.3691566955042021,False,False,False,the links are only 37% likely to be right
+q0141,dev-15,dev-15-changed-3,changed,clear,False,answer,harbour-transport-office-10-2021,harbour-transport-office-10-2021,Rs 600 per day,Rs 600 per day,0.9909993076390492,True,True,False,
+q0142,dev-05,dev-05-same-1,same,vague,True,answer,lakeview-institute-1-2020,lakeview-institute-1-2020,Rs 700 per day,Rs 700 per day,0.43982872430735015,True,True,False,
+q0143,dev-09,dev-09-changed-1,changed,clear,False,answer,lakeview-institute-5-2023,lakeview-institute-5-2023,Rs 3000 per month,Rs 3000 per month,0.7373277243452845,True,True,False,
+q0144,dev-12,dev-12-changed-2,changed,vague,True,not_sure,northfield-college-5-2023,,85%,,0.11711290720930223,False,False,False,the links are only 12% likely to be right
+q0145,dev-04,dev-04-same-1,same,vague,False,not_sure,harbour-transport-office-8-2021,,Rs 20 per km,,0.23928247874181477,False,False,False,the links are only 24% likely to be right
+q0146,dev-14,dev-14-changed-3,changed,missing,True,answer,northfield-college-5-2021,northfield-college-5-2021,Rs 400,Rs 400,0.3754319605349873,True,True,False,
+q0147,dev-06,dev-06-changed-1,changed,none,False,answer,lakeview-institute-3-2022,lakeview-institute-3-2022,55 days,55 days,1,True,True,False,
+q0148,dev-08,dev-08-changed-3,changed,vague,True,not_sure,harbour-transport-office-9-2020,,Rs 4000 per month,,0.252711859059704,False,False,False,the links are only 25% likely to be right
+q0149,dev-07,dev-07-same-1,same,none,False,answer,lakeview-institute-1-2019,lakeview-institute-1-2019,85%,85%,1,True,True,False,
+q0150,dev-13,dev-13-same-2,same,missing,True,answer,lakeview-institute-7-2020,lakeview-institute-7-2020,Rs 4 per day,Rs 4 per day,0.4953873132052456,True,True,False,
+q0151,dev-08,dev-08-exempt-2,exempt,vague,False,answer,harbour-transport-office-3-2021,harbour-transport-office-3-2021,exempt,exempt,0.7665593058144354,True,True,False,
+q0152,dev-13,dev-13-exempt-1,exempt,missing,False,not_sure,lakeview-institute-6-2021,,exempt,,0.14878809879749444,False,False,False,the links are only 15% likely to be right
+q0153,dev-07,dev-07-exempt-1,exempt,missing,False,not_sure,lakeview-institute-13-2020,,exempt,,0.24606970735691783,False,False,False,the links are only 25% likely to be right
+q0154,dev-04,dev-04-exempt-1,exempt,vague,False,not_sure,harbour-transport-office-1-2022,,Rs 18 per km,,0.1681986752828111,False,False,False,the links are only 17% likely to be right
+q0155,dev-15,dev-15-exempt-1,exempt,vague,True,not_sure,harbour-transport-office-3-2022,,Rs 500 per day,,0.2564539514336254,False,False,False,the links are only 26% likely to be right
+q0156,dev-10,dev-10-exempt-1,exempt,missing,False,not_sure,lakeview-institute-11-2023,,exempt,,0.24084720613403293,False,False,False,the links are only 24% likely to be right
+q0157,dev-08,dev-08-exempt-1,exempt,vague,True,not_sure,harbour-transport-office-9-2020,,Rs 4000 per month,,0.252711859059704,False,False,False,the links are only 25% likely to be right
+q0158,dev-10,dev-10-exempt-2,exempt,missing,False,not_sure,lakeview-institute-8-2023,,Rs 100 per month,,0.24084720613403293,False,False,False,the links are only 24% likely to be right
+q0159,dev-10,dev-10-exempt-2,exempt,missing,False,not_sure,lakeview-institute-11-2023,,exempt,,0.24084720613403293,False,False,False,the links are only 24% likely to be right
+q0160,dev-04,dev-04-exempt-1,exempt,vague,False,not_sure,harbour-transport-office-4-2022,,exempt,,0.1681986752828111,False,False,False,the links are only 17% likely to be right
+q0161,dev-04,dev-04-exempt-2,exempt,vague,False,not_sure,harbour-transport-office-1-2022,,Rs 18 per km,,0.1681986752828111,False,False,False,the links are only 17% likely to be right
+q0162,dev-07,dev-07-exempt-1,exempt,missing,False,not_sure,lakeview-institute-8-2020,,65%,,0.24606970735691783,False,False,False,the links are only 25% likely to be right
+q0163,dev-04,dev-04-exempt-2,exempt,vague,False,not_sure,harbour-transport-office-4-2022,,exempt,,0.1681986752828111,False,False,False,the links are only 17% likely to be right
+q0164,dev-09,dev-09-exempt-1,exempt,clear,False,answer,lakeview-institute-5-2022,lakeview-institute-5-2022,Rs 6000 per month,Rs 6000 per month,0.7373277243452845,True,True,False,
+q0165,dev-13,dev-13-exempt-2,exempt,missing,True,not_sure,lakeview-institute-4-2021,,Rs 10 per day,,0.14878809879749444,False,False,False,the links are only 15% likely to be right
+q0166,dev-08,dev-08-exempt-2,exempt,vague,False,answer,harbour-transport-office-1-2021,harbour-transport-office-1-2021,Rs 4500 per month,Rs 4500 per month,0.7665593058144354,True,True,False,
+q0167,dev-15,dev-15-exempt-2,exempt,vague,True,not_sure,harbour-transport-office-3-2022,,Rs 500 per day,,0.2564539514336254,False,False,False,the links are only 26% likely to be right
+q0168,dev-10,dev-10-exempt-1,exempt,missing,False,not_sure,lakeview-institute-8-2023,,Rs 100 per month,,0.24084720613403293,False,False,False,the links are only 24% likely to be right
+q0169,dev-07,dev-07-exempt-2,exempt,missing,False,not_sure,lakeview-institute-8-2020,,65%,,0.24606970735691783,False,False,False,the links are only 25% likely to be right
+q0170,dev-09,dev-09-exempt-2,exempt,clear,False,answer,lakeview-institute-9-2023,lakeview-institute-9-2023,exempt,exempt,0.7373277243452845,True,True,False,
+q0171,dev-07,dev-07-exempt-2,exempt,missing,False,not_sure,lakeview-institute-13-2020,,exempt,,0.24606970735691783,False,False,False,the links are only 25% likely to be right
+q0172,dev-08,dev-08-exempt-1,exempt,vague,False,not_sure,harbour-transport-office-3-2021,,exempt,,0.252711859059704,False,False,False,the links are only 25% likely to be right
+q0173,dev-15,dev-15-exempt-1,exempt,vague,False,not_sure,harbour-transport-office-6-2022,,exempt,,0.2564539514336254,False,False,False,the links are only 26% likely to be right
+q0174,dev-09,dev-09-exempt-1,exempt,clear,False,answer,lakeview-institute-9-2023,lakeview-institute-9-2023,exempt,exempt,0.7373277243452845,True,True,False,
+q0175,dev-09,dev-09-exempt-2,exempt,clear,False,answer,lakeview-institute-5-2022,lakeview-institute-5-2022,Rs 6000 per month,Rs 6000 per month,0.7373277243452845,True,True,False,
+q0176,dev-13,dev-13-exempt-1,exempt,missing,True,not_sure,lakeview-institute-4-2021,,Rs 10 per day,,0.14878809879749444,False,False,False,the links are only 15% likely to be right
+q0177,dev-13,dev-13-exempt-2,exempt,missing,False,not_sure,lakeview-institute-6-2021,,exempt,,0.14878809879749444,False,False,False,the links are only 15% likely to be right
+q0178,dev-15,dev-15-exempt-2,exempt,vague,False,not_sure,harbour-transport-office-6-2022,,exempt,,0.2564539514336254,False,False,False,the links are only 26% likely to be right

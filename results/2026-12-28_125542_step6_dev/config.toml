@@ -1,0 +1,67 @@
+# Settings used by the Phase 0 scripts.
+
+[paths]
+raw = "data/raw"
+gold = "data/gold"
+processed = "data/processed"
+generated = "data/generated"
+hidden = "data/hidden"
+tuned = "data/tuned"
+results = "results"
+
+[llm]
+model = "llama3.2:latest"
+run_id = "llama3.2"
+url = "http://localhost:11434/api/chat"
+temperature = 0
+num_ctx = 8192
+# Stops a reply that never ends. A cut-off reply is recorded as a failure.
+max_reply_tokens = 2048
+timeout_seconds = 120
+# Extra replies per notice, to see whether the model agrees with itself.
+samples = 5
+sample_temperature = 0.7
+
+[embedding]
+# Turns text into numbers for search by meaning. The labels are the ones this model expects.
+model = "nomic-embed-text"
+url = "http://localhost:11434/api/embed"
+document_label = "search_document: "
+question_label = "search_query: "
+timeout_seconds = 120
+
+[answer]
+# M3 says "not sure" below this confidence. 0 means never. Chosen on dev in Step 5.
+min_confidence = 0.37
+# Ours says "not sure" when the histories that disagree hold this share or more. 1 means never.
+# Histories that were not worked out count as disagreeing. Chosen on dev in Step 5.
+max_disagreement = 0.545
+
+[evaluate]
+# Both limits above are chosen on dev by one rule: answer as many questions as possible while
+# at most this share of the given answers is wrong.
+max_wrong_share = 0.05
+# The extractors were written while looking at these files, so their scores are
+# too optimistic. compare.py reports them separately from the other documents.
+tuning_files = [
+  "19_eng.pdf",
+  "25_eng.pdf",
+  "NN-14-2022-English.pdf",
+  "corgndm_20ct_eng_1.pdf",
+  "gst-ct-11-2023.pdf",
+]
+
+[generate]
+seed = 2026
+dev_families = 15
+test_families = 35
+# How often a notice names the earlier notice clearly, vaguely, or not at all.
+# These shares are our choice, so report results separately for each link type.
+# An unclear change is easy (it acts on the latest rule). An unclear fix, meaning a
+# correction or a withdrawal, is the real puzzle: it can act on any earlier change.
+change_links = { clear = 0.6, vague = 0.2, missing = 0.2 }
+fix_links = { clear = 0.3, vague = 0.4, missing = 0.3 }
+changed_pairs_per_family = 3
+same_pairs_per_family = 2
+# For each notice that exempts a group: one question for the group, one for everyone else.
+exempt_pairs_per_exception = 2

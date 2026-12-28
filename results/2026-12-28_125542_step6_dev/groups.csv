@@ -1,0 +1,183 @@
+run,score,count,total
+M1,right notice,66,178
+M1,right value,67,178
+M1,both of a pair right,13,75
+M1,answered,178,178
+M1,"right notice, of those answered",66,178
+M1,used a future notice,16,178
+M1,"right notice, link none",13,20
+M1,"right notice, link clear",15,39
+M1,"right notice, link vague",22,69
+M1,"right notice, link missing",16,50
+M1,"right notice, exempt group",9,14
+M1,"right notice, same day, others",3,14
+M1,"right notice, link matters",5,49
+M1,"right notice, link does not matter",61,129
+M2,right notice,74,178
+M2,right value,76,178
+M2,both of a pair right,14,75
+M2,answered,178,178
+M2,"right notice, of those answered",74,178
+M2,used a future notice,0,178
+M2,"right notice, link none",19,20
+M2,"right notice, link clear",14,39
+M2,"right notice, link vague",22,69
+M2,"right notice, link missing",19,50
+M2,"right notice, exempt group",9,14
+M2,"right notice, same day, others",2,14
+M2,"right notice, link matters",10,49
+M2,"right notice, link does not matter",64,129
+M3,right notice,104,178
+M3,right value,104,178
+M3,both of a pair right,27,75
+M3,answered,106,178
+M3,"right notice, of those answered",104,106
+M3,used a future notice,0,178
+M3,"right notice, link none",20,20
+M3,"right notice, link clear",39,39
+M3,"right notice, link vague",24,69
+M3,"right notice, link missing",21,50
+M3,"right notice, exempt group",3,14
+M3,"right notice, same day, others",3,14
+M3,"right notice, link matters",14,49
+M3,"right notice, link does not matter",90,129
+Ours,right notice,108,178
+Ours,right value,108,178
+Ours,both of a pair right,35,75
+Ours,answered,111,178
+Ours,"right notice, of those answered",108,111
+Ours,used a future notice,0,178
+Ours,"right notice, link none",20,20
+Ours,"right notice, link clear",39,39
+Ours,"right notice, link vague",27,69
+Ours,"right notice, link missing",22,50
+Ours,"right notice, exempt group",4,14
+Ours,"right notice, same day, others",3,14
+Ours,"right notice, link matters",12,49
+Ours,"right notice, link does not matter",96,129
+"M3, true links",right notice,168,178
+"M3, true links",right value,168,178
+"M3, true links",both of a pair right,71,75
+"M3, true links",answered,171,178
+"M3, true links","right notice, of those answered",168,171
+"M3, true links",used a future notice,0,178
+"M3, true links","right notice, link none",20,20
+"M3, true links","right notice, link clear",39,39
+"M3, true links","right notice, link vague",66,69
+"M3, true links","right notice, link missing",43,50
+"M3, true links","right notice, exempt group",12,14
+"M3, true links","right notice, same day, others",10,14
+"M3, true links","right notice, link matters",43,49
+"M3, true links","right notice, link does not matter",125,129
+"Ours, true links",right notice,168,178
+"Ours, true links",right value,168,178
+"Ours, true links",both of a pair right,71,75
+"Ours, true links",answered,171,178
+"Ours, true links","right notice, of those answered",168,171
+"Ours, true links",used a future notice,0,178
+"Ours, true links","right notice, link none",20,20
+"Ours, true links","right notice, link clear",39,39
+"Ours, true links","right notice, link vague",66,69
+"Ours, true links","right notice, link missing",43,50
+"Ours, true links","right notice, exempt group",12,14
+"Ours, true links","right notice, same day, others",10,14
+"Ours, true links","right notice, link matters",43,49
+"Ours, true links","right notice, link does not matter",125,129
+"Ours, no links",right notice,152,178
+"Ours, no links",right value,150,178
+"Ours, no links",both of a pair right,56,75
+"Ours, no links",answered,175,178
+"Ours, no links","right notice, of those answered",152,175
+"Ours, no links",used a future notice,0,178
+"Ours, no links","right notice, link none",20,20
+"Ours, no links","right notice, link clear",36,39
+"Ours, no links","right notice, link vague",53,69
+"Ours, no links","right notice, link missing",43,50
+"Ours, no links","right notice, exempt group",14,14
+"Ours, no links","right notice, same day, others",10,14
+"Ours, no links","right notice, link matters",31,49
+"Ours, no links","right notice, link does not matter",121,129
+"Ours, never not sure",right notice,153,178
+"Ours, never not sure",right value,151,178
+"Ours, never not sure",both of a pair right,59,75
+"Ours, never not sure",answered,171,178
+"Ours, never not sure","right notice, of those answered",153,171
+"Ours, never not sure",used a future notice,0,178
+"Ours, never not sure","right notice, link none",20,20
+"Ours, never not sure","right notice, link clear",39,39
+"Ours, never not sure","right notice, link vague",53,69
+"Ours, never not sure","right notice, link missing",41,50
+"Ours, never not sure","right notice, exempt group",12,14
+"Ours, never not sure","right notice, same day, others",10,14
+"Ours, never not sure","right notice, link matters",31,49
+"Ours, never not sure","right notice, link does not matter",122,129
+"M3, never not sure",right notice,153,178
+"M3, never not sure",right value,151,178
+"M3, never not sure",both of a pair right,59,75
+"M3, never not sure",answered,171,178
+"M3, never not sure","right notice, of those answered",153,171
+"M3, never not sure",used a future notice,0,178
+"M3, never not sure","right notice, link none",20,20
+"M3, never not sure","right notice, link clear",39,39
+"M3, never not sure","right notice, link vague",53,69
+"M3, never not sure","right notice, link missing",41,50
+"M3, never not sure","right notice, exempt group",12,14
+"M3, never not sure","right notice, same day, others",10,14
+"M3, never not sure","right notice, link matters",31,49
+"M3, never not sure","right notice, link does not matter",122,129
+"M3, regex",right notice,101,178
+"M3, regex",right value,101,178
+"M3, regex",both of a pair right,24,75
+"M3, regex",answered,103,178
+"M3, regex","right notice, of those answered",101,103
+"M3, regex",used a future notice,0,178
+"M3, regex","right notice, link none",20,20
+"M3, regex","right notice, link clear",39,39
+"M3, regex","right notice, link vague",24,69
+"M3, regex","right notice, link missing",18,50
+"M3, regex","right notice, exempt group",3,14
+"M3, regex","right notice, same day, others",3,14
+"M3, regex","right notice, link matters",10,49
+"M3, regex","right notice, link does not matter",91,129
+"Ours, regex",right notice,108,178
+"Ours, regex",right value,108,178
+"Ours, regex",both of a pair right,34,75
+"Ours, regex",answered,111,178
+"Ours, regex","right notice, of those answered",108,111
+"Ours, regex",used a future notice,0,178
+"Ours, regex","right notice, link none",20,20
+"Ours, regex","right notice, link clear",39,39
+"Ours, regex","right notice, link vague",29,69
+"Ours, regex","right notice, link missing",20,50
+"Ours, regex","right notice, exempt group",6,14
+"Ours, regex","right notice, same day, others",3,14
+"Ours, regex","right notice, link matters",10,49
+"Ours, regex","right notice, link does not matter",98,129
+"Ours, no known_at",right notice,30,178
+"Ours, no known_at",right value,30,178
+"Ours, no known_at",both of a pair right,6,75
+"Ours, no known_at",answered,42,178
+"Ours, no known_at","right notice, of those answered",30,42
+"Ours, no known_at",used a future notice,10,178
+"Ours, no known_at","right notice, link none",3,20
+"Ours, no known_at","right notice, link clear",13,39
+"Ours, no known_at","right notice, link vague",9,69
+"Ours, no known_at","right notice, link missing",5,50
+"Ours, no known_at","right notice, exempt group",4,14
+"Ours, no known_at","right notice, same day, others",2,14
+"Ours, no known_at","right notice, link matters",1,49
+"Ours, no known_at","right notice, link does not matter",29,129
+"Ours, neither",right notice,109,178
+"Ours, neither",right value,107,178
+"Ours, neither",both of a pair right,23,75
+"Ours, neither",answered,164,178
+"Ours, neither","right notice, of those answered",109,164
+"Ours, neither",used a future notice,32,178
+"Ours, neither","right notice, link none",9,20
+"Ours, neither","right notice, link clear",22,39
+"Ours, neither","right notice, link vague",42,69
+"Ours, neither","right notice, link missing",36,50
+"Ours, neither","right notice, exempt group",12,14
+"Ours, neither","right notice, same day, others",9,14
+"Ours, neither","right notice, link matters",27,49
+"Ours, neither","right notice, link does not matter",82,129

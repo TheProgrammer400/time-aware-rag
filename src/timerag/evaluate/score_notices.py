@@ -59,13 +59,15 @@ def fit_table(links: Links, truth: dict[str, str | None]) -> dict[str, float]:
     return {key: (right[key] + 1) / (seen[key] + 2) for key in seen}
 
 
-def score_links(links: Links, truth: dict[str, str | None], families: dict[str, str]) -> list[dict]:
+def score_links(
+    links: Links, truth: dict[str, str | None], families: dict[str, str], tables: dict | None = None
+) -> list[dict]:
     """Score the most likely target of each notice.
 
     The table for a family is learned from the OTHER families, so no notice helps to
-    grade itself.
+    grade itself. `tables` (one per family) can replace that.
     """
-    tables = {
+    tables = tables or {
         family: fit_table({s: c for s, c in links.items() if families[s] != family}, truth)
         for family in set(families.values())
     }
@@ -82,6 +84,26 @@ def score_links(links: Links, truth: dict[str, str | None], families: dict[str, 
             }
         )
     return scored
+
+
+def score_links_with(links: Links, truth: dict[str, str | None], table: dict) -> list[dict]:
+    """The same score with one fixed table. Used on test, where nothing may be learned."""
+    return score_links(links, truth, dict.fromkeys(truth, "all"), {"all": table})
+
+
+def load_truth(config: dict, split: str) -> tuple[list[Amendment], dict, dict, dict]:
+    """The true rows, and for every notice its true target, its family and its link type."""
+    timelines = json.loads((folder(config, "hidden") / split / "timelines.json").read_text())
+    truth_rows, truth, families, link_types = [], {}, {}, {}
+    for family in map(Family.model_validate, timelines):
+        rows, links = true_rows(family)
+        truth_rows += rows
+        targets = {link.source_id: link.target_id for link in links}
+        for event in family.events:
+            truth[event.doc_id] = targets.get(event.doc_id)
+            families[event.doc_id] = family.family_id
+            link_types[event.doc_id] = event.link_type
+    return truth_rows, truth, families, link_types
 
 
 def load_links(path) -> Links:
@@ -129,17 +151,7 @@ def report_run(run_id, truth_rows, found, scored, link_types) -> tuple[list[str]
 
 def main() -> None:
     config = load_config()
-    timelines = json.loads((folder(config, "hidden") / "dev" / "timelines.json").read_text())
-    truth_rows, truth, families, link_types = [], {}, {}, {}
-    for family in map(Family.model_validate, timelines):
-        rows, links = true_rows(family)
-        truth_rows += rows
-        targets = {link.source_id: link.target_id for link in links}
-        for event in family.events:
-            truth[event.doc_id] = targets.get(event.doc_id)
-            families[event.doc_id] = family.family_id
-            link_types[event.doc_id] = event.link_type
-
+    truth_rows, truth, families, link_types = load_truth(config, "dev")
     source = folder(config, "processed") / "notices" / "dev"
     report, metrics, tables = [f"Dev split, {len(truth_rows)} notices"], {}, {}
     for run_id in ["regex", config["llm"]["run_id"]]:

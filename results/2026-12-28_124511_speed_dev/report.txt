@@ -1,0 +1,7 @@
+Seconds per answer, 20 dev questions, one at a time
+        choose: median    95th pct    in all: median    95th pct
+M1      4.05              4.41        5.81              6.36
+M2      3.41              3.96        5.15              5.75
+M3      0.13              0.22        1.78              2.10
+Ours    0.14              0.20        1.45              1.90
+Not included: starting the search model took 0.1 s and llama 7.7 s. If both do not fit, every question pays this.

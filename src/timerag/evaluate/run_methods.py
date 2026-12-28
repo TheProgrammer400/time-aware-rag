@@ -45,6 +45,7 @@ def check(
     picked = result.amendment_id
     return {
         "question_id": question.question_id,
+        "family_id": key.family_id,
         "pair_id": key.pair_id,
         "pair_kind": key.pair_kind,
         "hardest_link": key.hardest_link,
@@ -95,6 +96,29 @@ def summarise(rows: list[dict]) -> dict[str, list[int]]:
     return scores
 
 
+def run(system: System, method: str, questions: list[Question], keys: dict) -> list[dict]:
+    """Ask one method all the questions. `keys` holds the right answers, by question id."""
+    published = {notice.doc_id: notice.published_on for notice in system.notices}
+
+    def ask(question: Question) -> tuple[Result, float | None]:
+        try:
+            return system.answer(
+                method, question.text, question.valid_at, question.known_at, question.who
+            )
+        except ValueError as error:  # llama's reply did not fit the schema
+            return Result("not_sure", reason=f"failed reply: {error}"), None
+
+    if method in ("M3", "Ours"):  # no llama needed, and SQLite must stay in one thread
+        results = [ask(question) for question in questions]
+    else:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            results = list(pool.map(ask, questions))
+    return [
+        check(question, keys[question.question_id], *result, published)
+        for question, result in zip(questions, results, strict=True)
+    ]
+
+
 def score_question_reader(questions: list[Question], llm) -> dict[str, list[int]]:
     """How often llama copied the right words. An unreadable question counts as wrong."""
 
@@ -126,7 +150,6 @@ def main() -> None:
     questions = read_csv(folder(config, "generated") / "dev" / "questions.csv", Question)
     answers = read_csv(folder(config, "hidden") / "dev" / "answers.csv", Answer)
     keys = {answer.question_id: answer for answer in answers}
-    published = {n.doc_id: n.published_on for n in systems[llama].notices}
 
     # All embeddings first: a small graphics card cannot hold both models at the same time.
     for question in questions:
@@ -134,29 +157,11 @@ def main() -> None:
 
     outputs, metrics = {}, {}
     for name, (method, reader) in runs.items():
-        system = systems[reader]
-
-        def ask(question: Question, system=system, method=method) -> tuple[Result, float | None]:
-            try:
-                return system.answer(
-                    method, question.text, question.valid_at, question.known_at, question.who
-                )
-            except ValueError as error:  # llama's reply did not fit the schema
-                return Result("not_sure", reason=f"failed reply: {error}"), None
-
-        if method in ("M3", "Ours"):  # no llama needed, and SQLite must stay in one thread
-            results = [ask(question) for question in questions]
-        else:
-            with ThreadPoolExecutor(max_workers=4) as pool:
-                results = list(pool.map(ask, questions))
-        outputs[name] = [
-            check(q, keys[q.question_id], *result, published)
-            for q, result in zip(questions, results, strict=True)
-        ]
+        outputs[name] = run(systems[reader], method, questions, keys)
         metrics[name] = summarise(outputs[name])
         print(f"{name} done", flush=True)
 
-    lines = [f"\nDev split, {len(questions)} questions, {len(published)} notices", ""]
+    lines = [f"\nDev split, {len(questions)} questions, {len(systems[llama].notices)} notices", ""]
     lines.append(f"{'':<36}" + "".join(f"{name:<18}" for name in runs))
     for score in metrics["M1"]:
         cells = "".join(f"{percent(*metrics[name][score]):<18}" for name in runs)
