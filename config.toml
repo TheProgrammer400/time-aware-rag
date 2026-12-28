@@ -31,10 +31,16 @@ question_label = "search_query: "
 timeout_seconds = 120
 
 [answer]
-# M3 says "not sure" below this confidence. 0 means never. It will be tuned on dev in Step 5.
-min_confidence = 0.0
+# M3 says "not sure" below this confidence. 0 means never. Chosen on dev in Step 5.
+min_confidence = 0.37
+# Ours says "not sure" when the histories that disagree hold this share or more. 1 means never.
+# Histories that were not worked out count as disagreeing. Chosen on dev in Step 5.
+max_disagreement = 0.545
 
 [evaluate]
+# Both limits above are chosen on dev by one rule: answer as many questions as possible while
+# at most this share of the given answers is wrong.
+max_wrong_share = 0.05
 # The extractors were written while looking at these files, so their scores are
 # too optimistic. compare.py reports them separately from the other documents.
 tuning_files = [

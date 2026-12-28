@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 430" font-family="sans-serif" font-size="13" fill="#666666"><rect width="660" height="430" fill="#ffffff"/>
+<text x="70" y="24" font-size="16" fill="#191919">Risk and coverage on dev, notices read by regex</text>
+<text x="70" y="46">Wrong answers, share of those given</text>
+<text x="330.0" y="404" text-anchor="middle">Questions answered, share of all</text>
+<path d="M70 360.0h520" stroke="#e4e4e4"/>
+<text x="62" y="364.0" text-anchor="end">0%</text>
+<text x="70.0" y="380" text-anchor="middle">0%</text>
+<path d="M70 300.0h520" stroke="#e4e4e4"/>
+<text x="62" y="304.0" text-anchor="end">3%</text>
+<text x="174.0" y="380" text-anchor="middle">20%</text>
+<path d="M70 240.0h520" stroke="#e4e4e4"/>
+<text x="62" y="244.0" text-anchor="end">6%</text>
+<text x="278.0" y="380" text-anchor="middle">40%</text>
+<path d="M70 180.0h520" stroke="#e4e4e4"/>
+<text x="62" y="184.0" text-anchor="end">9%</text>
+<text x="382.0" y="380" text-anchor="middle">60%</text>
+<path d="M70 120.0h520" stroke="#e4e4e4"/>
+<text x="62" y="124.0" text-anchor="end">12%</text>
+<text x="486.0" y="380" text-anchor="middle">80%</text>
+<path d="M70 60.0h520" stroke="#e4e4e4"/>
+<text x="62" y="64.0" text-anchor="end">15%</text>
+<text x="590.0" y="380" text-anchor="middle">100%</text>
+<polyline points="128.4,360.0 163.5,297.5 192.7,312.4 207.3,317.4 216.1,320.0 245.3,326.7 254.0,328.3 259.9,329.2 262.8,329.7 271.6,331.0 277.4,331.8 289.1,333.3 303.7,335.0 309.6,335.6 327.1,291.8 332.9,271.1 338.8,273.0 350.4,276.7 353.4,277.5 356.3,258.0 359.2,259.0 370.9,262.9 382.6,247.9 394.3,251.9 403.0,254.7 408.9,256.6 414.7,241.4 417.6,242.4 435.2,248.0 438.1,248.9 449.8,252.3 461.5,225.7 464.4,211.9 473.1,215.1 476.1,201.7 490.7,193.3 493.6,194.5 499.4,183.1 502.4,170.8 519.9,178.2 522.8,166.5 525.7,154.9 537.4,160.0 554.9,167.2 563.7,170.7 566.6,171.8 575.4,163.5 578.3,164.6 581.2,154.3 584.2,144.1 590.0,124.0" fill="none" stroke="#257de0" stroke-width="2"/>
+<circle cx="128.4" cy="360.0" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 0 wrong of 20 answered</title></circle>
+<circle cx="163.5" cy="297.5" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 32 answered</title></circle>
+<circle cx="192.7" cy="312.4" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 42 answered</title></circle>
+<circle cx="207.3" cy="317.4" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 47 answered</title></circle>
+<circle cx="216.1" cy="320.0" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 50 answered</title></circle>
+<circle cx="245.3" cy="326.7" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 60 answered</title></circle>
+<circle cx="254.0" cy="328.3" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 63 answered</title></circle>
+<circle cx="259.9" cy="329.2" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 65 answered</title></circle>
+<circle cx="262.8" cy="329.7" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 66 answered</title></circle>
+<circle cx="271.6" cy="331.0" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 69 answered</title></circle>
+<circle cx="277.4" cy="331.8" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 71 answered</title></circle>
+<circle cx="289.1" cy="333.3" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 75 answered</title></circle>
+<circle cx="303.7" cy="335.0" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 80 answered</title></circle>
+<circle cx="309.6" cy="335.6" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 1 wrong of 82 answered</title></circle>
+<circle cx="327.1" cy="291.8" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 3 wrong of 88 answered</title></circle>
+<circle cx="332.9" cy="271.1" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 4 wrong of 90 answered</title></circle>
+<circle cx="338.8" cy="273.0" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 4 wrong of 92 answered</title></circle>
+<circle cx="350.4" cy="276.7" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 4 wrong of 96 answered</title></circle>
+<circle cx="353.4" cy="277.5" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 4 wrong of 97 answered</title></circle>
+<circle cx="356.3" cy="258.0" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 5 wrong of 98 answered</title></circle>
+<circle cx="359.2" cy="259.0" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 5 wrong of 99 answered</title></circle>
+<circle cx="370.9" cy="262.9" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 5 wrong of 103 answered</title></circle>
+<circle cx="382.6" cy="247.9" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 6 wrong of 107 answered</title></circle>
+<circle cx="394.3" cy="251.9" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 6 wrong of 111 answered</title></circle>
+<circle cx="403.0" cy="254.7" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 6 wrong of 114 answered</title></circle>
+<circle cx="408.9" cy="256.6" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 6 wrong of 116 answered</title></circle>
+<circle cx="414.7" cy="241.4" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 7 wrong of 118 answered</title></circle>
+<circle cx="417.6" cy="242.4" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 7 wrong of 119 answered</title></circle>
+<circle cx="435.2" cy="248.0" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 7 wrong of 125 answered</title></circle>
+<circle cx="438.1" cy="248.9" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 7 wrong of 126 answered</title></circle>
+<circle cx="449.8" cy="252.3" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 7 wrong of 130 answered</title></circle>
+<circle cx="461.5" cy="225.7" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 9 wrong of 134 answered</title></circle>
+<circle cx="464.4" cy="211.9" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 10 wrong of 135 answered</title></circle>
+<circle cx="473.1" cy="215.1" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 10 wrong of 138 answered</title></circle>
+<circle cx="476.1" cy="201.7" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 11 wrong of 139 answered</title></circle>
+<circle cx="490.7" cy="193.3" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 12 wrong of 144 answered</title></circle>
+<circle cx="493.6" cy="194.5" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 12 wrong of 145 answered</title></circle>
+<circle cx="499.4" cy="183.1" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 13 wrong of 147 answered</title></circle>
+<circle cx="502.4" cy="170.8" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 14 wrong of 148 answered</title></circle>
+<circle cx="519.9" cy="178.2" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 14 wrong of 154 answered</title></circle>
+<circle cx="522.8" cy="166.5" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 15 wrong of 155 answered</title></circle>
+<circle cx="525.7" cy="154.9" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 16 wrong of 156 answered</title></circle>
+<circle cx="537.4" cy="160.0" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 16 wrong of 160 answered</title></circle>
+<circle cx="554.9" cy="167.2" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 16 wrong of 166 answered</title></circle>
+<circle cx="563.7" cy="170.7" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 16 wrong of 169 answered</title></circle>
+<circle cx="566.6" cy="171.8" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 16 wrong of 170 answered</title></circle>
+<circle cx="575.4" cy="163.5" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 17 wrong of 173 answered</title></circle>
+<circle cx="578.3" cy="164.6" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 17 wrong of 174 answered</title></circle>
+<circle cx="581.2" cy="154.3" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 18 wrong of 175 answered</title></circle>
+<circle cx="584.2" cy="144.1" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 19 wrong of 176 answered</title></circle>
+<circle cx="590.0" cy="124.0" r="4" fill="#257de0" stroke="#ffffff"><title>M3: 21 wrong of 178 answered</title></circle>
+<circle cx="470" cy="20" r="5" fill="#257de0"/><text x="480" y="24" fill="#191919">M3</text>
+<polyline points="294.9,282.1 309.6,286.8 321.2,290.2 327.1,291.8 338.8,294.8 350.4,297.5 362.1,300.0 379.7,303.4 397.2,306.4 406.0,307.8 446.9,251.5 479.0,160.0 554.9,143.1 590.0,124.0" fill="none" stroke="#f47230" stroke-width="2"/>
+<circle cx="294.9" cy="282.1" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 3 wrong of 77 answered</title></circle>
+<circle cx="309.6" cy="286.8" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 3 wrong of 82 answered</title></circle>
+<circle cx="321.2" cy="290.2" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 3 wrong of 86 answered</title></circle>
+<circle cx="327.1" cy="291.8" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 3 wrong of 88 answered</title></circle>
+<circle cx="338.8" cy="294.8" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 3 wrong of 92 answered</title></circle>
+<circle cx="350.4" cy="297.5" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 3 wrong of 96 answered</title></circle>
+<circle cx="362.1" cy="300.0" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 3 wrong of 100 answered</title></circle>
+<circle cx="379.7" cy="303.4" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 3 wrong of 106 answered</title></circle>
+<circle cx="397.2" cy="306.4" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 3 wrong of 112 answered</title></circle>
+<circle cx="406.0" cy="307.8" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 3 wrong of 115 answered</title></circle>
+<circle cx="446.9" cy="251.5" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 7 wrong of 129 answered</title></circle>
+<circle cx="479.0" cy="160.0" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 14 wrong of 140 answered</title></circle>
+<circle cx="554.9" cy="143.1" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 18 wrong of 166 answered</title></circle>
+<circle cx="590.0" cy="124.0" r="4" fill="#f47230" stroke="#ffffff"><title>Ours: 21 wrong of 178 answered</title></circle>
+<circle cx="530" cy="20" r="5" fill="#f47230"/><text x="540" y="24" fill="#191919">Ours</text>
+</svg>

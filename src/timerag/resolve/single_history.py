@@ -2,11 +2,10 @@
 
 import sqlite3
 from datetime import date
-from itertools import groupby
 from math import prod
 
 from timerag.db import load_known, save_amendments, save_links
-from timerag.extract.links import weigh
+from timerag.extract.links import weigh_all
 from timerag.models import Amendment, Link, LinkChoice
 from timerag.resolve.date_rule import Result, resolve
 
@@ -15,11 +14,7 @@ BestLinks = dict[str, LinkChoice]  # notice -> its most likely target
 
 def best_links(choices: list[LinkChoice], table: dict[str, float]) -> BestLinks:
     """`table`: how often each kind of link was right on dev (see links.weigh)."""
-    ordered = sorted(choices, key=lambda choice: choice.source_id)
-    return {
-        source: weigh(list(group), table)[0]
-        for source, group in groupby(ordered, key=lambda choice: choice.source_id)
-    }
+    return {source: options[0] for source, options in weigh_all(choices, table).items()}
 
 
 def save_history(db: sqlite3.Connection, rows: list[Amendment], best: BestLinks) -> None:

@@ -24,14 +24,16 @@ def run(system: System, question: str, method: str) -> None:
     result, confidence = system.answer(method, question, asked.valid_at, asked.known_at, asked.who)
     print(write_answer(question, result, system.notices, system.llm))
     if confidence is not None:
-        print(f"Chance that every link behind this is right: {confidence:.0%}")
+        meaning = {"M3": "Chance that every link behind this is right",
+                   "Ours": "Chance of the histories behind the likeliest answer"}  # fmt: skip
+        print(f"{meaning[method]}: {confidence:.0%}")
 
 
 def main() -> None:
     config = load_config()
     parser = argparse.ArgumentParser()
     parser.add_argument("question")
-    parser.add_argument("--method", choices=["M1", "M2", "M3"], default="M3")
+    parser.add_argument("--method", choices=["M1", "M2", "M3", "Ours"], default="M3")
     parser.add_argument("--reader", choices=["regex", config["llm"]["run_id"]],
                         default=config["llm"]["run_id"])  # fmt: skip
     arguments = parser.parse_args()

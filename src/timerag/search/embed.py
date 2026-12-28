@@ -10,6 +10,7 @@ class Embedder:
     def __init__(self, settings: dict, cache_folder: Path):
         self.settings = settings
         self.cache_folder = cache_folder
+        self.loaded: dict[str, list[float]] = {}  # read from disk once, then kept in memory
 
     def _send(self, texts: list[str]) -> list[list[float]]:
         body = {"model": self.settings["model"], "input": texts}
@@ -27,13 +28,16 @@ class Embedder:
 
     def _embed(self, texts: list[str]) -> list[list[float]]:
         """Only texts that are not on disk yet are sent, all in one request."""
-        new = [text for text in dict.fromkeys(texts) if not self._cache_file(text).exists()]
+        missing = [text for text in dict.fromkeys(texts) if text not in self.loaded]
+        new = [text for text in missing if not self._cache_file(text).exists()]
         if new:
             vectors = self._send(new)
             self.cache_folder.mkdir(parents=True, exist_ok=True)
             for text, vector in zip(new, vectors, strict=True):
                 self._cache_file(text).write_text(json.dumps(vector))
-        return [json.loads(self._cache_file(text).read_text()) for text in texts]
+        for text in missing:
+            self.loaded[text] = json.loads(self._cache_file(text).read_text())
+        return [self.loaded[text] for text in texts]
 
     # The model was trained with a label in front of each text, so both kinds need theirs.
     def embed_documents(self, texts: list[str]) -> list[list[float]]:

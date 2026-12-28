@@ -5,6 +5,7 @@ possible target, plus "no link", so that later steps can compare the possible hi
 """
 
 import re
+from itertools import groupby
 
 from timerag.extract.notices import Notice
 from timerag.models import LinkChoice
@@ -57,3 +58,12 @@ def weigh(choices: list[LinkChoice], table: dict[str, float]) -> list[LinkChoice
         for choice, score in zip(choices, scores, strict=True)
     ]
     return sorted(weighed, key=lambda choice: -choice.confidence)
+
+
+def weigh_all(choices: list[LinkChoice], table: dict[str, float]) -> dict[str, list[LinkChoice]]:
+    """For every notice: its possible targets with confidences, most likely first."""
+    ordered = sorted(choices, key=lambda choice: choice.source_id)
+    return {
+        source: weigh(list(group), table)
+        for source, group in groupby(ordered, key=lambda choice: choice.source_id)
+    }

@@ -121,7 +121,8 @@ def main() -> None:
     llama = config["llm"]["run_id"]
     systems = {reader: System(config, "dev", reader) for reader in (llama, "regex")}
     runs = {"M1": ("M1", llama), "M2": ("M2", llama),
-            "M3": ("M3", llama), "M3 (regex)": ("M3", "regex")}  # fmt: skip
+            "M3": ("M3", llama), "Ours": ("Ours", llama),
+            "M3 (regex)": ("M3", "regex"), "Ours (regex)": ("Ours", "regex")}  # fmt: skip
     questions = read_csv(folder(config, "generated") / "dev" / "questions.csv", Question)
     answers = read_csv(folder(config, "hidden") / "dev" / "answers.csv", Answer)
     keys = {answer.question_id: answer for answer in answers}
@@ -143,7 +144,7 @@ def main() -> None:
             except ValueError as error:  # llama's reply did not fit the schema
                 return Result("not_sure", reason=f"failed reply: {error}"), None
 
-        if method == "M3":  # no llama needed, and SQLite must stay in one thread
+        if method in ("M3", "Ours"):  # no llama needed, and SQLite must stay in one thread
             results = [ask(question) for question in questions]
         else:
             with ThreadPoolExecutor(max_workers=4) as pool:
@@ -167,7 +168,7 @@ def main() -> None:
     text = "\n".join(lines)
     print(text)
 
-    run_folder = folder(config, "results") / f"{datetime.now():%Y-%m-%d_%H%M%S}_step4_dev"
+    run_folder = folder(config, "results") / f"{datetime.now():%Y-%m-%d_%H%M%S}_step5_dev"
     run_folder.mkdir(parents=True)
     for name, rows in outputs.items():
         file_name = name.replace(" ", "_").replace("(", "").replace(")", "")

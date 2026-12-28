@@ -1,0 +1,20 @@
+Dev split, 178 questions. Limits: at most 5% wrong.
+
+Notices read by llama3.2
+  M3: never refusing, 21 wrong of 171
+    mean error rate over the first 171: 4.2%
+    best limit: answer from 0.3754 up (next lower value: 0.3692)
+    then 5 wrong of 106 answered
+  Ours: never refusing, 21 wrong of 171
+    mean error rate over the first 171: 13.0%
+    no limit keeps the mistakes that low
+
+Notices read by regex
+  M3: never refusing, 21 wrong of 178
+    mean error rate over the first 178: 4.4%
+    best limit: answer from 0.3760 up (next lower value: 0.3689)
+    then 5 wrong of 103 answered
+  Ours: never refusing, 21 wrong of 178
+    mean error rate over the first 178: 5.5%
+    best limit: answer from 0.8801 up (next lower value: 0.7644)
+    then 3 wrong of 115 answered
